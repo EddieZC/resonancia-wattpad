@@ -32,6 +32,19 @@ La Tierra deja de ser un planeta insignificante y pasa a convertirse en el centr
 
 ---
 
+## Barrio y casas del Arco 1
+
+La residencia de los Aizaki y los Kanzaki está en Japón; la ciudad no necesita
+nombrarse. Las casas son contiguas y las ventanas de Ren y Aoi quedan enfrentadas
+sobre un pasillo lateral estrecho, de aproximadamente un metro de anchura visual.
+
+Aoi cruza de una casa a la otra por una repisa o un pequeño techo que da al
+pasillo, no saltando sobre una calle. La repisa y el jardín o pasillo inferior
+hacen compatibles tanto sus cruces habituales como el recuerdo de su infancia
+colgada del marco de la ventana.
+
+---
+
 ## ¿Por qué la Tierra?
 
 Al principio parece que los alienígenas llegaron para evaluar a los humanos.
@@ -234,14 +247,18 @@ Ese hueco no es un error: la Arena tiene otras fases en medio.
 
 ---
 
-# EXCEPCIONES DE POV REGISTRADAS
+# NARRACIÓN Y FOCO
 
-| Capítulo | POV | Razón |
-|---|---|---|
-| 24 | Lyra y el consejo | Único capítulo de la saga 1 fuera del foco de Ren. Es la única forma de que el lector vea el expediente R-0001 sin que Ren esté presente. La voz de Lyra debe quedar anclada desde el primer párrafo y el corte al consejo se marca con `***`. |
+El narrador es **omnisciente cinematográfico**. Ren es el foco predominante,
+pero no limita lo que el narrador puede mostrar.
 
-En el resto de la novela: tercera persona limitada centrada en Ren, con
-cambios de POV sólo cuando aporten algo que no se puede ver de otro modo.
+Los capítulos 2 y 24, los cortes al consejo y las panorámicas globales son usos
+válidos de esta narración. El capítulo 24 no es una excepción: su foco en Lyra
+y el consejo permite mostrar el expediente R-0001 sin Ren presente.
+
+La omnisciencia debe ser legible: mantener un foco claro por escena o secuencia;
+marcar con `***` los cambios amplios de lugar, tiempo o conciencia; no alternar
+conciencias dentro de una misma frase ni dejar pronombres ambiguos.
 
 ---
 
@@ -553,7 +570,10 @@ El 97–99 % no es una medida romántica. Es una señal de que la civilización 
 
 ## SINCRONIZACIÓN
 
-La tabla I.R. y el teléfono de Ren registran una sincronización que sube del 0,9 % al 1,7 % en el Arco 1. Es una medida de la Arena, no un poder. Llega al 100 % cuando la Resonancia de Ren despierta en el capítulo 43.
+La tabla I.R. y los dispositivos de Ren registran una sincronización que sube
+del 0,9 % al 1,7 % en el Arco 1. Es una medida de la Arena, no un poder. El
+0,9 % aparece en su laptop; los demás valores, en su teléfono. Llega al 100 %
+cuando la Resonancia de Ren despierta en el capítulo 43.
 
 ## EL SÍMBOLO
 
@@ -573,3 +593,20 @@ Doble significado:
 - El puesto del Observador, desde donde se decide el destino de las civilizaciones.
 
 Ren rechaza el segundo para no repetir el sistema antiguo; el primero queda como símbolo de su origen humano.
+
+---
+
+# PROTOCOLO DEL SISTEMA EN EL ARCO 1
+
+La detección, el registro y la evaluación pública son etapas distintas. La
+Fase 01 de Clasificación no comienza antes de que la Arena esté construida:
+
+1. **Detección remota (capítulo 1):** el sistema percibe una anomalía.
+2. **Registro y sincronización pasiva (capítulos 4–8):** aparecen la tabla, el
+   perfil y los porcentajes. Esta actividad todavía no es la Fase 01 pública.
+3. **Aprobación pública (capítulo 9):** el sistema anuncia **"EVALUACIÓN
+   APROBADA"** y **"PREPÁRENSE PARA LA CLASIFICACIÓN"**.
+4. **Construcción (capítulo 10):** la evaluación comenzará cuando la Arena esté
+   completa.
+5. **Evaluación y Fase 01 — Clasificación:** empiezan cuando la prosa posterior
+   lo anuncie formalmente, una vez completada la Arena.

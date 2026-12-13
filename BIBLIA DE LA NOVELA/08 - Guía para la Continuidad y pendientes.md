@@ -362,8 +362,9 @@ El anillo 1; la puerta.
 Resolver: Arco 5, capítulo 33.
 
 Capítulo 31
-El llavero de gato; la promesa de volver. **Aquí Aoi le pone la estrella en
-la mano a Ren y se queda el gato** (traspaso explícito, decisión de Fase 0).
+El intercambio de llaveros y la promesa de volver. Ren devuelve explícitamente
+la estrella a Aoi; después, Aoi le presta el gato. Desde entonces, Ren lleva
+el gato y Aoi la estrella.
 Resolver: Arco 9, capítulo 80; Arco 10, capítulo 88.
 
 Capítulo 32
@@ -422,11 +423,10 @@ Cuando se responda una, se elimina de esta lista.
 
 **1. El llavero de estrella y de gato (cap. 7, 27, 31, 32).**
 Aoi conserva el **gato** y Ren la **estrella** desde el festival (cap. 7). En el
-cap. 31 hay un **traspaso explícito en página**: Aoi le pone la estrella en la
-mano a Ren y se queda el gato. El cap. 27 se corrige (Aoi no recibió el gato
-de Ren: se lo quedó ella). El cap. 32 mantiene "En el bolsillo de Aoi, la
-estrella seguía esperando" solo si se aplica el traspaso; en la versión
-corregida, Ren lleva la estrella y Aoi el gato.
+cap. 31 Ren devuelve explícitamente la estrella a Aoi; después, Aoi le presta
+el gato. Desde entonces, Ren lleva el **gato** y Aoi la **estrella**, como
+continúa en los caps. 32 y el prompt 33. El cap. 27 se corrige para que no
+atribuya a Ren haberle dado el gato: Aoi ya lo conservaba desde el festival.
 
 **2. Título del capítulo 16.**
 Pasa de "La Primera Derrota Humana" a **"La Derrota que Duele de Verdad"**
@@ -469,13 +469,12 @@ El encabezado de capítulo es siempre:
 Separador decimal **coma** (`0,9 %`, `2,3 %`). Siempre un espacio antes de
 `%` (`87 %`, `91 %`, `97 %`).
 
-**7. POV del capítulo 24.**
-Es el **único capítulo de la saga 1 en otro POV** (Lyra y el consejo).
-Se registra como **excepción explícita** a la regla de tercera persona
-limitada centrada en Ren, porque es la única forma de que el lector vea el
-expediente R-0001. En el cap. 24 la voz de Lyra debe quedar anclada desde el
-primer párrafo (sin recapitular la escena anterior) y el corte al consejo se
-marca con `***`.
+**7. Narrador omnisciente cinematográfico.**
+Ren es el foco predominante, no un límite absoluto. Los capítulos 2 y 24, los
+cortes al consejo y las panorámicas globales son usos válidos; el capítulo 24
+no es una excepción. Mantener un foco claro por escena o secuencia, marcar con
+`***` los cambios amplios de lugar, tiempo o conciencia y evitar alternar
+conciencias dentro de una frase o dejar pronombres ambiguos.
 
 **8. Calendario.**
 Véase §9. Regla base: **Día absoluto 1 = lunes**; **Arena Día 1 = sábado**
@@ -502,6 +501,42 @@ Los 32 capítulos están normalizados. La norma completa está en `07`
 - Cierre `Continuará…` (sin negrita) o `**FIN DEL ARCO N.**`.
 - La línea de título del capítulo usa guion corto: `## Capítulo NN - Título`.
 Los nombres de archivo de los capítulos y de la biblia llevan tildes.
+
+### Decisiones aprobadas para la revisión del Arco 1 — 13/12/2026
+
+Estas decisiones fueron aprobadas por el autor para corregir continuidad y
+fijar una fuente de verdad antes de revisar la prosa. No reabren otras
+decisiones ya cerradas.
+
+1. **Barrio (D01–D03):** la residencia está en Japón. Las casas Aizaki y
+   Kanzaki son contiguas; sus ventanas se enfrentan sobre un pasillo lateral
+   estrecho. Aoi cruza por una repisa o un pequeño techo, no sobre una calle.
+   No se fija el nombre de la ciudad.
+2. **Narración (D04–D05):** narrador omnisciente cinematográfico, con Ren como
+   foco predominante pero no exclusivo. Los capítulos 2 y 24, los cortes al
+   consejo y las panorámicas globales son válidos. Mantener un foco legible por
+   secuencia y transiciones claras.
+3. **Protocolo (D06):** detección remota → registro y sincronización pasiva →
+   aprobación pública → construcción de la Arena → evaluación y Fase 01 de
+   Clasificación, anunciadas formalmente después de completarse la Arena.
+4. **Llaveros (D07):** festival: Aoi/gato y Ren/estrella. En el capítulo 31,
+   Ren devuelve la estrella a Aoi y luego Aoi le presta el gato. Después:
+   Ren/gato y Aoi/estrella.
+5. **Sincronización (D08):** es una medida de la Arena, no un poder. El 1,7 %
+   pertenece al capítulo 8, no al 7. Ren solo conoce el 1,7 % y la advertencia
+   anónima del 1 %; Aoi conoce el 1,7 % porque Ren se lo muestra. El lector
+   conoce 0,9 %, 1,1 %, 1,4 % y 1,7 %. Yui, Takumi y Miyako todavía no conocen
+   un valor concreto. El 0,9 % aparece en la laptop de Ren; los demás valores,
+   en su teléfono.
+6. **Sinceridad (D09):** después de compartir el 1,7 %, Ren no vuelve a ocultar
+   información en el capítulo 9 como si esa confianza no hubiera cambiado.
+7. **Mudanza (D10):** queda congelada, no cancelada, el martes. Ren comunica a
+   su familia que no desea mudarse antes de que la llamada de la empresa
+   resuelva provisionalmente el conflicto.
+8. **Clímax y ritmo (D11–D12):** el capítulo 9 tendrá expansión selectiva con
+   un objetivo aproximado de 1.600–2.000 palabras, sin cuota ni relleno. Los
+   capítulos 3 y 6 pueden seguir siendo breves si contienen un episodio
+   completo; se prioriza la claridad, no alargarlos por una cifra.
 
 ### Cerradas en revisiones anteriores
 
