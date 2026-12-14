@@ -39,9 +39,9 @@ Presentar a Ren, Aoi, la familia Aizaki, el colegio y la vida cotidiana antes de
 
 ### Resumen
 
-Ren Aizaki lleva una vida tranquila junto a su amiga de la infancia, Aoi Kanzaki, y su familia: Takumi, Miyako y Yui. Ren oculta una habilidad para pelear que nunca utiliza y elige siempre el último asiento, junto a la ventana, desde donde puede verlo todo sin ser visto. Un video del callejón —“El humano que no pelea”— lo vuelve visible para el colegio y para algo mucho más grande. La tabla I.R. aparece en todos los teléfonos con una fila imposible: **AIZAKI, REN — SIN CLASIFICAR**.
+Ren Aizaki lleva una vida tranquila junto a su amiga de la infancia, Aoi Kanzaki, y su familia: Takumi, Miyako y Yui. Ren oculta una habilidad para pelear que nunca utiliza y elige siempre el último asiento, junto a la ventana, desde donde puede verlo todo sin ser visto. Un video del callejón —“El humano que no pelea”— lo vuelve visible para el colegio y para algo mucho más grande. La tabla I.R. aparece con una fila imposible: **AIZAKI, REN — SIN CLASIFICAR**.
 
-La posible mudanza de la familia y los sentimientos no confesados de Aoi marcan los últimos días de normalidad. La confesión de Aoi queda interrumpida por una alerta global. Mientras tanto, la Luna emite pulsos repetidos, la tabla I.R. parpadea y el teléfono de Ren registra una sincronización que nadie le explica: 0,9 %, 1,1 %, 1,4 %, 1,7 %. El domingo, la familia vive un día normal y el festival de verano termina con una promesa entre Ren y Aoi. El lunes, la empresa congela la mudanza y las comunicaciones empiezan a caer. El miércoles, las naves aparecen sobre la Tierra.
+La posible mudanza y los sentimientos no confesados de Aoi marcan los últimos días de normalidad. Una notificación registra el perfil de Ren; el 0,9 % aparece en su laptop y los valores 1,1 %, 1,4 % y 1,7 % en su teléfono. Ren no ve los primeros tres; en el capítulo 8 descubre el 1,7 % y se lo muestra a Aoi. El domingo, la familia vive un día normal y el festival de verano termina con una promesa: Aoi conserva el llavero de gato y Ren la estrella. Las comunicaciones empiezan a fallar el lunes. El martes, antes de la llamada de la empresa, Ren dice a su familia que no quiere mudarse; la empresa congela el traslado, no lo cancela.
 
 ### Clímax
 
@@ -51,7 +51,9 @@ Las pantallas de todo el planeta se encienden y una voz neutra anuncia:
 
 **“EVALUACIÓN APROBADA.”**
 
-Ren siente una presión en el pecho, como si algo muy por encima de las nubes hubiera girado la cabeza hacia él. Nadie sabe su nombre. Ni siquiera el cielo.
+**“PREPÁRENSE PARA LA CLASIFICACIÓN.”**
+
+Al llegar las naves, Aoi intenta llamar a su madre y a su abuela, que siguen en el hospital, pero no hay señal. Decide quedarse temporalmente con los Aizaki mientras esperan una comunicación o una ruta segura. Ren recuerda el 1,7 % y la advertencia del 1 %; no sabe qué mide la cifra, pero siente que algo lo encontró. La voz no pronuncia su nombre. Algo parece haberlo reconocido sin identificarlo por completo. Aoi le toma la mano una sola vez; las estructuras negras se inclinan como si fueran a escuchar.
 
 **FIN DEL ARCO 1.**
 

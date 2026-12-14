@@ -3,7 +3,7 @@
 > **Proyecto:** RESONANCIA: El Último Asiento Frente a la Arena  
 > **Arco:** 1 — El Cielo Antes de Romperse, capítulos 1–9  
 > **Fecha del plan:** 13 de diciembre de 2026  
-> **Estado:** plan aprobado para implementación; la prosa y la biblia todavía no han sido corregidas con este plan.  
+> **Estado:** fases 0–6 completadas; fases 7–8 pendientes. Las fases 1–6 requieren revisión del autor antes de considerarse aprobadas.
 > **Modo de uso:** ejecutar **una fase por vez**, revisar el resultado y marcar el estado antes de continuar.
 
 ---
@@ -89,15 +89,17 @@ Estas decisiones sustituyen las ambigüedades detectadas durante la revisión. D
 
 | Fase | Trabajo | Depende de | Estado |
 |---|---|---|---|
-| 0 | Preparación y línea base | Ninguna | Pendiente |
-| 1 | Decisiones de canon en la biblia | 0 | Pendiente |
-| 2 | Continuidad de los caps. 1–3 | 1 | Pendiente |
-| 3 | Continuidad de los caps. 4–6 | 1 y 2 | Pendiente |
-| 4 | Caps. 7–8 y enlaces posteriores | 1–3 | Pendiente |
-| 5 | Prosa y ritmo de los caps. 1–8 | 2–4 | Pendiente |
-| 6 | Reescritura controlada del clímax, cap. 9 | 1–5 | Pendiente |
+| 0 | Preparación y línea base | Ninguna | Completada |
+| 1 | Decisiones de canon en la biblia | 0 | Completada; revisión del autor pendiente |
+| 2 | Continuidad de los caps. 1–3 | 1 | Completada; revisión del autor pendiente |
+| 3 | Continuidad de los caps. 4–6 | 1 y 2 | Completada; revisión del autor pendiente |
+| 4 | Caps. 7–8 y enlaces posteriores | 1–3 | Completada; revisión del autor pendiente |
+| 5 | Prosa y ritmo de los caps. 1–8 | 2–4 | Completada; revisión del autor pendiente |
+| 6 | Reescritura controlada del clímax, cap. 9 | 1–5 | Completada; revisión del autor pendiente |
 | 7 | Formato y sincronización documental | 2–6 | Pendiente |
 | 8 | QA final y aprobación | Todas | Pendiente |
+
+> **Verificación de estado (13/12/2026):** la Fase 0 consta en el commit `4c8a67f` y en la línea base de este documento; la Fase 1 está implementada en `01`, `04`, `07` y `08`; las fases 2–6 están implementadas en los capítulos y enlaces indicados. “Completada” indica ejecución verificada, no aprobación del autor.
 
 **No ejecutar la Fase 5 antes de terminar las correcciones objetivas:** de lo contrario se pulirán frases que después tendrán que cambiar.
 
@@ -126,12 +128,12 @@ Evitar pérdida de trabajo y establecer una referencia comprobable antes de edit
 
 ## Tareas
 
-- [ ] Revisar `git status` para identificar trabajo previo del usuario.
-- [ ] No borrar ni sobrescribir cambios ajenos.
-- [ ] Ejecutar `Utilidades/contar-palabras.ps1` y guardar los valores iniciales.
-- [ ] Ejecutar `Utilidades/auditar-duplicados.ps1 -SoloArcos 1`.
-- [ ] Confirmar que las decisiones D01–D12 coinciden con la voluntad del autor.
-- [ ] Anotar cualquier contradicción nueva sin resolverla por iniciativa propia.
+- [x] Revisar `git status` para identificar trabajo previo del usuario.
+- [x] No borrar ni sobrescribir cambios ajenos.
+- [x] Ejecutar `Utilidades/contar-palabras.ps1` y guardar los valores iniciales.
+- [x] Ejecutar `Utilidades/auditar-duplicados.ps1 -SoloArcos 1`.
+- [x] Confirmar que las decisiones D01–D12 coinciden con la voluntad del autor.
+- [x] Anotar cualquier contradicción nueva sin resolverla por iniciativa propia.
 
 ## Criterio de aceptación
 
@@ -160,11 +162,11 @@ Actualizar primero las reglas para que las correcciones de prosa tengan una fuen
 
 ### 1.1 Narración
 
-- [ ] Sustituir la regla de tercera limitada como sistema único por **omnisciente cinematográfico**.
-- [ ] Mantener a Ren como foco predominante, no como límite absoluto.
-- [ ] Eliminar “cap. 24, única excepción” de `04`, `07` y `08`.
-- [ ] Explicar que los caps. 2 y 24, los cortes al consejo y las panorámicas globales son usos válidos del narrador.
-- [ ] Añadir la regla de legibilidad D05: foco claro por secuencia y transiciones limpias.
+- [x] Sustituir la regla de tercera limitada como sistema único por **omnisciente cinematográfico**.
+- [x] Mantener a Ren como foco predominante, no como límite absoluto.
+- [x] Eliminar “cap. 24, única excepción” de `04`, `07` y `08`.
+- [x] Explicar que los caps. 2 y 24, los cortes al consejo y las panorámicas globales son usos válidos del narrador.
+- [x] Añadir la regla de legibilidad D05: foco claro por secuencia y transiciones limpias.
 
 ### 1.2 Escenario inicial
 
@@ -218,11 +220,11 @@ Añadir en `08`, en decisiones cerradas, una entrada fechada que resuma D01–D1
 
 ## Criterios de aceptación
 
-- [ ] Ningún documento vuelve a llamar al cap. 24 “única excepción de POV”.
-- [ ] No queda “tercera persona limitada” como regla incompatible con D04.
-- [ ] No queda una casa “al otro lado de la calle” en el canon inicial.
-- [ ] No queda un intercambio de llaveros invertido.
-- [ ] El protocolo no permite que la Fase 01 comience antes de la Arena.
+- [x] Ningún documento vuelve a llamar al cap. 24 “única excepción de POV”.
+- [x] No queda “tercera persona limitada” como regla incompatible con D04.
+- [x] No queda una casa “al otro lado de la calle” en el canon inicial.
+- [x] No queda un intercambio de llaveros invertido.
+- [x] El protocolo no permite que la Fase 01 comience antes de la Arena.
 
 ## Prompt reutilizable
 
@@ -240,49 +242,49 @@ Reparar geografía, coreografía, lógica del video y continuidad del mismo día
 
 Archivo: `Capitulo 01 - El Chico del Último Asiento.md`.
 
-- [ ] Reescribir la geografía de las líneas 25–41 conforme a D01–D02.
-- [ ] Hacer coherente toda la secuencia del despertar: Aoi grita desde su habitación, cruza por la repisa y despierta a Ren. Eliminar la afirmación de que Miyako ya la había dejado entrar por la puerta si la escena usa la ventana.
-- [ ] Ajustar también la réplica de Miyako sobre puerta/escalera para que no contradiga la ruta elegida.
-- [ ] Cambiar “Después vine por la puerta” por una referencia al cruce por la repisa si se conserva la enumeración de intentos.
-- [ ] Mantener 6:10, 6:41, 7:05, 7:30, 4:30, 4:47, 5:00–6:40, 7:15 y 7:40.
-- [ ] Sustituir “Del otro lado de la calle” en el cierre por la ventana contigua o el pasillo.
-- [ ] Corregir la lógica gamer: “Necesitaba **llegar** a Plata”, no “volver”.
-- [ ] Sustituir la partida clasificatoria pausada desde la noche anterior por pantalla de resultados, lobby o una partida nueva.
-- [ ] Reparar el chat final: “¿Qué viste?” no puede recibir como respuesta directa “Porque si te lo cuento…”. Usar una evasiva conectada, por ejemplo: “No sé cómo contártelo sin que todo se vuelva real”.
-- [ ] Conservar el temblor posterior al atrapamiento para alinearlo con el cap. 2.
+- [x] Reescribir la geografía de las líneas 25–41 conforme a D01–D02.
+- [x] Hacer coherente toda la secuencia del despertar: Aoi grita desde su habitación, cruza por la repisa y despierta a Ren. Eliminar la afirmación de que Miyako ya la había dejado entrar por la puerta si la escena usa la ventana.
+- [x] Ajustar también la réplica de Miyako sobre puerta/escalera para que no contradiga la ruta elegida.
+- [x] Cambiar “Después vine por la puerta” por una referencia al cruce por la repisa si se conserva la enumeración de intentos.
+- [x] Mantener 6:10, 6:41, 7:05, 7:30, 4:30, 4:47, 5:00–6:40, 7:15 y 7:40.
+- [x] Sustituir “Del otro lado de la calle” en el cierre por la ventana contigua o el pasillo.
+- [x] Corregir la lógica gamer: “Necesitaba **llegar** a Plata”, no “volver”.
+- [x] Sustituir la partida clasificatoria pausada desde la noche anterior por pantalla de resultados, lobby o una partida nueva.
+- [x] Reparar el chat final: “¿Qué viste?” no puede recibir como respuesta directa “Porque si te lo cuento…”. Usar una evasiva conectada, por ejemplo: “No sé cómo contártelo sin que todo se vuelva real”.
+- [x] Conservar el temblor posterior al atrapamiento para alinearlo con el cap. 2.
 
 ## 2.2 Capítulo 2
 
 Archivo: `Capitulo 02 - La Idiota de la Casa de al Lado.md`.
 
-- [ ] Mantener el foco principal en Aoi, ahora válido por D04.
-- [ ] Actualizar “cruzó la calle” y cualquier geografía incompatible.
-- [ ] Hacer que el recuerdo de la infancia con la ventana use la repisa/pasillo.
-- [ ] Unificar el temblor del estuche con el cap. 1: después de atraparlo, no antes, salvo que se muestre expresamente un temblor continuo.
-- [ ] Reparar “También lo oyó” en las líneas 339–343: restaurar el “Otra vez…” del profesor o identificar claramente el sonido, quién lo oye y quién se queda quieto.
-- [ ] Mantener a la profesora del recuerdo como referencia para corregir después el cap. 30.
-- [ ] No repetir innecesariamente el despertar y el examen completos del cap. 1; la poda profunda se hará en la Fase 5, pero no conservar contradicciones entre ambas versiones.
+- [x] Mantener el foco principal en Aoi, ahora válido por D04.
+- [x] Actualizar “cruzó la calle” y cualquier geografía incompatible.
+- [x] Hacer que el recuerdo de la infancia con la ventana use la repisa/pasillo.
+- [x] Unificar el temblor del estuche con el cap. 1: después de atraparlo, no antes, salvo que se muestre expresamente un temblor continuo.
+- [x] Reparar “También lo oyó” en las líneas 339–343: restaurar el “Otra vez…” del profesor o identificar claramente el sonido, quién lo oye y quién se queda quieto.
+- [x] Mantener a la profesora del recuerdo como referencia para corregir después el cap. 30.
+- [x] No repetir innecesariamente el despertar y el examen completos del cap. 1; la poda profunda se hará en la Fase 5, pero no conservar contradicciones entre ambas versiones.
 
 ## 2.3 Capítulo 3
 
 Archivo: `Capitulo 03 - El Chico que Nunca Terminaba las Peleas.md`.
 
-- [ ] Ajustar la descripción de Aoi entre las ventanas a la repisa/pasillo.
-- [ ] Sustituir “Todo el colegio sabía…” por una reputación limitada que no destruya su invisibilidad ni la novedad del video.
-- [ ] Explicar cómo Aoi conoce los detalles de la pelea: la vio, el chico se los contó o recibió una primera grabación.
-- [ ] Justificar que Ren permita la grabación: duda, cálculo fallido o negativa a arrebatar el teléfono por no repetir violencia. No hacerlo pasivo por conveniencia del argumento.
-- [ ] Aclarar que “no terminar una pelea” significa no seguir castigando cuando el peligro terminó, no que los agresores nunca se marchen.
-- [ ] Mejorar la claridad espacial de la pelea con una lectura concreta del entorno o de intenciones; no añadir golpes por añadir.
-- [ ] Convertir en diálogo las líneas 325, 377, 385 y 397–399.
-- [ ] Corregir la mayúscula después de dos puntos en la línea 410.
+- [x] Ajustar la descripción de Aoi entre las ventanas a la repisa/pasillo.
+- [x] Sustituir “Todo el colegio sabía…” por una reputación limitada que no destruya su invisibilidad ni la novedad del video.
+- [x] Explicar cómo Aoi conoce los detalles de la pelea: la vio, el chico se los contó o recibió una primera grabación.
+- [x] Justificar que Ren permita la grabación: duda, cálculo fallido o negativa a arrebatar el teléfono por no repetir violencia. No hacerlo pasivo por conveniencia del argumento.
+- [x] Aclarar que “no terminar una pelea” significa no seguir castigando cuando el peligro terminó, no que los agresores nunca se marchen.
+- [x] Mejorar la claridad espacial de la pelea con una lectura concreta del entorno o de intenciones; no añadir golpes por añadir.
+- [x] Convertir en diálogo las líneas 325, 377, 385 y 397–399.
+- [x] Corregir la mayúscula después de dos puntos en la línea 410.
 
 ## Criterios de aceptación
 
-- [ ] El lector puede dibujar las casas y entender el cruce de Aoi.
-- [ ] Caps. 1 y 2 narran el mismo examen sin cambiar el instante del temblor.
-- [ ] No queda una contradicción Plata/Bronce ni una partida online imposible.
-- [ ] El video existe porque Ren toma una decisión comprensible, no porque olvida su objetivo.
-- [ ] Aoi tiene una fuente para conocer la pelea.
+- [x] El lector puede dibujar las casas y entender el cruce de Aoi.
+- [x] Caps. 1 y 2 narran el mismo examen sin cambiar el instante del temblor.
+- [x] No queda una contradicción Plata/Bronce ni una partida online imposible.
+- [x] El video existe porque Ren toma una decisión comprensible, no porque olvida su objetivo.
+- [x] Aoi tiene una fuente para conocer la pelea.
 
 ## Prompt reutilizable
 
@@ -298,44 +300,44 @@ Ordenar el protocolo, la ambientación y la lógica de escena antes de trabajar 
 
 ## 3.1 Capítulo 4
 
-- [ ] Sustituir **“FASE 01 INICIADA”** por **“REGISTRO PRELIMINAR INICIADO”** o **“SEGUIMIENTO ACTIVADO”**, según la terminología fijada en `04`.
-- [ ] Mantener 0,9 % en la laptop y sin que Ren lo vea.
-- [ ] Cambiar “fila vacía” por “campo de clasificación vacío” o formulación equivalente.
-- [ ] Eliminar la doble presentación del título “El humano que no pelea” de las líneas 121 y 145–147.
-- [ ] Unificar el pensamiento `**Demasiado tarde para eso.**` con el formato de pensamientos; no debe parecer mensaje del sistema.
-- [ ] Integrar los reportes de Yui en diálogo atribuido o en narración clara.
-- [ ] Unificar el foro con el formato elegido para mensajes/citas; evitar mezclar comillas y estilos sin regla.
-- [ ] Hacer creíble la transición al sueño antes de que la laptop se encienda; no basta con contar quince segundos y declarar que ya duerme.
+- [x] Sustituir **“FASE 01 INICIADA”** por **“REGISTRO PRELIMINAR INICIADO”** o **“SEGUIMIENTO ACTIVADO”**, según la terminología fijada en `04`.
+- [x] Mantener 0,9 % en la laptop y sin que Ren lo vea.
+- [x] Cambiar “fila vacía” por “campo de clasificación vacío” o formulación equivalente.
+- [x] Eliminar la doble presentación del título “El humano que no pelea” de las líneas 121 y 145–147.
+- [x] Unificar el pensamiento `**Demasiado tarde para eso.**` con el formato de pensamientos; no debe parecer mensaje del sistema.
+- [x] Integrar los reportes de Yui en diálogo atribuido o en narración clara.
+- [x] Unificar el foro con el formato elegido para mensajes/citas; evitar mezclar comillas y estilos sin regla.
+- [x] Hacer creíble la transición al sueño antes de que la laptop se encienda; no basta con contar quince segundos y declarar que ya duerme.
 
 ## 3.2 Capítulo 5
 
-- [ ] Mantener Japón como residencia.
-- [ ] Cambiar la oferta a **“Corea o Canadá. Aún no está definido”**, sin añadir otro país innecesario.
-- [ ] Sustituir “No está decidido sin ustedes” por “No lo decidiremos sin ustedes” o equivalente natural.
-- [ ] Delimitar con `***` el retorno de Aoi a Ren antes de “Cuando entró a su casa, Ren miró al cielo”.
-- [ ] Unificar el bloque de alerta global con el formato de sistema.
-- [ ] Eliminar o sustituir el motivo de presión en el pecho de la línea 279, reservado para otros capítulos.
-- [ ] Mantener la mudanza como posibilidad, no como hecho consumado.
+- [x] Mantener Japón como residencia.
+- [x] Cambiar la oferta a **“Corea o Canadá. Aún no está definido”**, sin añadir otro país innecesario.
+- [x] Sustituir “No está decidido sin ustedes” por “No lo decidiremos sin ustedes” o equivalente natural.
+- [x] Delimitar con `***` el retorno de Aoi a Ren antes de “Cuando entró a su casa, Ren miró al cielo”.
+- [x] Unificar el bloque de alerta global con el formato de sistema.
+- [x] Eliminar o sustituir el motivo de presión en el pecho de la línea 279, reservado para otros capítulos.
+- [x] Mantener la mudanza como posibilidad, no como hecho consumado.
 
 ## 3.3 Capítulo 6
 
-- [ ] Corregir el examen ya realizado: usar “Tendremos que volver a clases de todos modos” o presentar claramente otro examen.
-- [ ] Reescribir la afirmación de Haru: los procesos naturales pueden ser periódicos; lo anómalo es la ausencia de deriva/variación y la forma exacta de los pulsos.
-- [ ] Corregir “La guardó antes de que Aoi lo viera”: bloquear el teléfono o esconder la tabla con pronombres claros.
-- [ ] Justificar por qué Ren oculta una fila que Aoi ya conoce, o eliminar ese gesto.
-- [ ] Reparar la doble entrada de Yui: ya está en la cocina en la línea 181 y vuelve a entrar en la 227.
-- [ ] Mantener el 1,4 % sin que Ren lo vea.
-- [ ] Convertir las líneas 315–325 al formato de chat `**Aoi:**` / `**Ren:**`; están en casas distintas.
-- [ ] No afirmar que Takumi cancela oficialmente una semana entera de clases si solo ordena a Yui no asistir. Alinear resumen y prosa.
+- [x] Corregir el examen ya realizado: usar “Tendremos que volver a clases de todos modos” o presentar claramente otro examen.
+- [x] Reescribir la afirmación de Haru: los procesos naturales pueden ser periódicos; lo anómalo es la ausencia de deriva/variación y la forma exacta de los pulsos.
+- [x] Corregir “La guardó antes de que Aoi lo viera”: bloquear el teléfono o esconder la tabla con pronombres claros.
+- [x] Justificar por qué Ren oculta una fila que Aoi ya conoce, o eliminar ese gesto.
+- [x] Reparar la doble entrada de Yui: ya está en la cocina en la línea 181 y vuelve a entrar en la 227.
+- [x] Mantener el 1,4 % sin que Ren lo vea.
+- [x] Convertir las líneas 315–325 al formato de chat `**Aoi:**` / `**Ren:**`; están en casas distintas.
+- [x] No afirmar que Takumi cancela oficialmente una semana entera de clases si solo ordena a Yui no asistir. Alinear resumen y prosa.
 
 ## Criterios de aceptación
 
-- [ ] El protocolo del cap. 4 ya no adelanta la Fase 01.
-- [ ] Japón no aparece como destino internacional desde Japón.
-- [ ] No hay examen pendiente sin haber sido presentado.
-- [ ] Yui no se duplica espacialmente.
-- [ ] El chat nocturno conserva medio, emisor y formato.
-- [ ] Los valores 0,9 %, 1,1 % y 1,4 % siguen sin ser conocidos por Ren.
+- [x] El protocolo del cap. 4 ya no adelanta la Fase 01.
+- [x] Japón no aparece como destino internacional desde Japón.
+- [x] No hay examen pendiente sin haber sido presentado.
+- [x] Yui no se duplica espacialmente.
+- [x] El chat nocturno conserva medio, emisor y formato.
+- [x] Los valores 0,9 %, 1,1 % y 1,4 % siguen sin ser conocidos por Ren.
 
 ## Prompt reutilizable
 
@@ -351,28 +353,28 @@ Cerrar correctamente festival, mudanza y sincronización, y alinear los pagos po
 
 ## 4.1 Capítulo 7
 
-- [ ] Mantener el reparto del festival: Aoi/gato, Ren/estrella.
-- [ ] En la línea 395, Aoi debe apretar el **gato**, no la estrella.
-- [ ] No añadir el 1,7 % al cap. 7: pertenece al 8.
-- [ ] Aclarar que Aoi pide una cita o salida especial, no simplemente “verse una vez más”, algo que ya hacen a diario.
-- [ ] Corregir “Cinco jóvenes contra el destino” o aclarar que se refiere a personajes del juego.
-- [ ] Revisar la conversación del “mejor opening”: usar títulos ficticios, una melodía o una referencia concreta, o reducir el intercambio para que no parezca una conversación con marcadores vacíos.
+- [x] Mantener el reparto del festival: Aoi/gato, Ren/estrella.
+- [x] En la línea 395, Aoi debe apretar el **gato**, no la estrella.
+- [x] No añadir el 1,7 % al cap. 7: pertenece al 8.
+- [x] Aclarar que Aoi pide una cita o salida especial, no simplemente “verse una vez más”, algo que ya hacen a diario.
+- [x] Corregir “Cinco jóvenes contra el destino” o aclarar que se refiere a personajes del juego.
+- [x] Revisar la conversación del “mejor opening”: usar títulos ficticios, una melodía o una referencia concreta, o reducir el intercambio para que no parezca una conversación con marcadores vacíos.
 
 ## 4.2 Capítulo 8
 
-- [ ] Cambiar el primer emisor del chat: debe ser **Ren: “¿Estás bien?”**; Aoi responde “Sí…”.
-- [ ] Unificar la hora `23:17` con el sistema de 12 horas usado alrededor, por ejemplo `11:17 p.m.`.
-- [ ] Cambiar “SINCRONÍA EN OBSERVACIÓN” por “SINCRONIZACIÓN EN OBSERVACIÓN”.
-- [ ] Antes de la llamada de la empresa, incluir una intervención breve en la que Ren comunica a sus padres que no desea mudarse.
-- [ ] Takumi debe escuchar esa decisión sin dar un discurso largo. La llamada externa no puede ser la única razón por la que Ren permanece.
-- [ ] Mantener “la empresa congeló la mudanza”.
-- [ ] Cambiar “No nos vamos a mudar” por “De momento no nos mudamos” y “No” por “No ahora”, añadiendo si hace falta que Ren ya expresó su voluntad.
-- [ ] Cambiar “mudanza cancelada” por “mudanza congelada”.
-- [ ] Al final, Ren ve **SINCRONIZACIÓN: 1,7 %**.
-- [ ] Ren recuerda la advertencia “Si ya pasaste el 1 %…”; no necesita conocer los valores anteriores para comprender que 1,7 % supera ese umbral.
-- [ ] Ren se lo muestra a Aoi. Ella conoce ahora el valor concreto.
-- [ ] Para no contradecir la orden de Takumi de avisar sobre fenómenos extraños, incluir una intención clara: Aoi sugiere contarlo a Takumi y Ren acuerda hacerlo a la mañana siguiente. La llegada de las naves impedirá esa conversación.
-- [ ] No convertir a Ren en experto: solo sabe que la cifra supera la advertencia y que lo están observando.
+- [x] Cambiar el primer emisor del chat: debe ser **Ren: “¿Estás bien?”**; Aoi responde “Sí…”.
+- [x] Unificar la hora `23:17` con el sistema de 12 horas usado alrededor, por ejemplo `11:17 p.m.`.
+- [x] Cambiar “SINCRONÍA EN OBSERVACIÓN” por “SINCRONIZACIÓN EN OBSERVACIÓN”.
+- [x] Antes de la llamada de la empresa, incluir una intervención breve en la que Ren comunica a sus padres que no desea mudarse.
+- [x] Takumi debe escuchar esa decisión sin dar un discurso largo. La llamada externa no puede ser la única razón por la que Ren permanece.
+- [x] Mantener “la empresa congeló la mudanza”.
+- [x] Cambiar “No nos vamos a mudar” por “De momento no nos mudamos” y “No” por “No ahora”, añadiendo si hace falta que Ren ya expresó su voluntad.
+- [x] Cambiar “mudanza cancelada” por “mudanza congelada”.
+- [x] Al final, Ren ve **SINCRONIZACIÓN: 1,7 %**.
+- [x] Ren recuerda la advertencia “Si ya pasaste el 1 %…”; no necesita conocer los valores anteriores para comprender que 1,7 % supera ese umbral.
+- [x] Ren se lo muestra a Aoi. Ella conoce ahora el valor concreto.
+- [x] Para no contradecir la orden de Takumi de avisar sobre fenómenos extraños, incluir una intención clara: Aoi sugiere contarlo a Takumi y Ren acuerda hacerlo a la mañana siguiente. La llegada de las naves impedirá esa conversación.
+- [x] No convertir a Ren en experto: solo sabe que la cifra supera la advertencia y que lo están observando.
 
 ## 4.3 Enlaces mínimos fuera del Arco 1
 
@@ -380,38 +382,39 @@ No revisar los arcos completos; solo corregir las contradicciones creadas por el
 
 ### Capítulo 10
 
-- Cambiar “Era la primera vez que no intentaba mentirle para tranquilizarla” por **“Esta vez tampoco intentó ofrecerle una mentira”** o equivalente.
-- Mantener “LA EVALUACIÓN INICIARÁ CUANDO LA ARENA ESTÉ COMPLETA”, pues confirma la nueva secuencia del protocolo.
-- Conservar la continuidad de la mano tomada que vendrá del nuevo cap. 9.
+- [x] Cambiar “Era la primera vez que no intentaba mentirle para tranquilizarla” por **“Esta vez tampoco intentó ofrecerle una mentira”** o equivalente.
+- [x] Mantener “LA EVALUACIÓN INICIARÁ CUANDO LA ARENA ESTÉ COMPLETA”, pues confirma la nueva secuencia del protocolo.
+- [x] Conservar en el cap. 10 la mano tomada; verificar el enlace exacto cuando se reescriba el cap. 9 en la Fase 6.
 
 ### Capítulo 27
 
-- La frase “el gato que Ren le había dado” puede sustituirse por **“el llavero de gato del festival”** para evitar discusiones sobre el origen; no cambiar el poseedor.
+- [x] Sustituir “el gato que Ren le había dado” por **“el llavero de gato del festival”**; conservar el poseedor.
 
 ### Capítulo 30
 
-- Cambiar “el profesor” por **“la profesora”** en el recuerdo idéntico al del cap. 2.
+- [x] Cambiar “el profesor” por **“la profesora”** en el recuerdo idéntico al del cap. 2.
 
 ### Capítulo 31
 
 Antes de que Aoi saque el gato:
 
-- [ ] Ren se desprende o retira la estrella que conservaba desde el festival.
-- [ ] Ren se la devuelve/ofrece a Aoi de forma explícita.
-- [ ] Aoi acepta la estrella.
-- [ ] Después se conserva la acción existente: Aoi saca el gato, dice que ella se queda con la estrella y presta el gato a Ren.
+- [x] Ren se desprende o retira la estrella que conservaba desde el festival.
+- [x] Ren se la devuelve/ofrece a Aoi de forma explícita.
+- [x] Aoi acepta la estrella.
+- [x] Después se conserva la acción existente: Aoi saca el gato, dice que ella se queda con la estrella y presta el gato a Ren.
 
 ### Capítulo 32 y prompt 33
 
-- [ ] Verificar que quedan Ren/gato y Aoi/estrella.
-- [ ] No reescribirlos si ya son coherentes con la nueva secuencia.
+- [x] Verificar que quedan Ren/gato y Aoi/estrella en el cap. 32 y el prompt 33.
+- [x] No reescribir el cap. 32; su cierre es coherente con la secuencia.
+- [x] Corregir en el prompt 33 la regla de POV incompatible con D04 (error directo); conservar Ren/gato y Aoi/estrella.
 
 ## Criterios de aceptación
 
-- [ ] No hay mensaje que Aoi se pregunte y responda a sí misma.
-- [ ] Ren permanece por una decisión propia además de la crisis externa.
-- [ ] Al terminar el cap. 8, Ren y Aoi conocen el 1,7 %; el resto de la familia no conoce todavía el valor.
-- [ ] Festival → cap. 31 → cap. 32 → prompt 33 forma una cadena de objetos sin saltos.
+- [x] No hay mensaje que Aoi se pregunte y responda a sí misma.
+- [x] Ren permanece por una decisión propia además de la crisis externa.
+- [x] Al terminar el cap. 8, Ren y Aoi conocen el 1,7 %; el resto de la familia no conoce todavía el valor.
+- [x] Festival → cap. 31 → cap. 32 → prompt 33 forma una cadena de objetos sin saltos.
 
 ## Prompt reutilizable
 
@@ -427,14 +430,14 @@ Reducir repetición, explicación emocional y gestos comodín sin cambiar los he
 
 ## 5.1 Metas de densidad
 
-| Patrón | Inicio | Meta de esta pasada |
-|---|---:|---:|
-| “Como si…” | 56 | Reducir aproximadamente 60 %; como referencia, máximo 22 en el arco y evitar más de 2–3 por capítulo. |
-| “Por primera vez” | 11 | Conservar 2–3 usos realmente necesarios. |
-| `—Lo sé.` / `—¿Por qué?` / `—No lo sé.` | 9 | Reducir a 3–4 en el arco para dejar margen al resto de la saga. |
-| “Demasiado + adjetivo” | Frecuente | Aplicar los techos de `07`; eliminar intensificadores automáticos. |
-| Motivo emocional de pecho | Caps. 5 y 8 | Retirarlo allí; conservar su uso autorizado en el cap. 9. |
-| Plantilla “No X. No Y. Solo Z.” | Recurrente | Mantenerla solo en picos puntuales; reunir párrafos cuando todo tenga la misma cadencia. |
+| Patrón | Inicio | Meta de esta pasada | Resultado verificado |
+|---|---:|---:|---|
+| “Como si…” | 56 | Reducir aproximadamente 60 %; como referencia, máximo 22 en el arco y evitar más de 2–3 por capítulo. | 22 en el arco (11 en caps. 1–8; cap. 9 sin editar). |
+| “Por primera vez” | 11 | Conservar 2–3 usos realmente necesarios. | 2 en el arco (0 en caps. 1–8; cap. 9 sin editar). |
+| `—Lo sé.` / `—¿Por qué?` / `—No lo sé.` | 9 | Reducir a 3–4 en el arco para dejar margen al resto de la saga. | 4 en el arco (3 en caps. 1–8; cap. 9 sin editar). |
+| “Demasiado + adjetivo” | Frecuente (35 usos de formas “demasiado/a”) | Aplicar los techos de `07`; eliminar intensificadores automáticos. | 11 formas “demasiado/a” en el arco (8 en caps. 1–8; cap. 9 sin editar). |
+| Motivo emocional de pecho | Caps. 5 y 8 | Retirarlo allí; conservar su uso autorizado en el cap. 9. | Retirado en caps. 5 y 8. |
+| Plantilla “No X. No Y. Solo Z.” | Recurrente | Mantenerla solo en picos puntuales; reunir párrafos cuando todo tenga la misma cadencia. | Poda selectiva en caps. 1–8; conservada solo donde aporta énfasis. |
 
 No sustituir una muletilla por otra de forma mecánica. La meta es que la imagen o acción aporte información.
 
@@ -509,11 +512,11 @@ Revisar y, cuando la acción ya baste, eliminar la explicación posterior:
 
 ## Criterios de aceptación
 
-- [ ] Las escenas importantes no explican inmediatamente la emoción que ya mostraron.
-- [ ] Los nueve capítulos no tienen el mismo ritmo de fragmentos y sentencias.
-- [ ] No quedan dos cierres lunares casi literales en los caps. 3–4.
-- [ ] La poda no elimina información necesaria ni decisiones de personaje.
-- [ ] Los recuentos de palabras se actualizan solo después de terminar toda la prosa.
+- [x] Las escenas importantes no explican inmediatamente la emoción que ya mostraron.
+- [x] Los caps. 1–8 tienen cadencias variadas; el cap. 9 se revisará en su Fase 6.
+- [x] No quedan dos cierres lunares casi literales en los caps. 3–4.
+- [x] La poda no elimina información necesaria ni decisiones de personaje.
+- [x] Los recuentos de palabras se actualizarán después de terminar toda la prosa, en la Fase 7.
 
 ## Prompt reutilizable
 
@@ -602,12 +605,12 @@ Desarrollo nuevo recomendado para la expansión:
 
 ## Criterios de aceptación
 
-- [ ] 1.600–2.000 palabras aproximadamente, sin escenas redundantes.
-- [ ] Aoi toma una decisión respecto a su madre y abuela.
-- [ ] Ren no retrocede artificialmente en honestidad.
-- [ ] Una sola acción continua de manos y un remate final dominante.
-- [ ] El cap. 10 puede comenzar sin reescribir su continuidad física.
-- [ ] No se revela nada que corresponda a arcos posteriores.
+- [x] 1.600–2.000 palabras aproximadamente, sin escenas redundantes.
+- [x] Aoi toma una decisión respecto a su madre y abuela.
+- [x] Ren no retrocede artificialmente en honestidad.
+- [x] Una sola acción continua de manos y un remate final dominante.
+- [x] El cap. 10 puede comenzar sin reescribir su continuidad física.
+- [x] No se revela nada que corresponda a arcos posteriores.
 
 ## Prompt reutilizable
 
@@ -884,3 +887,88 @@ Copiar al final de cada ejecución:
 ```
 
 **Regla final:** ninguna IA debe declarar una fase aprobada por sí sola si ha cambiado canon, información que conoce un personaje o estructura de una escena. Esas decisiones requieren revisión del autor.
+
+---
+
+## Informe de ejecución — Fase 2
+
+- Fecha: 13/12/2026.
+- IA/responsable: Kimi K3.1 Pro.
+- Archivos modificados: capítulos 1, 2 y 3 del Arco 1; este documento solo para registrar el estado y el informe.
+- Archivos solo verificados: `01`, `04`, `07` y `08` de la biblia para comprobar las decisiones previas.
+- Decisiones aplicadas: D01–D02, D04–D05 y D12; horas, días, títulos y revelaciones conservados.
+- Correcciones completadas: geografía y cruces por la repisa; despertar; lógica de Plata y lobby; chat final; temblor del estuche; referente de «Otra vez…»; reputación limitada; presencia de Aoi en la pelea; motivación de la grabación; coreografía y diálogos sin raya.
+- Correcciones pendientes: ninguna dentro del alcance de la Fase 2. Las fases 3–8 permanecen pendientes.
+- Nuevas contradicciones detectadas: ninguna dentro del alcance revisado.
+- Palabras antes/después: cap. 1, 2.313 → 2.329; cap. 2, 2.110 → 2.134; cap. 3, 1.204 → 1.362. Total de los tres capítulos: 5.627 → 5.825.
+- Auditorías ejecutadas y resultado: `auditar-duplicados.ps1 -SoloArcos 1`, 0 bloques duplicados y 0 problemas de formato; `git diff --check`, sin errores; búsquedas manuales de las contradicciones de la Fase 2, sin restos.
+- Revisión del autor: PENDIENTE.
+- Siguiente fase autorizada: NO.
+
+---
+
+## Informe de ejecución — Fase 3
+
+- Fecha: 13/12/2026.
+- IA/responsable: OpenCode (GPT-6 Luna).
+- Archivos modificados: capítulos 4, 5 y 6 del Arco 1; este documento para actualizar el estado y registrar el informe.
+- Archivos solo verificados: `04 - Mundo, Arena y Resonancia.md`; auditoría del Arco 1.
+- Decisiones aplicadas: D03, D06, D08 y D12; porcentajes y personajes que los conocen conservados.
+- Correcciones completadas: protocolo preliminar; clasificación; reportes de Yui y publicaciones del foro; transición al sueño; oferta de traslado; alerta global; explicación de Haru; examen ya realizado; tabla no ocultada; entrada de Yui sin duplicación; chat nocturno con medio y emisores claros.
+- Correcciones pendientes: ninguna dentro del alcance de la Fase 3. La continuidad de la mano del cap. 9 con el cap. 10 se verificará después de la Fase 6.
+- Nuevas contradicciones detectadas: ninguna dentro del alcance revisado.
+- Palabras antes/después: no recalculadas; el recuento final se realizará en la Fase 7.
+- Auditorías ejecutadas y resultado: `auditar-duplicados.ps1 -SoloArcos 1`, 0 bloques duplicados y 0 problemas de formato; `git diff --check`, sin errores; búsquedas manuales, sin restos de las contradicciones objetivo.
+- Revisión del autor: PENDIENTE.
+- Siguiente fase autorizada: SÍ (la Fase 4 fue solicitada).
+
+---
+
+## Informe de ejecución — Fase 4
+
+- Fecha: 13/12/2026.
+- IA/responsable: OpenCode (GPT-6 Luna).
+- Archivos modificados: capítulos 7 y 8; capítulos 10, 27, 30 y 31; prompt del capítulo 33; este documento para actualizar el estado y registrar el informe.
+- Archivos solo verificados: capítulo 32 y la continuidad de objetos al cierre del Arco 4.
+- Decisiones aplicadas: D04, D07, D08 y D10; el 1,7 % se muestra solo en el cap. 8 y se comparte únicamente con Aoi.
+- Correcciones completadas: salida especial de Aoi y diálogo concreto sobre openings; llavero correcto en el festival; emisor y hora del chat del cap. 8; sincronización unificada; decisión propia de Ren sobre la mudanza, congelada por la empresa; 1,7 % visto y compartido; intención de contárselo a Takumi; continuidad de los llaveros en los caps. 27, 31 y 32; profesora en el recuerdo del cap. 30; referencia de honestidad del cap. 10; POV incompatible actualizado en el prompt 33 como error directo.
+- Correcciones pendientes: revisar tras la Fase 6 que el contacto de manos del nuevo cap. 9 enlaza con la apertura del cap. 10.
+- Nuevas contradicciones detectadas: ninguna dentro del alcance revisado.
+- Palabras antes/después: no recalculadas; el recuento final se realizará en la Fase 7.
+- Auditorías ejecutadas y resultado: `auditar-duplicados.ps1 -SoloArcos 1`, 0 bloques duplicados y 0 problemas de formato; `git diff --check`, sin errores; búsquedas manuales de los puntos de la Fase 4, sin contradicciones objetivo en los archivos revisados.
+- Revisión del autor: PENDIENTE.
+- Siguiente fase autorizada: NO.
+
+---
+
+## Informe de ejecución — Fase 5
+
+- Fecha: 13/12/2026.
+- IA/responsable: OpenCode (GPT-6 Luna).
+- Archivos modificados: capítulos 1–8 del Arco 1; este documento para actualizar el estado y registrar el informe. El capítulo 9 no se editó.
+- Archivos solo verificados: capítulo 9 para confirmar que quedó intacto y que el trabajo de clímax corresponde a la Fase 6.
+- Decisiones aplicadas: hechos, horas, días, títulos, conocimientos de personajes y revelaciones conservados; no se expandió por cuota.
+- Correcciones completadas: reducción de muletillas y explicaciones posteriores; poda de repeticiones entre escenas y capítulos; cadencias más variadas; ajuste de voces y claridad de Yui/Haru; microediciones indicadas; retiro del motivo emocional de pecho en los caps. 5 y 8; términos regionales sustituidos.
+- Métricas antes/después (Arco 1): “Como si…” 56 → 22; “por primera vez” 11 → 2; formas de “demasiado/a” 35 → 11; respuestas `—Lo sé.` / `—¿Por qué?` / `—No lo sé.` 9 → 4. El cap. 9 permanece sin cambios; sus usos se revisarán en la Fase 6.
+- Correcciones pendientes: la expansión selectiva del cap. 9 y su verificación de ritmo quedan para la Fase 6. El recuento de palabras se pospone a la Fase 7.
+- Nuevas contradicciones detectadas: ninguna dentro del alcance revisado.
+- Auditorías ejecutadas y resultado: `auditar-duplicados.ps1 -SoloArcos 1`, 0 bloques duplicados y 0 problemas de formato; `git diff --check`, sin errores; búsquedas de las microediciones objetivo, sin restos.
+- Revisión del autor: PENDIENTE.
+- Siguiente fase autorizada: NO.
+
+---
+
+## Informe de ejecución — Fase 6
+
+- Fecha: 13/12/2026.
+- IA/responsable: OpenCode (GPT-6 Luna).
+- Archivos modificados: `Capitulo 09 - El Cielo Se Rompió.md`; este documento para actualizar el estado y registrar el informe.
+- Archivos solo verificados: apertura de `Capitulo 10 - El Día Que el Mundo Se Detuvo.md` para comprobar que la mano tomada enlaza con la escena de llegada.
+- Decisiones aplicadas: D08–D11; Ren recuerda el 1,7 % y la advertencia sin inferir reglas, Aoi decide quedarse temporalmente mientras busca contactar con su familia, y la presión no se convierte en marca.
+- Correcciones completadas: se redujeron reacciones colectivas duplicadas; se aclaró que todos entienden el mensaje pero no sus implicaciones; se desarrolló la decisión de Aoi sobre el hospital; Ren responde con incertidumbre honesta; hay una sola toma continua de manos; el nombre no se presenta como conocido por el sistema; cierre dominante en la inclinación de las estructuras.
+- Correcciones pendientes: ninguna dentro del alcance de la Fase 6. La normalización del formato y la sincronización documental quedan para la Fase 7.
+- Nuevas contradicciones detectadas: ninguna dentro del alcance revisado.
+- Palabras antes/después: cap. 9, 1.156 → 1.604.
+- Auditorías ejecutadas y resultado: `auditar-duplicados.ps1 -SoloArcos 1`, 0 bloques duplicados y 0 problemas de formato; `git diff --check`, sin errores.
+- Revisión del autor: PENDIENTE.
+- Siguiente fase autorizada: NO.

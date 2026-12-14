@@ -84,6 +84,8 @@ Información que conoce:
 ✔ Existe la Arena y evalúa individuos.
 ✔ La Arena fue creada para encontrar al Último Observador.
 ✔ Su expediente R-0001 existe desde antes de nacer.
+✔ Al cierre del Arco 1, vio 1,7 % y la advertencia anónima del 1 %; no vio
+  0,9 %, 1,1 % ni 1,4 %.
 
 ✘ No sabe qué es el Corazón del Meteorito.
 ✘ No sabe quién es el Último Observador.
@@ -106,6 +108,7 @@ Información conocida:
 ✔ La Arena mide emociones.
 ✔ Lyra fue enviada por su familia a investigar a Ren (capítulo 27).
 ✔ La abuela sigue frágil y a veces no la reconoce.
+✔ Ren le mostró la sincronización 1,7 % en el capítulo 8.
 
 ✘ No conoce el alcance completo de la misión de Lyra.
 ✘ No sabe qué es el símbolo.
@@ -163,7 +166,9 @@ Arena, pero no conoce el alcance del Proyecto Luna.
 ```
 Takumi: 42–45. Sabe que Ren oculta algo; le enseñó “control antes que fuerza”.
 Miyako: 40–43. Centro emocional; nota más de lo que dice.
-Yui: 13. Gamer, sarcástica; investiga los pulsos lunares y los patrones.
+Yui: 13. Gamer, sarcástica; investiga los pulsos lunares y los patrones. Al
+cierre del Arco 1, ella, Takumi y Miyako no conocen ningún valor concreto de la
+sincronización.
 ```
 
 ## Daichi Moriyama
@@ -287,10 +292,15 @@ Equipo. Confianza creciente. Mika lo molesta, pero lo respeta.
 ```
 Capítulo 1
 El accidente de hace dos años; la mano de Ren tiembla; el callejón que evita.
-Resolver: Arco 5, capítulo 35 (se revela el accidente y que la víctima sobrevivió; su identidad queda pendiente para la secuela).
+El profesor de la sala de maestros murmura “Otra vez…”: textura/semilla
+pendiente, con resolución aún por decidir.
+Resolver: Arco 5, capítulo 35 (se revela el accidente y que la víctima
+sobrevivió; su identidad queda pendiente para la secuela).
 
 Capítulo 1–2
-El glitch del juego de Yui; la abuela de Aoi la confunde.
+El glitch de la partida compartida de Ren y Yui aparece en la computadora de
+Ren; no se atribuye como un fallo exclusivo de Yui. La abuela de Aoi tiene
+momentos de confusión y lucidez.
 Resolver: la abuela en el Arco 10; el glitch puede quedar como textura.
 
 Capítulo 3
@@ -298,15 +308,25 @@ El video del callejón.
 Resolver: la fama de Ren en el Arco 4.
 
 Capítulo 4
-La tabla I.R.; la sincronización al 0,9 %; “si ya pasaste el 1 %...”.
+La tabla I.R.; el registro preliminar 0,9 % aparece en la laptop de Ren sin que
+él lo vea; “si ya pasaste el 1 %...”.
 Resolver: Arco 6, capítulo 43 (100 %).
 
 Capítulo 7
-El llavero de estrella y el de gato; la promesa del festival.
+En el festival, Aoi conserva el llavero de gato y Ren la estrella; promesa de
+una salida a solas antes de que termine el verano. El 1,7 % no aparece todavía.
 Resolver: Arco 9, capítulo 80; Arco 10, capítulo 88.
 
+Capítulo 8
+Ren ve la sincronización 1,7 % en su teléfono y se la muestra a Aoi. La mudanza
+queda congelada el martes, no cancelada.
+
 Capítulo 9
-“EVALUACIÓN APROBADA”; la presión en el pecho.
+“EVALUACIÓN APROBADA”; Aoi intenta contactar a su madre y abuela en el hospital
+y decide quedarse temporalmente con los Aizaki mientras esperan señal o una
+ruta segura. Ren recuerda el 1,7 % y la advertencia del 1 %, responde con
+incertidumbre y siente que algo lo encontró; no aparece una marca física. La
+voz no pronuncia su nombre y las estructuras se inclinan al final.
 Resolver: Arco 4, capítulo 32.
 
 Capítulo 13
@@ -538,6 +558,14 @@ decisiones ya cerradas.
    capítulos 3 y 6 pueden seguir siendo breves si contienen un episodio
    completo; se prioriza la claridad, no alargarlos por una cifra.
 
+### Estado de implementación de CORRECCIONES ARCO 1
+
+Las fases 0–6 están implementadas; la revisión y aprobación del autor siguen
+pendientes. El capítulo 9 tiene 1.604 palabras: Aoi decide quedarse
+temporalmente con los Aizaki mientras intenta contactar a su familia; Ren
+expresa incertidumbre real y la presión no aparece como marca. Las métricas
+finales y la sincronización de capítulos y registros quedan para la Fase 7.
+
 ### Cerradas en revisiones anteriores
 
 - Ryo Tanaka sobrevive a la guerra, gravemente herido y con la mano izquierda perdida.
@@ -588,8 +616,8 @@ la única forma de que el lector siga el ritmo de las pruebas.
 | 4 | jueves | 5 (1.ª parte) | La oferta de trabajo, la caminata con Aoi |
 | 5 | viernes | 5 (2.ª parte) | La confesión interrumpida, sincronización 1,1 % |
 | 6 | sábado | 6 | Los pulsos lunares, sincronización 1,4 % |
-| 7 | domingo | 7 | El día normal, el festival, sincronización 1,7 % |
-| 8-9 | lunes-martes | 8 | La crisis, la mudanza congelada |
+| 7 | domingo | 7 | El día normal y el festival; todavía sin 1,7 % |
+| 8-9 | lunes-martes | 8 | Fallos de comunicación el lunes; el martes Ren ve el 1,7 % y lo comparte con Aoi. La empresa congela la mudanza |
 | 10 | miércoles | 9 | Llegan las naves. "EVALUACIÓN APROBADA" |
 
 ## 9.3 Arco 2 — días de la Arena (semana 2)

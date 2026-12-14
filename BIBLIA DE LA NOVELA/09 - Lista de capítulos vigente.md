@@ -9,23 +9,23 @@ en `06 - Índice de capítulos.md`.
 
 | # | Título | Palabras | Función |
 |---|---|---:|---|
-| 1 | El Chico del Último Asiento | 2.313 | Presenta a Ren, Aoi, la familia y la primera anomalía. |
-| 2 | La Idiota de la Casa de al Lado | 2.110 | POV de Aoi; la abuela, Mika y los satélites. |
-| 3 | El Chico que Nunca Terminaba las Peleas | 1.204 | La filosofía de Ren y la enseñanza de Takumi. |
-| 4 | La Clasificación Invisible | 1.519 | Tabla I.R., video viral y “SIN CLASIFICAR”. |
-| 5 | Lo Que Nunca Pudimos Decir | 1.541 | La mudanza y la confesión interrumpida. |
-| 6 | Señales Sobre la Luna | 1.144 | Los pulsos lunares y la cuenta regresiva. |
-| 7 | El Día Más Normal del Mundo | 1.497 | Última calma, festival y promesa. |
-| 8 | Algo Se Está Acercando | 1.598 | Crisis global y mudanza congelada. |
-| 9 | El Cielo Se Rompió | 1.156 | Llegan las naves; “EVALUACIÓN APROBADA”. |
+| 1 | El Chico del Último Asiento | 2.264 | Presenta a Ren, Aoi, la familia y la primera anomalía. |
+| 2 | La Idiota de la Casa de al Lado | 2.040 | POV de Aoi; la abuela, Mika y los satélites. |
+| 3 | El Chico que Nunca Terminaba las Peleas | 1.331 | La filosofía de Ren y la enseñanza de Takumi. |
+| 4 | La Clasificación Invisible | 1.572 | Tabla I.R., video viral y “SIN CLASIFICAR”. |
+| 5 | Lo Que Nunca Pudimos Decir | 1.478 | La mudanza y la confesión interrumpida. |
+| 6 | Señales Sobre la Luna | 1.135 | Los pulsos lunares y la cuenta regresiva. |
+| 7 | El Día Más Normal del Mundo | 1.418 | Última calma, festival y promesa. |
+| 8 | Algo Se Está Acercando | 1.633 | Crisis global y mudanza congelada. |
+| 9 | El Cielo Se Rompió | 1.604 | Llegan las naves; “EVALUACIÓN APROBADA”. |
 
-**Total del arco:** 14.082 palabras.
+**Total del arco:** 14.475 palabras.
 
 ## Arco 2 — Los Visitantes del Cielo (10–16)
 
 | # | Título | Palabras | Función |
 |---|---|---:|---|
-| 10 | El Día Que el Mundo Se Detuvo | 1.315 | La espera y el anuncio del Protocolo de Arena. |
+| 10 | El Día Que el Mundo Se Detuvo | 1.312 | La espera y el anuncio del Protocolo de Arena. |
 | 11 | La Clasificación del Planeta Tierra | 1.156 | La Tierra como civilización emergente. |
 | 12 | Error de Selección | 1.304 | Ren en proximidad nivel 2; Mika seleccionada. |
 | 13 | El Primer Combatiente Humano | 1.391 | Daichi pierde por no saber detenerse. |
@@ -33,7 +33,7 @@ en `06 - Índice de capítulos.md`.
 | 15 | Aoi También Fue Seleccionada | 1.136 | La prueba de lectura emocional de Aoi. |
 | 16 | La Derrota que Duele de Verdad | 1.298 | Mateo cae por amor; “COMPATIBILIDAD”. |
 
-**Total del arco:** 8.869 palabras.
+**Total del arco:** 8.866 palabras.
 
 ## Arco 3 — La Chica del Fondo de la Arena (17–24)
 
@@ -50,7 +50,7 @@ en `06 - Índice de capítulos.md`.
 
 **Total del arco:** 12.486 palabras.
 
-**Total de los arcos 1-3:** 35.437 palabras.
+**Total de los arcos 1-3:** 35.827 palabras.
 
 ## Arco 4 — El Meteorito de la Luna (25–32)
 
@@ -61,16 +61,16 @@ quedan en `ARCO 4 - EL METEORITO DE LA LUNA/_prompts/ejecutados/`.
 |---|---|---:|---|
 | 25 | Zona Restringida | 1.962 | Lyra lleva a Ren al sector prohibido; escuchan el Proyecto Luna. |
 | 26 | El Meteorito Fantasma | 1.990 | El impacto antiguo y el núcleo que altera la Resonancia. |
-| 27 | El Humano de Resonancia Anómala | 1.968 | El expediente R-0001 y la confesión de Lyra. |
+| 27 | El Humano de Resonancia Anómala | 1.962 | El expediente R-0001 y la confesión de Lyra. |
 | 28 | Quiero Llevarte a Mi Planeta | 1.898 | La oferta de Lyra, la negativa de Ren y el bloqueo. |
 | 29 | Los Que Nunca Regresaron | 2.115 | El patrón de participantes desaparecidos. |
 | 30 | El Último Asiento | 1.958 | Ren deja de esconderse; el sistema lo reubica. |
-| 31 | La Decisión | 2.323 | Ren decide investigar la Luna y se forma el grupo. |
+| 31 | La Decisión | 2.353 | Ren decide investigar la Luna y se forma el grupo. |
 | 32 | La Puerta Prohibida | 2.668 | La cámara, la inscripción y el consejo lo nombra “el heredero”. |
 
-**Total del arco:** 16.882 palabras.
+**Total del arco:** 16.906 palabras.
 
-**Total de los arcos 1-4:** 52.319 palabras.
+**Total de los arcos 1-4:** 52.733 palabras.
 
 ## Arco 5 — El Último Asiento (33–40)
 
