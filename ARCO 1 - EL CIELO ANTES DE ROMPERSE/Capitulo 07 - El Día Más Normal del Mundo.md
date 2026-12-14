@@ -1,6 +1,6 @@
 # RESONANCIA: El Último Asiento Frente a la Arena
 
-## ARCO 1 — EL CIELO ANTES DE ROMPERSE
+## ARCO 1 - EL CIELO ANTES DE ROMPERSE
 
 ## Capítulo 07 - El Día Más Normal del Mundo
 
@@ -16,7 +16,7 @@ Sobre la mesa había pancakes torcidos, fruta cortada, jugo, pan tostado y una c
 
 Yui levantó un tenedor.
 
-—Apoyo la resistencia civil con sirope.
+—Apoyo la resistencia civil con miel.
 
 Takumi, aún serio, aceptó servir jugo.
 
@@ -78,7 +78,7 @@ Aoi se reía tanto que falló un salto sencillo y perdió una vida.
 
 Miyako narraba desde el sofá como si estuviera viendo un drama histórico.
 
-—Cinco jóvenes contra el destino, pero uno no sabe distinguir izquierda de derecha.
+—Cinco personajes del juego contra el destino, pero uno no sabe distinguir izquierda de derecha.
 
 —Soy tu hijo —protestó Ren.
 
@@ -102,21 +102,13 @@ Takumi lo pensó un segundo.
 
 —Si la tostadora tuviera mala postura, sí.
 
-La risa llenó la sala. Fue una risa simple, doméstica, de esas que no necesitan explicación.
-
-Ren la guardó en algún lugar silencioso de sí mismo.
+La risa llenó la sala. Ren bajó la mirada al control, sonriendo todavía.
 
 Nadie mencionó la tabla I.R. en todo el día. Ni el video. Ni las noticias.
 
-Fue el mejor día en semanas.
-
 ***
 
-Por la tarde fueron al parque del barrio.
-
-Nada épico. Nada sobrenatural.
-
-Solo bicicletas, perros corriendo, niños cayéndose y levantándose, vendedores ofreciendo brochetas, parejas sacándose fotos junto al lago artificial.
+Por la tarde fueron al parque del barrio. No pasó nada épico ni sobrenatural: bicicletas, perros corriendo, niños cayéndose y levantándose, vendedores ofreciendo brochetas y parejas sacándose fotos junto al lago artificial.
 
 Vida común.
 
@@ -132,7 +124,7 @@ Aoi revisó el teléfono una vez. Ningún mensaje. Lo guardó sin decir nada.
 
 —¿Cuál es el mejor opening de anime de la década? —preguntó Ren.
 
-Aoi lo miró como si hubiera cometido una falta moral.
+Aoi puso los ojos en blanco.
 
 —¿Quieres destruir nuestra amistad?
 
@@ -140,9 +132,9 @@ Aoi lo miró como si hubiera cometido una falta moral.
 
 —La verdad es que tu gusto necesita tutoría.
 
-—El mío tiene mejor letra.
+—"Niebla Carmesí" tiene mejor letra.
 
-—El mío tiene mejor ruptura emocional.
+—"Órbita de Sal" tiene un estribillo que te deja mirando el techo.
 
 —Tu playlist necesita terapia.
 
@@ -152,11 +144,7 @@ Rieron hasta quedarse sin argumento.
 
 En una banca bajo un árbol, Aoi apoyó la cabeza en su hombro unos segundos.
 
-Ren se quedó inmóvil.
-
-No porque no quisiera moverse.
-
-Porque quería que el momento durara.
+Ren se quedó inmóvil mientras el ruido del parque seguía a su alrededor.
 
 —Quiero acordarme de este día —murmuró ella.
 
@@ -186,19 +174,7 @@ Al volver, cenaron ramen instantáneo en la sala viendo una comedia absurda.
 
 Miyako rió fuerte. Yui casi se ahogó de risa. Takumi sonrió sin disimulo. Aoi se limpió una lágrima de tanto reír.
 
-Ren pensó: esto es hogar.
-
-No una dirección. No un país. No una decisión laboral.
-
-Esto.
-
-La gente sentada demasiado cerca, la mesa con vasos distintos, Yui robándole toppings, Aoi ocupando el sofá como si tuviera derechos legales, Miyako fingiendo no mirarlos, Takumi mirando las noticias de reojo aunque intentara no hacerlo.
-
-Más tarde, en su cuarto, Ren escribió en una libreta:
-
-"Hoy fue un día normal. Eso lo hace valioso."
-
-Luego guardó la libreta y se cambió de ropa.
+La mesa estaba llena de vasos distintos. Yui le robaba toppings a Ren; Aoi ocupaba el sofá, mientras Miyako fingía no mirarlos y Takumi seguía las noticias de reojo.
 
 Porque esa noche era el festival.
 
@@ -300,7 +276,7 @@ Aoi le golpeó el brazo con el abanico.
 
 —Justificadísima.
 
-Un niño pequeño tropezó cerca de ellos y Ren lo sostuvo antes de que cayera al suelo. Fue rápido. Natural. Demasiado perfecto.
+Un niño pequeño tropezó cerca de ellos y Ren lo sostuvo antes de que cayera al suelo. El niño le dio las gracias y siguió corriendo.
 
 El niño se fue corriendo después de agradecer.
 
@@ -318,7 +294,7 @@ Ren miró hacia los faroles.
 
 —No siempre.
 
-Aoi sintió que hablaba de algo más grande que el niño.
+Aoi lo observó un instante y no insistió.
 
 ***
 
@@ -338,13 +314,9 @@ Aoi apoyó las manos en la baranda.
 
 Ella no rió.
 
-—Antes de que termine el verano, nos vemos una vez más. Solo nosotros. Sin escaparte, sin llamadas, sin "luego".
+—Antes de que termine el verano, quiero una salida de verdad. Solo nosotros. Sin escaparte, sin llamadas, sin "luego".
 
-Ren percibió el peso real de esa frase.
-
-No era una salida.
-
-Era una cuenta regresiva.
+Ren tardó en responder. Aoi mantuvo la vista en la baranda.
 
 —Te lo prometo.
 
@@ -392,7 +364,7 @@ Aoi siguió su mirada, pero el siguiente estallido llenó el cielo de humo y col
 
 —Sí.
 
-Aoi apretó el llavero de estrella entre los dedos.
+Aoi apretó el llavero de gato entre los dedos.
 
 —Entonces no vuelvas a mentirme para tranquilizarme.
 
@@ -418,8 +390,6 @@ Cuando bajaron del puente, Aoi guardó el llavero de gato en su bolso y señaló
 
 —Fue tu culpa.
 
-Volvieron a reír, pero esta vez Ren sintió algo distinto.
-
-Como si la noche hubiera sido hermosa precisamente porque estaba a punto de terminar.
+Volvieron a reír. Los faroles del festival fueron quedando atrás mientras caminaban hacia la salida.
 
 Continuará…

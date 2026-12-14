@@ -1,6 +1,6 @@
 # RESONANCIA: El Último Asiento Frente a la Arena
 
-## ARCO 1 — EL CIELO ANTES DE ROMPERSE
+## ARCO 1 - EL CIELO ANTES DE ROMPERSE
 
 ## Capítulo 02 - La Idiota de la Casa de al Lado
 
@@ -78,17 +78,15 @@ Suspiró.
 
 —Da igual —le dijo a su reflejo—. Ren ni siquiera nota estas cosas.
 
-Se quedó mirándose un segundo más de lo necesario, como si esperara que el espejo le contestara.
-
-No lo hizo.
+El reflejo no respondió.
 
 Antes de salir, se detuvo frente a la habitación de su abuela.
 
 La puerta estaba entreabierta.
 
-Dentro olía a menta y a ropa guardada. Sobre la mesa de noche había un vaso de agua, tres frascos de medicina y una foto en blanco y negro de una mujer joven que se parecía demasiado a su madre.
+Dentro olía a menta y a ropa guardada. Sobre la mesa de noche había un vaso de agua, tres frascos de medicina y una foto en blanco y negro de una mujer joven que se parecía a su madre.
 
-En la puerta había una foto reciente de las dos. Aoi la enderezó.
+En la puerta había una foto reciente de Aoi y su abuela. Aoi la enderezó.
 
 Ayer su abuela la había mirado sin reconocerla.
 
@@ -98,11 +96,11 @@ La silla de siempre seguía junto a la ventana, orientada hacia la calle.
 
 Hacia la casa de los Aizaki.
 
-La abuela nunca lo había dicho en voz alta, pero Aoi sospechaba que aquella silla llevaba ahí más tiempo del que ella podía recordar. Como si la casa hubiera estado esperando a que alguien ocupara la ventana de enfrente.
+La abuela nunca lo había dicho en voz alta, pero Aoi sospechaba que aquella silla llevaba ahí más tiempo del que ella podía recordar. Desde allí se veía la ventana de Ren.
 
 Cerró la puerta sin hacer ruido.
 
-A las 6:41 a.m., Aoi cruzó a la ventana de Ren y lo despertó. No repitió el discurso de siempre; esta vez solo le dijo que el examen era a las 7:30 a.m. y que, si volvía a dormirse, publicaría las fotos de su infancia.
+A las 6:41 a.m., Aoi cruzó por la repisa estrecha entre las casas, entró por la ventana de Ren y lo despertó. No repitió el discurso de siempre; esta vez solo le dijo que el examen era a las 7:30 a.m. y que, si volvía a dormirse, publicaría las fotos de su infancia.
 
 Ren se levantó.
 
@@ -146,9 +144,9 @@ Caminaron una cuadra. Luego Mika, porque era Mika, no pudo contenerse.
 
 —Y tú también lo viste. No me mientas.
 
-—Estaba mirando la luna.
+—Estaba mirando la Luna.
 
-—Claro. La luna. —Mika mordió su pan—. Llevas diez años mirando esa ventana. Ya no es amistad, es vigilancia.
+—Claro. La Luna. —Mika mordió su pan—. Llevas diez años mirando esa ventana. Ya no es amistad, es vigilancia.
 
 —Es costumbre.
 
@@ -180,7 +178,7 @@ Ren se detuvo unos metros adelante y las miró.
 
 Siguieron caminando.
 
-El cielo tenía un color de fotografía vieja, como si alguien hubiera borrado el azul durante la noche.
+El amanecer pasó inadvertido para Aoi.
 
 ***
 
@@ -196,7 +194,7 @@ Ren lo había elegido el primer día de preparatoria.
 
 La profesora había dicho: "Siéntense donde quieran, pero no se acostumbren."
 
-Ren caminó hasta el fondo sin dudar. Dejó la mochila en el suelo, se sentó junto a la ventana y miró hacia afuera como si el aula fuera un lugar temporal.
+Ren caminó hasta el fondo sin dudar. Dejó la mochila en el suelo, se sentó junto a la ventana y mantuvo la vista en el patio.
 
 Aoi lo miró desde la segunda fila.
 
@@ -236,7 +234,7 @@ Aoi sonrió.
 
 _Idiota de la casa de al lado._ Así la llamaba él desde que tenían ocho años.
 
-Todo empezó el día en que ella intentó cruzar de su ventana a la de él, resbaló en el borde y terminó colgada del marco con un zapato perdido en el jardín.
+Todo empezó el día en que ella intentó cruzar por la repisa que cubría el pasillo entre ambas casas, resbaló y terminó colgada del marco de la ventana de Ren, con un zapato perdido en el jardín de abajo.
 
 Ren la había arrastrado hacia adentro sin decir una palabra. Después, cuando Aoi ya estaba de pie en la alfombra, fingiendo que no había pasado nada, él la miró y dijo:
 
@@ -246,23 +244,15 @@ Ella le lanzó un cojín.
 
 Pero él estaba sonriendo.
 
-Años después, Aoi había aprendido que aquella era la forma más parecida a "te quiero" que Ren conocía.
+Años después, Aoi decidió tomar aquello como la forma más parecida a "te quiero" que Ren conocía.
 
 El examen empezó a las 7:30 a.m.
 
-Aoi contestó las primeras preguntas sin pensar demasiado. Luego levantó la vista.
-
-Ren escribía inclinado sobre la hoja, con el ceño fruncido, como si el examen fuera una molestia menor entre dos pensamientos más importantes.
+Aoi respondió las primeras preguntas y levantó la vista. Ren escribía inclinado sobre la hoja, con el ceño fruncido, atento a su examen.
 
 Un estuche salió volando desde unos pupitres más allá. Ren estiró la mano sin mirar y lo atrapó en el aire.
 
-El aula se quedó en silencio un segundo.
-
-Luego todos volvieron a escribir, como si nada.
-
-Aoi no.
-
-Vio lo que nadie más vio: la mano de Ren temblando un segundo antes de cerrarse sobre el estuche.
+El aula enmudeció. Los demás regresaron a sus hojas, pero Aoi vio que, justo después de atrapar el estuche, la mano de Ren tembló.
 
 Él la escondió bajo el pupitre.
 
@@ -288,7 +278,7 @@ Aoi soltó una risa pequeña.
 
 Pero algo en él también era diferente.
 
-Miraba demasiado hacia el cielo.
+No apartaba la mirada del cielo.
 
 —¿Qué pasa?
 
@@ -314,7 +304,7 @@ Aoi frunció el ceño.
 
 Haru giró la libreta. En la última página había una lista de fechas, horas y coordenadas.
 
-—Tres satélites en dos semanas. Todos en la misma zona del cielo.
+—Tres satélites en dos semanas. Comparé sus últimas coordenadas públicas: aparecen en la misma zona del cielo.
 
 —¿La misma zona?
 
@@ -334,13 +324,13 @@ Nadie se rió.
 
 —Exacto.
 
-Mika dejó de jugar con el popote.
+Mika dejó de jugar con la pajita.
 
-También lo oyó. Y esta vez no fue el único que se quedó quieto.
+Desde la sala de maestros llegó la voz apagada de un profesor:
 
-Al otro lado del comedor, Ren miraba la puerta de la sala de maestros.
+—Otra vez…
 
-Aoi supo que él también lo había escuchado.
+La puerta se cerró. Aoi oyó la frase y miró hacia allí. Al otro lado del comedor, Ren también se había detenido, con la vista fija en la puerta.
 
 ***
 
@@ -358,15 +348,13 @@ La encontró despierta.
 
 Eso ya era raro. A esa hora solía dormir.
 
-La anciana estaba sentada en la silla junto a la ventana, con una manta sobre las piernas y la mirada puesta en la casa de enfrente.
+La anciana estaba sentada en la silla junto a la ventana, con una manta sobre las piernas y la mirada puesta en la casa contigua de los Aizaki.
 
 —Abuela.
 
 La anciana giró la cabeza.
 
-Sus ojos, casi siempre nublados, estaban claros.
-
-Demasiado claros.
+Sus ojos, casi siempre nublados, se veían despejados.
 
 —Aoi.
 
@@ -386,15 +374,7 @@ La anciana no parpadeó.
 
 —Siempre elige el sitio desde donde se ve todo.
 
-Un escalofrío le subió por la espalda a Aoi.
-
-No por lo que decía.
-
-Por cómo lo decía.
-
-Como si estuviera recordando algo, no imaginándolo.
-
-Aoi se quedó quieta. Quería que su abuela siguiera hablando. Quería que aquella claridad durara un minuto más, aunque fuera para decir algo que no entendía.
+El escalofrío le recorrió la espalda. Aoi se quedó quieta, con una pregunta en la punta de la lengua y miedo de que su abuela volviera a perderse si respondía.
 
 —¿Abuela?
 
@@ -416,11 +396,11 @@ _¿Otra vez?_
 
 La palabra se le quedó pegada como una astilla.
 
-No era la primera vez que su abuela decía algo así. Había pasado otras veces: una frase clara en medio de la confusión, como una moneda brillando en el fondo de un estanque. Su madre decía que eran "momentos". Aoi nunca le había preguntado qué significaba eso.
+No era la primera vez que su abuela decía algo así. Tenía momentos de lucidez: frases claras en medio de la confusión. Su madre los llamaba "momentos"; Aoi nunca le había preguntado qué significaba.
 
 Tampoco esa tarde.
 
-Desde la ventana de su cuarto, Aoi lo vio cruzar entre los edificios, saltando muros como si alguien lo persiguiera.
+Desde la ventana de su cuarto, Aoi lo vio cruzar entre los edificios, saltando muros sin aminorar.
 
 Lo llamó idiota en voz baja. Sonrió.
 
@@ -434,11 +414,11 @@ A las 6:40 p.m., Mika se fue. Aoi seguía pensando en la voz de su abuela.
 
 ***
 
-A las 7:15 p.m., Aoi cruzó la calle.
+A las 7:15 p.m., Aoi cruzó por la repisa hasta la ventana de Ren.
 
 La casa de los Aizaki estaba encendida. Se oían la voz de Miyako en la cocina y la risa de Yui desde la sala.
 
-Aoi se detuvo en la acera, con la mano a medio levantar hacia una puerta que nunca tocaba.
+Aoi se detuvo junto al marco de la ventana, con una mano apoyada en él.
 
 Quería entrar y contarle a Ren lo de su abuela. Quería que alguien más lo supiera. Pero no sabía cómo decirlo sin que sonara a despedida.
 
@@ -450,7 +430,7 @@ Su abuela era mayor. A veces decía cosas raras. Llevaba años mezclando el pasa
 
 No significaba nada.
 
-Tenía dieciocho años y, por primera vez, la casa de al lado le pareció más lejana que la Luna.
+Tenía dieciocho años y la casa de al lado le pareció más lejana que la Luna.
 
 Antes de entrar, miró hacia su propia casa.
 
@@ -458,6 +438,6 @@ La silla seguía junto a la ventana.
 
 Y por un segundo, juró que su abuela estaba mirando directamente hacia ella.
 
-Aoi empujó la puerta.
+Aoi pasó por la ventana y entró.
 
 Continuará…

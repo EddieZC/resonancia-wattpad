@@ -1,14 +1,20 @@
 # CAPÍTULO 1 — El Chico del Último Asiento
 
-**Arco:** 1 · **Momento:** Día 1 (lunes) · **POV:** Ren · **Extensión:** 2.313 palabras
+**Arco:** 1 · **Momento:** Día 1 (lunes) · **Narración:** omnisciente cinematográfica · **Foco predominante:** Ren · **Extensión:** 2.264 palabras
 
 ## Función
 
 presentar a Ren, su rutina, sus reflejos anormales y el asiento del fondo. Introducir a Aoi, la familia Aizaki y la primera anomalía lunar.
 
-## Resumen
+## Información nueva para el lector
 
-Ren despierta de un sueño con una arena blanca. Aoi entra por la ventana, lo despierta y lo arrastra al examen. En clase, Ren atrapa un estuche en el aire sin mirar; todos lo atribuyen a la suerte, pero a él le tiembla la mano. Por la tarde corre a casa por una partida con Yui, evita el callejón del accidente y llega en tiempo récord. Esa noche ve una línea blanca cruzar la luna. Lejos de la Tierra, un protocolo detecta un “patrón anómalo” y activa una evaluación.
+Ren despierta de un sueño con una arena blanca. Aoi grita desde su habitación, cruza por la repisa, entra por su ventana y lo apura para el examen. En clase, atrapa un estuche en el aire y, después, le tiembla la mano por un recuerdo. Por la tarde corre a casa para recuperar rango con Yui, evita el callejón que lleva dos años esquivando y llega en tiempo récord. El juego muestra un breve glitch en la computadora de Ren. Esa noche, él y Aoi ven una línea blanca cruzar la Luna. Lejos de la Tierra, un protocolo detecta un “patrón anómalo” e inicia el registro remoto.
+
+## Información que conocen los personajes
+
+- Ren conoce el sueño y la línea blanca; no sabe qué significan.
+- Aoi y Ren ven juntos la línea en la Luna. Aoi advierte el temblor de su mano.
+- La familia ve a Takumi atrapar una pluma sin mirar. El motivo de sus reflejos y del temblor de Ren sigue sin explicarse.
 
 ## Personajes que aparecen
 
@@ -23,20 +29,20 @@ Ren despierta de un sueño con una arena blanca. Aoi entra por la ventana, lo de
 
 - Qué es la Resonancia de Ren y por qué la mano le tiembla
 - Qué vio el sistema al detectarlo (la arena del sueño)
-- Qué sabe el profesor que entra en la sala de maestros
 
 ## Preguntas abiertas
 
 - ¿Qué vio Ren en la luna?
 - ¿Qué le abrió la mano?
+- ¿A qué se refería el profesor de la sala de maestros al murmurar “Otra vez…”? Semilla sin pago decidido.
 
-## Pistas sembradas
+## Pistas sembradas y pago previsto
 
 el temblor de la mano, el callejón que evita, el glitch de Yui, la frase “sujeto detectado”.
 
 ## Estado del mundo
 
-- **Momento del arco:** Fase 01 — Clasificación (todavía no anunciada)
+- **Momento del arco:** detección remota; la Fase 01 de Clasificación todavía no es pública
 - **Línea del arco:** Día 1 (lunes)
 
 ---

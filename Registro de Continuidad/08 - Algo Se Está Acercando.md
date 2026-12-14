@@ -1,14 +1,21 @@
 # CAPÍTULO 8 — Algo Se Está Acercando
 
-**Arco:** 1 · **Momento:** Día 8-9 (lunes-martes) · **POV:** Ren · **Extensión:** 1.598 palabras
+**Arco:** 1 · **Momento:** Día 8-9 (lunes-martes) · **Narración:** omnisciente cinematográfica · **Foco predominante:** Ren · **Extensión:** 1.633 palabras
 
 ## Función
 
 escalar la crisis, cerrar la trama de la mudanza y preparar la llegada de las naves.
 
-## Resumen
+## Información nueva para el lector
 
-La empresa congela la mudanza por la crisis. Los perros ladran, los pájaros se van y las comunicaciones caen por zonas. Aoi se queda en casa Aizaki porque su madre sigue en el hospital con su abuela. La televisión muestra una sombra colosal cruzando las nubes: “No estamos solos”. Ren y Aoi se prometen no fingir que nada cambió. El teléfono vibra con **SINCRONIZACIÓN: 1.7 %**.
+El lunes empiezan los fallos de comunicación. El martes, Ren dice a sus padres que no quiere mudarse y la empresa congela el traslado. Aoi se queda en casa Aizaki mientras su madre acompaña a su abuela en el hospital. Las pantallas muestran una sombra sobre la costa y el mensaje “No estamos solos”. Ren promete a Aoi que no fingirá que nada cambió. Esa noche ve **SINCRONIZACIÓN: 1,7 %** en su teléfono y se lo muestra; acuerdan contárselo a Takumi por la mañana.
+
+## Información que conocen los personajes
+
+- Ren ve el 1,7 % y la advertencia del 1 %; no entiende qué mide el porcentaje.
+- Aoi conoce el 1,7 % porque Ren se lo muestra y sabe que supera el umbral mencionado en la advertencia.
+- Takumi, Miyako y Yui no conocen todavía un valor concreto de sincronización.
+- La empresa congeló la mudanza el martes; la oferta no está cancelada.
 
 ## Personajes que aparecen
 
@@ -20,16 +27,15 @@ La empresa congela la mudanza por la crisis. Los perros ladran, los pájaros se 
 
 ## Secretos que siguen ocultos
 
-- Que la empresa congela la mudanza
-- Que hay una sombra colosal sobre las nubes
 - Qué le pasa a la madre de Aoi
+- Qué son los fallos de comunicación y la sombra que aparece sobre la costa
 
 ## Preguntas abiertas
 
 - ¿Qué son las zonas que se apagan?
 - ¿Por qué la madre de Aoi sigue en el hospital?
 
-## Pistas sembradas
+## Pistas sembradas y pago previsto
 
 la presencia que ya está aquí.
 

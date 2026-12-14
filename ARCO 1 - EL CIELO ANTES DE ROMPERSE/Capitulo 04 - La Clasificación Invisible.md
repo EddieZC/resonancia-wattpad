@@ -1,6 +1,6 @@
 # RESONANCIA: El Último Asiento Frente a la Arena
 
-## ARCO 1 — EL CIELO ANTES DE ROMPERSE
+## ARCO 1 - EL CIELO ANTES DE ROMPERSE
 
 ## Capítulo 04 - La Clasificación Invisible
 
@@ -14,25 +14,13 @@ Abrió con una notificación.
 
 **"Tu perfil ha sido actualizado."**
 
-Ren despertó de golpe, con el celular iluminándole media cara y el corazón golpeándole las costillas como si hubiera corrido una cuadra.
+Ren despertó de golpe. El celular le iluminaba media cara y el corazón le golpeaba las costillas.
 
-No había ninguna aplicación abierta.
-
-No había sonido.
-
-No había remitente.
-
-Solo esa frase.
-
-Blanca.
-
-Limpia.
-
-Imposible.
+No había ninguna aplicación abierta, ni sonido ni remitente. Solo aquella frase, blanca y limpia, imposible en la pantalla.
 
 Cuando desbloqueó el teléfono, la notificación desapareció.
 
-—Genial... —murmuró mientras se frotaba los ojos—. Ahora también alucino tecnología.
+—Genial… —murmuró mientras se frotaba los ojos—. Ahora también alucino tecnología.
 
 Guardó el celular.
 
@@ -98,9 +86,7 @@ Sirvió leche caliente en una vieja taza decorada con pequeños planetas.
 
 Se acercó y, casi por costumbre, le acomodó el flequillo como hacía cuando era pequeño.
 
-—Pasos lentos.
-
-—Como si quisieras que el miedo no te escuchara.
+—Todavía bajas igual cuando algo te preocupa —dijo.
 
 Ren bajó la mirada.
 
@@ -114,7 +100,7 @@ El calor empezó a devolverle algo de tranquilidad.
 
 Ren asintió lentamente.
 
-**Demasiado tarde para eso.**
+*Demasiado tarde para eso.*
 
 ***
 
@@ -142,15 +128,9 @@ Aoi no se rió.
 
 Ren se quedó callado.
 
-—¿Cómo se llama el video? —preguntó.
-
-—"El humano que no pelea" —dijo Aoi.
-
-—Creativo.
-
 —Cuarenta mil personas te vieron, Ren.
 
-—Lo sé.
+—Me cuesta hacerme una idea.
 
 —Y no todas preguntan si es falso.
 
@@ -190,7 +170,7 @@ Ren leyó la sigla.
 
 —Falso —dijo.
 
-—Lo sé.
+Aoi asintió.
 
 —Pero hay miles iguales.
 
@@ -216,7 +196,7 @@ Ren se quedó quieto.
 
 Aoi le dio la vuelta al teléfono.
 
-En la última fila, donde debería estar su nombre, solo había una línea vacía.
+En la última fila, su nombre aparecía sin nivel ni categoría asignados.
 
 **AIZAKI, REN — SIN CLASIFICAR**
 
@@ -238,13 +218,13 @@ Después preguntó:
 
 —¿Te llegó algo anoche?
 
-Ren tardó demasiado en responder.
+Ren tardó en responder.
 
 Ella levantó la vista.
 
 —Ren.
 
-—...
+—…
 
 —Una notificación rara.
 
@@ -266,17 +246,17 @@ No le salió.
 
 Aoi negó con la cabeza.
 
-—Si tú dices que algo fue raro...
+—Si tú dices que algo fue raro…
 
 —Entonces fue raro de verdad.
 
-Ren no recordaba la última vez que alguien hubiera confiado tanto en su criterio.
+Aoi no le pidió pruebas. Ren bajó la vista, incómodo con la confianza que ella depositaba en él.
 
 Antes de que pudiera responder, el profesor entró al salón.
 
 Las conversaciones murieron de golpe.
 
-Y, por primera vez, Ren agradeció que empezara la clase.
+Ren agradeció que empezara la clase.
 
 ***
 
@@ -302,7 +282,7 @@ Ren se tensó.
 
 —Tienes trece años.
 
-—Trece...
+—Trece…
 
 —Y criterio superior.
 
@@ -310,53 +290,21 @@ Ren soltó una risa.
 
 —Eso sigue en discusión.
 
-—Reporte uno.
-
-Levantó otro dedo.
-
-—Observatorios ciudadanos detectaron pulsos repetidos alrededor de la órbita lunar.
+—Reporte uno —dijo Yui, levantando otro dedo—. Comparé los registros públicos de varios observatorios: detectaron pulsos repetidos alrededor de la órbita lunar.
 
 —¿Otra vez?
 
-—Otra vez. Y esta vez no son tres pulsos. Son cuarenta y siete.
+—Otra vez —respondió Yui—. Los registros suman cuarenta y siete, no tres.
 
 Miyako dejó una bandeja con té.
 
 —Eso sí me preocupa.
 
-—Reporte dos.
+—Reporte dos —continuó Yui—. Revisé capturas de usuarios: algunas aplicaciones piden biometría, ritmo cardíaco, micrófono, patrones de sueño y actividad física. No sé a cuántas personas les pasa.
 
-Aplicaciones completamente normales están solicitando permisos muy extraños.
+—Reporte tres —dijo Yui—. En los foros de estrategia empezó a aparecer una palabra nueva: "Sincronización". La repiten junto a porcentajes, pero nadie explica qué mide.
 
-Biometría.
-
-Ritmo cardíaco.
-
-Micrófono.
-
-Patrones de sueño.
-
-Actividad física.
-
-—Reporte tres.
-
-Foros de estrategia empezaron a usar una palabra nueva.
-
-"Sincronía".
-
-Como si pudiera medirse.
-
-El sonido del grifo dejó de escucharse.
-
-Takumi acababa de cerrarlo.
-
-No fue brusco.
-
-Fue lento.
-
-Demasiado lento.
-
-Todos voltearon hacia él.
+Takumi cerró el grifo con un movimiento deliberado. Todos voltearon hacia él.
 
 —¿Papá?
 
@@ -370,7 +318,7 @@ Pero sus ojos parecían estar muy lejos de aquella cocina.
 
 —No respondan encuestas.
 
-—Y si algo aparece solo... me lo dicen inmediatamente.
+—Y si algo aparece solo… me lo dicen inmediatamente.
 
 Yui arqueó una ceja.
 
@@ -380,9 +328,9 @@ Takumi permaneció callado.
 
 Después habló casi para sí mismo.
 
-—Hay cosas...
+—Hay cosas…
 
-—...que nunca deberían saber quiénes somos.
+—…que nunca deberían saber quiénes somos.
 
 El silencio cayó sobre la mesa.
 
@@ -424,13 +372,15 @@ Durante unos segundos solo vio mensajes desordenados.
 
 Después empezó a leer.
 
-> **Brasil:** "Llevo tres noches despertándome exactamente a las 3:07."
+> **Brasil:** _Llevo tres noches despertándome exactamente a las 3:07 a.m._
 
-> **Corea:** "Mi teléfono activó la cámara sin que nadie lo tocara."
+> **Corea:** _Mi teléfono activó la cámara sin que nadie lo tocara._
 
-> **México:** "Reaccioné antes de ver caer un vaso. Fue como si mi cuerpo ya supiera lo que iba a pasar."
+> **México:** _Reaccioné antes de ver caer un vaso. Fue como si mi cuerpo ya supiera lo que iba a pasar._
 
-> **Japón:** "No somos los únicos."
+> **Japón:** _No somos los únicos._
+
+> **Argentina:** _Esto parece una campaña para vender una aplicación. Mañana nadie se va a acordar._
 
 Ren siguió bajando.
 
@@ -444,23 +394,23 @@ Alguien lo había compartido en el hilo.
 
 Debajo, un usuario anónimo había escrito:
 
-> **"Este es el que no se movió."**
+> **Usuario anónimo:** _Este es el que no se movió._
 
 Ren sintió que el estómago se le cerraba.
 
 Un usuario escribió:
 
-> **"No busquen una aplicación."**
+> **Usuario anónimo:** _No busquen una aplicación._
 
 Otro respondió:
 
-> **"Entonces, ¿qué es?"**
+> **Usuario anónimo:** _Entonces, ¿qué es?_
 
 La respuesta apareció unos segundos después.
 
-> **"No es una aplicación."**
+> **Usuario anónimo:** _No es una aplicación._
 
-> **"Es una prueba."**
+> **Usuario anónimo:** _Es una prueba._
 
 Ren siguió leyendo.
 
@@ -468,11 +418,11 @@ El último comentario del hilo acababa de publicarse.
 
 El nombre del usuario era una combinación absurda de números y letras.
 
-> **"Si ya pasaste el 1 %, ya es demasiado tarde."**
+> **Usuario anónimo:** _Si ya pasaste el 1 %, ya es demasiado tarde._
 
 Ren frunció el ceño.
 
-**¿Uno por ciento de qué?**
+*¿Uno por ciento de qué?*
 
 Actualizó la página.
 
@@ -488,7 +438,7 @@ Ren cerró lentamente la laptop.
 
 En la pantalla negra quedó reflejado su rostro.
 
-Y detrás de él...
+Y detrás de él…
 
 la ventana.
 
@@ -522,7 +472,7 @@ Pasaron unos segundos.
 
 Llegó un último mensaje.
 
-**Aoi:** _Si vuelve a pasar algo... me lo dices._
+**Aoi:** _Si vuelve a pasar algo… me lo dices._
 
 **Aoi:** _No te lo guardes._
 
@@ -534,21 +484,15 @@ No escribió:
 
 _"Te lo prometo."_
 
-Porque esa noche, por primera vez...
-
-no estaba seguro de poder cumplir todas sus promesas.
+Esa noche no estaba seguro de poder cumplir todas sus promesas.
 
 Apagó la luz.
 
 La habitación quedó completamente a oscuras.
 
-Cinco segundos.
+Ren se metió en la cama, pero dejó los ojos abiertos, fijos en la laptop. Los primeros segundos se estiraron en la oscuridad. Contó hasta cinco, perdió la cuenta y volvió a empezar.
 
-Diez.
-
-Quince.
-
-La pantalla de la laptop volvió a encenderse.
+El cansancio terminó ganándole. Sus párpados se cerraron y la respiración se le hizo lenta. Mucho después, cuando ya dormía, la pantalla de la laptop volvió a encenderse.
 
 No apareció ningún sistema operativo.
 
@@ -562,18 +506,10 @@ Solo letras blancas sobre un fondo negro.
 
 **SINCRONIZACIÓN: 0,9 %**
 
-**FASE 01 INICIADA**
+**REGISTRO PRELIMINAR INICIADO**
 
 La pantalla se apagó.
 
-En el reflejo del vidrio, la Luna seguía inmóvil.
-
-Demasiado inmóvil.
-
-Como si estuviera esperando.
-
-Ren ya estaba dormido.
-
-Nunca llegó a verlo.
+Ren no despertó. Nunca llegó a verlo.
 
 Continuará…

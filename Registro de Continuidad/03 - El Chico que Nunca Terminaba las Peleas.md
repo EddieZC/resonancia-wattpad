@@ -1,42 +1,46 @@
 # CAPÍTULO 3 — El Chico que Nunca Terminaba las Peleas
 
-**Arco:** 1 · **Momento:** Día 2 (martes) · **POV:** Ren · **Extensión:** 1.204 palabras
+**Arco:** 1 · **Momento:** Día 2 (martes) · **Narración:** omnisciente cinematográfica · **Foco predominante:** Ren · **Extensión:** 1.331 palabras
 
 ## Función
 
 mostrar la filosofía de Ren y la enseñanza de Takumi: control antes que fuerza.
 
-## Resumen
+## Información nueva para el lector
 
-Un chico de primer año es acosado por tres estudiantes. Ren interviene sin golpear: esquiva, desvía y desequilibra hasta que los agresores se van. El chico lo graba sin que Ren lo impida. Aoi le pregunta por qué nunca termina las peleas; Ren responde que, si lo hace, empezará a pelear por sí mismo. Takumi le dice que contener no es reprimir.
+Un chico de primer año es acosado por tres estudiantes. Ren interviene sin golpear: esquiva, desvía y desequilibra hasta que los agresores se van. Aoi presencia la pelea. Ren ve que el chico lo graba, pero no le arrebata el teléfono cuando el peligro ya terminó. Después le explica a Aoi que seguir golpeando sería castigo, no defensa. Takumi reduce su consejo a una advertencia breve.
 
 ## Personajes que aparecen
 
 - Ren
 - Aoi
-- Mika
 - el chico de primer año
 - tres agresores
 - Takumi
 
 ## Secretos que siguen ocultos
 
-- Que Ren sabe pelear y lo esconde
 - Qué le pasó a Ren dos años atrás en el callejón
-- Por qué Takumi repite "control antes que fuerza"
+- Por qué Takumi enseñó a Ren a priorizar el control
+
+## Información que conocen los personajes
+
+- Aoi presenció la pelea y sabe por qué Ren dejó marchar a los agresores.
+- El chico de primer año conservó la grabación; Ren decidió no quitarle el teléfono ni obligarlo a borrarla.
+- Ren sabe pelear, pero no quiere que los demás conozcan su capacidad.
 
 ## Preguntas abiertas
 
 - ¿Qué se le escapó a Ren hace dos años?
-- ¿Quién grabó el video?
+- ¿Quién subirá o compartirá el video?
 
-## Pistas sembradas
+## Pistas sembradas y pago previsto
 
 el video del callejón.
 
 ## Estado del mundo
 
-- **Momento del arco:** Fase 01 — Clasificación
+- **Momento del arco:** registro pasivo; la Fase 01 de Clasificación todavía no es pública
 - **Línea del arco:** Día 2 (martes)
 
 ---

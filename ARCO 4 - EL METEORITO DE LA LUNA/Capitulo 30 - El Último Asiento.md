@@ -18,7 +18,7 @@ Ren se sentó en el mismo sitio de siempre. La última fila, junto al borde, don
 
 Y nadie lo veía a él.
 
-El primer día de preparatoria, el profesor había dicho: "Siéntense donde quieran, pero no se acostumbren". Ren había caminado hasta el fondo sin dudar. No porque quisiera estar solo. Porque desde ahí podía ver la puerta, la ventana y a todas las personas que entraban. Podía medirlas antes de que lo midieran a él.
+El primer día de preparatoria, la profesora había dicho: "Siéntense donde quieran, pero no se acostumbren". Ren había caminado hasta el fondo sin dudar. No porque quisiera estar solo. Porque desde ahí podía ver la puerta, la ventana y a todas las personas que entraban. Podía medirlas antes de que lo midieran a él.
 
 El asiento emitió una línea azul.
 

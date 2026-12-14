@@ -1,6 +1,6 @@
 # RESONANCIA: El Último Asiento Frente a la Arena
 
-## ARCO 1 — EL CIELO ANTES DE ROMPERSE
+## ARCO 1 - EL CIELO ANTES DE ROMPERSE
 
 ## Capítulo 06 - Señales Sobre la Luna
 
@@ -46,11 +46,11 @@ Eso asustó más que la transmisión.
 
 Haru estaba dos filas más adelante, con la libreta apretada contra el pecho y los ojos fijos en la pantalla.
 
-—No son pulsos naturales —murmuró.
+—La repetición sola no los vuelve artificiales —murmuró.
 
 —¿Cómo lo sabes? —preguntó Aoi.
 
-—Porque son iguales. Demasiado iguales. —Pasó una página—. En la naturaleza nada se repite con tanta precisión.
+—Los fenómenos naturales también pueden ser periódicos —murmuró—. Lo extraño es que estos no muestran deriva: la forma y el intervalo se repiten sin variación.
 
 Ren miró la gráfica. Los picos tenían la misma forma, el mismo espacio entre sí.
 
@@ -60,11 +60,9 @@ Como una firma.
 
 Haru tardó en responder.
 
-—Que alguien está contando.
+—Mi hipótesis es que alguien está contando.
 
 Ren miró su teléfono. La tabla I.R. había vuelto a aparecer. En la última fila, su nombre seguía sin clasificación.
-
-La guardó antes de que Aoi lo viera.
 
 ***
 
@@ -106,7 +104,7 @@ Ren tardó en responder.
 
 —Sí.
 
-Fue la primera vez que Aoi lo oyó admitirlo tan directo.
+Ren rara vez admitía que tenía miedo.
 
 No intentó burlarse. No intentó hacerlo sentir mejor con una frase torpe.
 
@@ -118,15 +116,13 @@ El patio seguía lleno de voces, pero entre ellos el silencio se volvió algo s�
 
 —¿Y si mañana todo sigue igual? —preguntó Aoi.
 
-—Entonces tendremos que hacer el examen de todos modos.
+—Entonces tendremos que volver a clases de todos modos.
 
 —Eres imposible.
 
 —Me lo dicen seguido.
 
-Aoi sonrió sin ganas. Luego miró el cielo, como si esperara que la respuesta estuviera escrita entre las nubes.
-
-No lo estaba.
+Aoi sonrió sin ganas y volvió la vista al cielo.
 
 —Mi mamá no ha escrito —dijo de pronto.
 
@@ -178,7 +174,7 @@ Miyako lo notó antes que nadie.
 
 —De contingencia —dijo Takumi, dejando el maletín junto a la puerta—. Copias físicas, protocolos fuera de red, respaldo de documentos.
 
-Yui levantó la cabeza desde la tablet.
+Yui levantó la cabeza desde la tablet, que tenía sobre la mesa.
 
 —O sea: no confíen en sistemas.
 
@@ -186,7 +182,7 @@ Takumi asintió.
 
 —Exacto.
 
-Ren sintió que la palabra pesaba demasiado.
+Ren bajó la mirada a su taza.
 
 Miyako sirvió té para todos, pero apenas probó el suyo.
 
@@ -224,19 +220,19 @@ Takumi tardó en responder.
 
 Ren sintió que la cocina se volvía más pequeña.
 
-La puerta de la cocina se abrió. Yui entró con la tablet apretada contra el pecho.
+Yui giró la tablet hacia ellos.
 
 —Encontré algo —dijo.
 
 Takumi la miró.
 
-—Los pulsos no vienen de la Luna. Vienen de detrás de la Luna.
+—Las coordenadas públicas de varios observatorios sitúan el origen aparente detrás de la Luna. Las comparé en la tablet; no es una imagen directa.
 
 Nadie habló.
 
 —¿Detrás? —repitió Miyako.
 
-—Como si hubiera algo escondido ahí.
+—Eso dice el cálculo —aclaró Yui—. No sabemos qué hay allí.
 
 Yui bajó la voz.
 
@@ -246,27 +242,27 @@ Ren se tensó.
 
 —¿Cómo?
 
-—Tu fila. —Yui miró la pantalla—. Sigue vacía. Pero ahora parpadea.
+—Tu clasificación sigue sin asignarse. —Yui miró la pantalla—. Pero el campo ahora parpadea.
 
 Takumi cerró los ojos un segundo.
 
 —Esta semana no vayas al colegio.
 
-—Papá...
+—Papá…
 
 —Esta semana no vayas.
 
-Yui asintió, sin discutir por primera vez en su vida.
+Yui asintió sin discutir.
 
 ***
 
 A medianoche, Ren recibió un mensaje de Aoi.
 
-**Aoi:** _Mira la luna._
+**Aoi:** _Mira la Luna._
 
 Él se acercó a la ventana. En la casa de al lado, Aoi ya estaba ahí, con las manos sobre el marco y el rostro iluminado por su pantalla.
 
-La luna parecía tranquila.
+La Luna parecía tranquila.
 
 Hasta que no.
 
@@ -310,19 +306,15 @@ Y otra vez.
 
 Uno. Dos. Tres.
 
-Ren contó los intervalos sin querer. Eran exactos. Demasiado exactos.
+Ren contó los intervalos: se repetían sin desviación.
 
-Aoi escribió:
+**Aoi:** _No es un mensaje. Es una cuenta._
 
-—No es un mensaje. Es una cuenta.
+**Ren:** _¿Una cuenta de qué?_
 
-Ren sintió el estómago cerrarse.
+Pasaron unos segundos.
 
-—¿Una cuenta de qué?
-
-Aoi tardó en responder.
-
-—No lo sé. Pero no quiero que llegue a cero.
+**Aoi:** _No lo sé. Pero no quiero que llegue a cero._
 
 En su bolsillo, el teléfono volvió a iluminarse.
 

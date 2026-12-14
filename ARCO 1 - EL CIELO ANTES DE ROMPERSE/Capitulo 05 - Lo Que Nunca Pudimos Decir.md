@@ -1,6 +1,6 @@
 # RESONANCIA: El Último Asiento Frente a la Arena
 
-## ARCO 1 — EL CIELO ANTES DE ROMPERSE
+## ARCO 1 - EL CIELO ANTES DE ROMPERSE
 
 ## Capítulo 05 - Lo Que Nunca Pudimos Decir
 
@@ -10,13 +10,11 @@ La noticia no llegó en una cena solemne.
 
 Llegó en una caja de cartón.
 
-El jueves por la tarde, Ren entró a casa y vio a Takumi revisando archivadores sobre la mesa del comedor. No era desorden. Era algo peor: orden demasiado serio.
+El jueves por la tarde, Ren entró a casa y vio a Takumi organizando documentos sobre la mesa del comedor.
 
 Pasaporte. Contrato. Certificados. Carpetas con etiquetas nuevas.
 
 Miyako estaba en la cocina, pero no cantaba. Eso ya era señal de emergencia doméstica.
-
-El video del callejón seguía circulando. La tabla I.R. seguía apareciendo y desapareciendo en los teléfonos. Pero esa tarde, todo eso quedó en segundo plano.
 
 —¿Pasó algo? —preguntó Ren.
 
@@ -40,11 +38,11 @@ Takumi puso las manos sobre la carpeta principal.
 
 —Me ofrecieron un puesto fuera del país. Es grande, estable y con plazo corto de respuesta.
 
-Ren miró la carpeta como si pudiera morderlo.
+Ren miró la carpeta.
 
 —Fuera… ¿dónde?
 
-—Japón, Corea o Canadá. Aún no está definido.
+—Corea o Canadá. Aún no está definido.
 
 —¿Y cuándo sería?
 
@@ -58,7 +56,7 @@ Yui fue la primera en hablar, porque a veces el humor era su forma de no quebrar
 
 Miyako soltó una risa pequeña, casi sin aire.
 
-—Hija...
+—Hija…
 
 —Es información vital.
 
@@ -76,13 +74,13 @@ Ren se tensó.
 
 Nadie se rió esta vez.
 
-Ren no dijo nada. Pensó en el colegio, en el barrio, en la ventana de Aoi, en la forma en que ella entraba a su casa como si siempre hubiera tenido llave aunque no la tuviera.
+Ren no dijo nada. Pensó en el colegio, en el barrio y en la ventana de Aoi. Ella entraba a su casa sin llave, con la confianza de quien sabía que siempre tendría un lugar allí.
 
 Todo lo normal empezó a parecer prestado.
 
 Takumi lo notó.
 
-—No está decidido sin ustedes —dijo.
+—No lo decidiremos sin ustedes —dijo.
 
 —Pero ya está sobre la mesa —respondió Ren.
 
@@ -138,7 +136,7 @@ Ella soltó una risa sin humor.
 
 Se sentaron frente a la cancha de primaria.
 
-Ren recordaba ese lugar con rodillas raspadas, partidos perdidos y Aoi gritando instrucciones como si dirigiera una final mundial.
+Ren recordaba las rodillas raspadas, los partidos perdidos y a Aoi gritándole instrucciones desde la línea lateral.
 
 —Si te vas… avísame de verdad —dijo ella.
 
@@ -198,17 +196,13 @@ Takumi asintió.
 
 —Entonces piensa rápido. El mundo también se está moviendo.
 
-Al decirlo, ambos miraron por la ventana. Sobre la luna, una luz geométrica se encendió y se sostuvo tres segundos completos antes de apagarse.
+Al decirlo, ambos miraron por la ventana. Sobre la Luna, una luz geométrica se encendió y se sostuvo tres segundos completos antes de apagarse.
 
-Demasiado tiempo para ser un error.
-
-Ren sintió que la decisión de su familia, enorme hacía unos minutos, acababa de volverse pequeña frente a algo mucho más grande.
-
-Y aun así, dolía igual.
+Ren miró la ventana vacía y recordó las carpetas sobre la mesa del comedor. La posibilidad de irse seguía allí.
 
 ***
 
-Al día siguiente, Aoi planificó su confesión como si fuera una misión militar.
+Al día siguiente, Aoi organizó su confesión en una lista de pasos.
 
 Paso uno: llevar comida para tener excusa.
 
@@ -216,13 +210,11 @@ Paso dos: esperar un momento a solas.
 
 Paso tres: hablar antes de acobardarse.
 
-Paso cuatro, no previsto: sobrevivir al universo interrumpiendo.
-
 La mañana empezó mal porque su madre salió temprano para acompañar a su abuela a una revisión médica.
 
 —No es nada grave —le dijo desde la puerta, ajustándose el bolso—. Pero quizá tarde.
 
-Aoi asintió con demasiada fuerza.
+Aoi asintió enseguida.
 
 —Yo me encargo de la casa.
 
@@ -276,19 +268,19 @@ Yui apareció detrás del sofá.
 
 —La empecé, que emocionalmente es lo mismo.
 
-Aoi soltó una risa. Por un momento, la presión en su pecho aflojó.
+Aoi soltó una risa. Los hombros se le aflojaron un poco.
 
 ***
 
 La tarde siguió con una rutina imposible de odiar.
 
-Yui gritaba por una partida injusta. Ren fingía que estudiaba. Aoi lo corregía de verdad. Miyako repartía té y miradas demasiado perceptivas.
+Yui gritaba por una partida injusta. Ren fingía que estudiaba. Aoi lo corregía de verdad. Miyako repartía té y los observaba de reojo.
 
 Cada vez que Aoi intentaba hablar en serio, algo la frenaba.
 
 El ruido. La gente. Sus propios nervios.
 
-Una vez, Ren se inclinó para recoger un lápiz que ella había dejado caer y quedaron demasiado cerca. Aoi pensó: ahora.
+Una vez, Ren se inclinó para recoger un lápiz que ella había dejado caer y quedaron frente a frente. Aoi pensó: *ahora.*
 
 Entonces Yui gritó desde la sala:
 
@@ -308,7 +300,7 @@ Después de cenar, por fin quedaron solos lavando platos.
 
 Agua tibia. Luz baja. Silencio raro.
 
-Aoi secaba un vaso con tanta concentración que parecía estar desactivando una bomba.
+Aoi secaba el mismo vaso sin apartar la vista del fregadero.
 
 Ren la miró de reojo.
 
@@ -344,15 +336,15 @@ Pensó en la mudanza. Pensó en la promesa de no desaparecer. Pensó en todos lo
 
 Ren dejó el vaso que estaba secando.
 
-—Aoi...
+—Aoi…
 
 —Y no es solo por costumbre. Es porque—
 
-ALERTA GLOBAL.
+**ALERTA GLOBAL**
 
-Las pantallas de la casa encendieron solas.
+Las pantallas de la casa se encendieron solas.
 
-"Interferencias simultáneas en redes satelitales. Mantengan la calma."
+**"Interferencias simultáneas en redes satelitales. Mantengan la calma."**
 
 Yui corrió desde la sala con la tablet en la mano.
 
@@ -376,7 +368,7 @@ Más tarde, en la puerta, Aoi intentó recuperar su tono burlón.
 
 Ren parpadeó.
 
-—¿Ibas a confesar algo?
+—Hace rato ibas a decir algo.
 
 —Sí. Que eres pésimo lavando platos.
 
@@ -393,6 +385,8 @@ Aoi no volteó.
 Porque si volteaba, quizá lo decía todo.
 
 —Todavía —respondió.
+
+***
 
 Cuando entró a su casa, Ren miró al cielo.
 

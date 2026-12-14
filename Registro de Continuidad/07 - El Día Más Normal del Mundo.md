@@ -1,14 +1,20 @@
 # CAPÍTULO 7 — El Día Más Normal del Mundo
 
-**Arco:** 1 · **Momento:** Día 7 (domingo) · **POV:** Ren · **Extensión:** 1.497 palabras
+**Arco:** 1 · **Momento:** Día 7 (domingo) · **Narración:** omnisciente cinematográfica · **Foco predominante:** Ren · **Extensión:** 1.418 palabras
 
 ## Función
 
 dar la última calma antes del cambio y consolidar la promesa entre Ren y Aoi.
 
-## Resumen
+## Información nueva para el lector
 
-Miyako declara un domingo de “normalidad obligatoria”. La familia desayuna, juega y va al parque. Ren le dice a Aoi que no quiere irse. Por la noche van al festival de verano; entre fuegos artificiales, Aoi le pide que, antes de que termine el verano, se vean una vez más, solos. Ren lo promete. Una luz geométrica aparece sobre el cielo y desaparece entre el humo. El teléfono marca **SINCRONIZACIÓN: 1.7 %**.
+Miyako declara un domingo de “normalidad obligatoria”. La familia desayuna, juega y va al parque. Ren le dice a Aoi que no quiere irse. En el festival de verano, Aoi le propone una salida a solas antes de que termine el verano y Ren lo promete. Aoi conserva el llavero de gato y Ren la estrella. Una luz geométrica aparece sobre el cielo; el humo de los fuegos artificiales la oculta.
+
+## Información que conocen los personajes
+
+- Ren y Aoi conservan sus llaveros del festival: Aoi, el gato; Ren, la estrella.
+- Ren y Aoi ven una luz que no identifican. Ren le cuenta a Aoi que la vio.
+- Ren no ve ni conoce el valor 1,7 % en este capítulo.
 
 ## Personajes que aparecen
 
@@ -20,15 +26,14 @@ Miyako declara un domingo de “normalidad obligatoria”. La familia desayuna, 
 
 ## Secretos que siguen ocultos
 
-- Que la luz sobre el festival no es un fuego artificial
-- Que Aoi le pide una promesa con fecha
+- La identidad y el origen de la luz geométrica
 
 ## Preguntas abiertas
 
 - ¿Qué era la luz geométrica?
 - ¿Qué le pasa a Yui con el juego?
 
-## Pistas sembradas
+## Pistas sembradas y pago previsto
 
 el llavero de estrella, la promesa y la luz que no es un fuego artificial.
 
