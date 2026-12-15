@@ -97,7 +97,7 @@ Tres días después de la derrota de Mateo, Ren decide sentarse lo más lejos po
 
 Ren sigue evitando el combate. Cuando rescata a Tomo, un chico humano, un alienígena menor lo llama cobarde frente a media grada. La Arena registra una **evasión activa**, pero algunos observadores empiezan a fijarse en él. Takumi le cuenta parte de su propio pasado: también él perdió algo que no supo recuperar. En la competencia gamer, Haru vuelve a competir y Ren anticipa el **91 % de las jugadas ganadoras**; el sistema lo etiqueta como **“SUJETO R”** y el consejo de observadores empieza a investigarlo.
 
-La prueba de compatibilidad entre Ren y Lyra arroja un resultado imposible: **97–99 %**, fuera de rango. El sistema registra una infracción cuando ambos se hablan durante la prueba, pero la sincronía sigue subiendo. El consejo debate si estudiarlo o eliminarlo. Lyra entra al archivo restringido con su designación **L-07** y encuentra el expediente **R-0001**, vinculado a Ren desde antes de que él naciera.
+La prueba de compatibilidad entre Ren y Lyra arroja un resultado imposible: **97–99 %**, fuera de rango. El sistema registra una infracción cuando ambos se hablan durante la prueba, pero la sincronización sigue subiendo. El consejo debate si estudiarlo o eliminarlo. Lyra entra al archivo restringido con su designación **L-07** y encuentra el expediente **R-0001**, vinculado a Ren desde antes de que él naciera.
 
 ### Clímax
 

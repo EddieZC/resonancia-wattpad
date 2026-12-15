@@ -27,9 +27,9 @@ El colegio ve la transmisión del Observatorio Internacional. Haru explica que l
 
 ## Secretos que siguen ocultos
 
-- Que los pulsos no vienen de la Luna sino de detrás
-- Que alguien está contando
-- Qué provoca el parpadeo de la clasificación de Ren
+- Qué hay detrás de la Luna y qué produce los pulsos.
+- Si la cuenta de los pulsos tiene un emisor.
+- Qué provoca el parpadeo de la clasificación de Ren.
 
 ## Preguntas abiertas
 
@@ -42,7 +42,7 @@ la cuenta regresiva y “no quiero que llegue a cero”.
 
 ## Estado del mundo
 
-- **Momento del arco:** Fase 01 — Clasificación
+- **Momento del arco:** registro pasivo; la Fase 01 de Clasificación todavía no es pública
 - **Línea del arco:** Día 6 (sábado)
 
 ---

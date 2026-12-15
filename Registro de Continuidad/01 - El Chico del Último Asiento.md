@@ -32,13 +32,16 @@ Ren despierta de un sueño con una arena blanca. Aoi grita desde su habitación,
 
 ## Preguntas abiertas
 
-- ¿Qué vio Ren en la luna?
-- ¿Qué le abrió la mano?
+- ¿Qué vio Ren en la Luna?
+- ¿Qué le hizo temblar la mano?
 - ¿A qué se refería el profesor de la sala de maestros al murmurar “Otra vez…”? Semilla sin pago decidido.
 
 ## Pistas sembradas y pago previsto
 
-el temblor de la mano, el callejón que evita, el glitch de Yui, la frase “sujeto detectado”.
+El temblor de la mano, el callejón que evita, el glitch de la partida compartida
+de Ren y Yui (la imagen aparece en la computadora de Ren) y la frase “sujeto
+detectado”. El pago del temblor y del callejón se plantea para el Arco 5; el
+sentido del “Otra vez…” sigue pendiente de decisión.
 
 ## Estado del mundo
 

@@ -8,7 +8,7 @@ introducir la mudanza y la confesión interrumpida de Aoi.
 
 ## Información nueva para el lector
 
-Takumi anuncia una oferta de trabajo fuera del país. Aoi se entera y camina con Ren por el barrio; le pide que no desaparezca sonriendo. Esa noche, Takumi le dice a Ren que la decisión no está tomada. Al día siguiente, Aoi prepara su confesión, pero Yui y la rutina familiar la interrumpen. Cuando por fin se queda a solas con Ren en la cocina, una alerta global corta la frase en mitad. El teléfono de Ren marca **SINCRONIZACIÓN: 1.1 %**.
+Takumi anuncia una oferta de trabajo fuera del país: Corea o Canadá, aún sin definir, y dice que no la decidirán sin la familia. Aoi se entera esa misma tarde y camina con Ren por el barrio; le pide que no desaparezca sonriendo. Esa noche, Takumi le dice a Ren que piense qué quiere. Al día siguiente, Aoi prepara su confesión, pero Yui y la rutina familiar la interrumpen. Cuando por fin se queda a solas con Ren en la cocina, una alerta global corta la frase en mitad. El teléfono de Ren marca **SINCRONIZACIÓN: 1,1 %**, pero él no lo ve.
 
 ## Información que conocen los personajes
 
@@ -40,7 +40,7 @@ la promesa de avisar y la confesión que queda pendiente.
 
 ## Estado del mundo
 
-- **Momento del arco:** Fase 01 — Clasificación
+- **Momento del arco:** registro pasivo; la Fase 01 de Clasificación todavía no es pública
 - **Línea del arco:** Día 4-5 (jueves-viernes)
 
 ---

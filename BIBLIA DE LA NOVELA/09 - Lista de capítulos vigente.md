@@ -10,7 +10,7 @@ en `06 - Índice de capítulos.md`.
 | # | Título | Palabras | Función |
 |---|---|---:|---|
 | 1 | El Chico del Último Asiento | 2.264 | Presenta a Ren, Aoi, la familia y la primera anomalía. |
-| 2 | La Idiota de la Casa de al Lado | 2.040 | POV de Aoi; la abuela, Mika y los satélites. |
+| 2 | La Idiota de la Casa de al Lado | 2.040 | Foco en Aoi; la abuela, Mika y los satélites. |
 | 3 | El Chico que Nunca Terminaba las Peleas | 1.331 | La filosofía de Ren y la enseñanza de Takumi. |
 | 4 | La Clasificación Invisible | 1.572 | Tabla I.R., video viral y “SIN CLASIFICAR”. |
 | 5 | Lo Que Nunca Pudimos Decir | 1.478 | La mudanza y la confesión interrumpida. |

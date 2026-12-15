@@ -27,13 +27,13 @@ A las 3:07 a.m., el teléfono de Ren muestra “Tu perfil ha sido actualizado”
 
 ## Secretos que siguen ocultos
 
-- Qué son la tabla I.R. y la sincronización
-- Que los permisos que piden las apps no son normales
+- Qué son la tabla I.R. y la sincronización.
+- El alcance real de los permisos que piden las aplicaciones.
 
 ## Preguntas abiertas
 
 - ¿Quién controla la tabla I.R.?
-- ¿Qué significa "sujeto detectado"?
+- ¿Qué significa “SIN CLASIFICAR”?
 
 ## Pistas sembradas y pago previsto
 

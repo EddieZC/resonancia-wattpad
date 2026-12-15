@@ -250,22 +250,25 @@ Equipo. Confianza creciente. Mika lo molesta, pero lo respeta.
 
 ---
 
-# 5. SECRETOS
+# 5. INFORMACIÓN CONOCIDA Y SECRETOS
 
-## Secretos que conoce el lector
+## Información que conoce el lector
 
 ```
-✔ Hay alienígenas.
-✔ Existe la Resonancia.
-✔ Existe la Arena.
+✔ Al cierre del Arco 1: el lector conoce 0,9 % (laptop), 1,1 %, 1,4 % y
+  1,7 % (teléfono), y la advertencia del 1 %.
+✔ Ren solo vio el 1,7 % y la advertencia del 1 %; se lo mostró a Aoi.
+✔ Llegaron alienígenas. Existe la Resonancia y la Arena.
 ✔ La Arena busca al Último Observador.
 ✔ Ren es el heredero.
 ✔ El símbolo apareció en su mano.
 ```
 
-## Secretos que conocen los protagonistas
+## Información que conocen los protagonistas
 
 ```
+✔ Al cierre del Arco 1, Ren y Aoi conocen el 1,7 % y la advertencia del 1 %.
+✔ Yui, Takumi y Miyako no conocen todavía ningún porcentaje concreto.
 ✔ La Arena mide personas.
 ✔ Hay diferentes civilizaciones.
 ✔ Existe el expediente R-0001.
@@ -273,7 +276,7 @@ Equipo. Confianza creciente. Mika lo molesta, pero lo respeta.
 ✔ El consejo mantiene una contención activa.
 ```
 
-## Secretos ocultos
+## Secretos que siguen ocultos
 
 ```
 ✘ Qué es el Vacío.
@@ -560,11 +563,14 @@ decisiones ya cerradas.
 
 ### Estado de implementación de CORRECCIONES ARCO 1
 
-Las fases 0–6 están implementadas; la revisión y aprobación del autor siguen
+Las fases 0–7 están implementadas; la revisión y aprobación del autor siguen
 pendientes. El capítulo 9 tiene 1.604 palabras: Aoi decide quedarse
 temporalmente con los Aizaki mientras intenta contactar a su familia; Ren
-expresa incertidumbre real y la presión no aparece como marca. Las métricas
-finales y la sincronización de capítulos y registros quedan para la Fase 7.
+expresa incertidumbre real y la presión no aparece como marca. Los capítulos 1–9
+están normalizados; `09` quedó actualizado con el contador real (Arco 1:
+14.475 palabras) y las fichas 01–09, 31 y 32 reflejan la prosa corregida. La
+auditoría automática y las búsquedas manuales pasan; falta la Fase 8 de QA
+final y revisión del autor.
 
 ### Cerradas en revisiones anteriores
 
@@ -610,7 +616,7 @@ la única forma de que el lector siga el ritmo de las pruebas.
 
 | Día abs. | Semana | Cap. | Suceso |
 |---|---|---|---|
-| 1 | lunes | 1 y 2 | Examen, estuche, la línea blanca en la Luna. Caps. 1 y 2 son **el mismo día** (POV Ren / POV Aoi) |
+| 1 | lunes | 1 y 2 | Examen, estuche, la línea blanca en la Luna. Caps. 1 y 2 son **el mismo día** (foco en Ren / foco en Aoi) |
 | 2 | martes | 3 | El callejón, el video, Takumi |
 | 3 | miércoles | 4 | La tabla I.R., "SIN CLASIFICAR", sincronización 0,9 % |
 | 4 | jueves | 5 (1.ª parte) | La oferta de trabajo, la caminata con Aoi |

@@ -41,7 +41,7 @@ la presencia que ya está aquí.
 
 ## Estado del mundo
 
-- **Momento del arco:** Fase 01 — Clasificación
+- **Momento del arco:** registro pasivo; la Fase 01 de Clasificación todavía no es pública
 - **Línea del arco:** Día 8-9 (lunes-martes)
 
 ---

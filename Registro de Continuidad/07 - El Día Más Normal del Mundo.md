@@ -31,7 +31,7 @@ Miyako declara un domingo de “normalidad obligatoria”. La familia desayuna, 
 ## Preguntas abiertas
 
 - ¿Qué era la luz geométrica?
-- ¿Qué le pasa a Yui con el juego?
+- ¿Qué significa la promesa de Aoi?
 
 ## Pistas sembradas y pago previsto
 
@@ -39,7 +39,7 @@ el llavero de estrella, la promesa y la luz que no es un fuego artificial.
 
 ## Estado del mundo
 
-- **Momento del arco:** Fase 01 — Clasificación
+- **Momento del arco:** registro pasivo; la Fase 01 de Clasificación todavía no es pública
 - **Línea del arco:** Día 7 (domingo)
 
 ---

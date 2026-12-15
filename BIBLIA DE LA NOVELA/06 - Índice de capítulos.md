@@ -365,7 +365,7 @@ del consejo.
 
 **Resumen:** La palabra “compatibilidad” aparece sobre ambos como un diagnóstico.
 La prueba exige no hablar, pero Ren y Lyra se comunican igual; el sistema marca
-**COMUNICACIÓN VERBAL: INFRACCIÓN** y Lyra sonríe: “Vale la pena”. La sincronía
+**COMUNICACIÓN VERBAL: INFRACCIÓN** y Lyra sonríe: “Vale la pena”. La sincronización
 sube al **97–99 %** y la pantalla muestra **COMPATIBILIDAD: FUERA DE RANGO**. El
 consejo de observadores debate si estudiarlo o eliminarlo. Se menciona el
 expediente **R-0001**.
@@ -503,7 +503,7 @@ silencio. Pone una condición: no más secretos dentro del grupo. Haru traza la
 ruta, Mika prepara una distracción y Aoi vigila las trampas. Antes de entrar,
 Ren se quita la estrella que llevaba desde el festival y se la devuelve a Aoi.
 Después, ella le presta el llavero de gato y le hace prometer que volverá. En
-el nivel -5, la puerta se abre sola: **“ACCESO CONCEDIDO, SUJETO R.”**
+el piso -5, la puerta se abre sola: **“ACCESO CONCEDIDO, SUJETO R.”**
 
 **Siembra:** la cámara de resonancia, el llavero de gato y la puerta que
 reconoce a Ren.
