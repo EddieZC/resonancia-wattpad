@@ -350,9 +350,15 @@ Ren se quedó a su lado.
 
 Ren bajó la vista.
 
+Ren se quitó de la mochila el llavero de estrella que conservaba desde el festival y se lo ofreció.
+
+—Te devuelvo la estrella.
+
+Aoi la aceptó y cerró los dedos alrededor del metal.
+
 Aoi metió la mano en el bolsillo y sacó el llavero de gato.
 
-—El gato te cuida —dijo Aoi—. Yo me quedo con la estrella.
+—La estrella se queda conmigo. El gato te cuida.
 
 —Eso no es cómo funciona.
 

@@ -33,7 +33,9 @@ Temas centrales:
 - El hogar puede ser una persona, una familia o un planeta entero.
 
 Estilo de narración:
-- Tercera persona centrada principalmente en Ren.
+- Narrador omnisciente cinematográfico, con Ren como foco predominante, no como límite absoluto.
+- Mantener un foco claro por escena o secuencia. Marcar los cambios amplios de lugar, tiempo o conciencia con `***`; evitar alternar conciencias dentro de una misma frase y los pronombres ambiguos.
+- Los capítulos 2 y 24, los cortes al consejo y las panorámicas globales son usos válidos de la omnisciencia cuando aportan a la historia.
 - Frases cortas para impacto emocional.
 - Diálogos con humor natural.
 - Cierres de capítulo con gancho.

@@ -4,21 +4,17 @@
     "type": "split",
     "children": [
       {
-        "id": "b12162ea3fee8786",
+        "id": "b327588aee173be1",
         "type": "tabs",
         "children": [
           {
-            "id": "4fd2bf613b07ca16",
+            "id": "207bed60d32baa2a",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "ARCO 1 - EL CIELO ANTES DE ROMPERSE/Capitulo 03 - El Chico que Nunca Terminaba las Peleas.md",
-                "mode": "source",
-                "source": false
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "Capitulo 03 - El Chico que Nunca Terminaba las Peleas"
+              "title": "Nueva pestaña"
             }
           }
         ]
@@ -80,7 +76,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 406.5
   },
   "right": {
     "id": "b1d6e3e9e0840f83",
@@ -182,37 +178,46 @@
       "bases:Crear nueva base": false
     }
   },
-  "active": "4fd2bf613b07ca16",
+  "active": "a2907941624dc558",
   "lastOpenFiles": [
-    "ARCO 1 - EL CIELO ANTES DE ROMPERSE/Capitulo 02 - La Idiota de la Casa de al Lado.md",
-    "ARCO 1 - EL CIELO ANTES DE ROMPERSE/Capitulo 01 - El Chico del Último Asiento.md",
-    "ARCO 1 - EL CIELO ANTES DE ROMPERSE/Capitulo 03 - El Chico que Nunca Terminaba las Peleas.md",
-    "BIBLIA DE LA NOVELA/06 - Indice de capitulos.md",
-    "ARCO 1 - EL CIELO ANTES DE ROMPERSE/Capitulo 04 - La Clasificación Invisible.md",
-    "ARCO 1 - EL CIELO ANTES DE ROMPERSE/Capitulo 05 - Mi Familia Se Va a Mudar.md",
+    "CORRECCIONES ARCO 1.md",
+    "AGENTS.md",
+    "BIBLIA DE LA NOVELA/09 - Lista de capítulos vigente.md",
+    "BIBLIA DE LA NOVELA/08 - Guía para la Continuidad y pendientes.md",
+    "BIBLIA DE LA NOVELA/07 - Guía para generar capítulos con IA.md",
+    "BIBLIA DE LA NOVELA/06 - Índice de capítulos.md",
     "BIBLIA DE LA NOVELA/05 - Resumen de arcos.md",
     "BIBLIA DE LA NOVELA/04 - Mundo, Arena y Resonancia.md",
     "BIBLIA DE LA NOVELA/03 - Personajes secundarios.md",
     "BIBLIA DE LA NOVELA/02 - Personajes principales.md",
-    "ARCO 3 - LA CHICA DEL FONDO DE LA ARENA/Capitulo 26 - La Chica Que No Sabía Fumar.md",
-    "ARCO 3 - LA CHICA DEL FONDO DE LA ARENA/Capitulo 25 - El Asiento Más Lejano.md",
-    "ARCO 3 - LA CHICA DEL FONDO DE LA ARENA/Capitulo 36 - Expediente Restringido.md",
-    "ARCO 3 - LA CHICA DEL FONDO DE LA ARENA/Capitulo 35 - Los Que Observan Desde Arriba.md",
-    "ARCO 3 - LA CHICA DEL FONDO DE LA ARENA/Capitulo 31 - El Humano Más Cobarde.md",
-    "ARCO 3 - LA CHICA DEL FONDO DE LA ARENA/Capitulo 29 - La Alienígena Pegajosa.md",
-    "ARCO 2 - LOS VISITANTES DEL CIELO/Capitulo 23 - No Me Dejes Solo Aquí.md",
-    "ARCO 2 - LOS VISITANTES DEL CIELO/Capitulo 22 - Aoi También Fue Seleccionada.md",
-    "ARCO 2 - LOS VISITANTES DEL CIELO/Capitulo 18 - Yo No Quería Estar Aquí.md",
-    "ARCO 2 - LOS VISITANTES DEL CIELO/Capitulo 17 - Error de Selección.md",
-    "ARCO 2 - LOS VISITANTES DEL CIELO/Capitulo 16 - Los Más Cercanos a la Arena.md",
-    "ARCO 2 - LOS VISITANTES DEL CIELO/Capitulo 15 - La Clasificación del Planeta Tierra.md",
-    "ARCO 2 - LOS VISITANTES DEL CIELO/Capitulo 13 - El Día Que el Mundo Se Detuvo.md",
-    "ARCO 1 - EL CIELO ANTES DE ROMPERSE/Capitulo 12 - El Cielo Se Rompió.md",
-    "ARCO 1 - EL CIELO ANTES DE ROMPERSE/Capitulo 11 - Algo Se Está Acercando.md",
-    "ARCO 1 - EL CIELO ANTES DE ROMPERSE/Capitulo 08 - El Día Más Normal del Mundo.md",
-    "REGISTRO DE CONTINUIDAD",
-    "ChatGPT Image 26 may 2026, 14_16_05 (2).png",
+    "BIBLIA DE LA NOVELA/01 - Concepto general y tono.md",
+    "BIBLIA DE LA NOVELA/00 - Cómo usar esta biblia.md",
+    "PLAN DE REVISION E IMPLEMENTACION - ARCOS 1 A 4.md",
+    "ARCO 1 - EL CIELO ANTES DE ROMPERSE/Capitulo 04 - La Clasificación Invisible.md",
+    "ARCO 1 - EL CIELO ANTES DE ROMPERSE/Capitulo 01 - El Chico del Último Asiento.md",
+    "Registro de Continuidad/32 - La Puerta Prohibida.md",
+    "Registro de Continuidad/31 - La Decisión.md",
+    "Registro de Continuidad/30 - El Último Asiento.md",
+    "Registro de Continuidad/29 - Los Que Nunca Regresaron.md",
+    "Registro de Continuidad/28 - Quiero Llevarte a Mi Planeta.md",
+    "Registro de Continuidad/27 - El Humano de Resonancia Anómala.md",
+    "Registro de Continuidad/26 - El Meteorito Fantasma.md",
+    "Registro de Continuidad/25 - Zona Restringida.md",
+    "Registro de Continuidad/24 - Expediente Restringido.md",
+    "Registro de Continuidad/23 - Compatibilidad Anormal.md",
+    "Registro de Continuidad/22 - La Competencia Gamer.md",
+    "Utilidades/generar-registro-continuidad.ps1",
+    "Registro de Continuidad",
+    "ARCO 4 - EL METEORITO DE LA LUNA/_prompts/ejecutados",
+    "Utilidades/normalizar-formato.ps1",
+    "Utilidades/_rename-plan.json",
+    "Utilidades/contar-palabras.ps1",
+    "Utilidades/auditar-duplicados.ps1",
+    "Utilidades",
     "ChatGPT Image 26 may 2026, 14_16_05 (1).png",
-    "ChatGPT Image 26 may 2026, 14_11_52.png"
+    "ChatGPT Image 26 may 2026, 14_11_52.png",
+    "ChatGPT Image 26 may 2026, 14_16_05 (2).png",
+    "ARCO 10 - EL ULTIMO ASIENTO FRENTE A LA ARENA/_prompts",
+    "ARCO 10 - EL ULTIMO ASIENTO FRENTE A LA ARENA"
   ]
 }

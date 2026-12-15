@@ -1,6 +1,6 @@
 # RESONANCIA: El Último Asiento Frente a la Arena
 
-## ARCO 1 — EL CIELO ANTES DE ROMPERSE
+## ARCO 1 - EL CIELO ANTES DE ROMPERSE
 
 ## Capítulo 03 - El Chico que Nunca Terminaba las Peleas
 
@@ -54,9 +54,9 @@ La ventana se abrió.
 
 —Buenos días, zombie.
 
-Aoi asomó medio cuerpo desde su ventana hasta la de él con una naturalidad imposible para cualquiera que no hubiera crecido haciéndolo.
+Aoi apoyó un pie en la repisa sobre el pasillo estrecho y cruzó desde su ventana hasta la de él con una naturalidad imposible para cualquiera que no hubiera crecido haciéndolo.
 
-—Buenos días...
+—Buenos días…
 
 Ella inclinó ligeramente la cabeza.
 
@@ -76,7 +76,7 @@ Ren tardó apenas un instante en responder.
 
 —Dormí.
 
-Otra mentira.
+*Otra mentira.*
 
 No la contradijo.
 
@@ -90,21 +90,19 @@ Había aprendido hacía mucho tiempo que insistir solo hacía que Ren levantara 
 
 —Vecina eficiente.
 
-Por primera vez en toda la mañana, Ren sonrió de verdad.
+Ren sonrió por fin.
 
 ***
 
 El camino al colegio transcurrió entre conversaciones absurdas sobre exámenes, videojuegos y la extraña capacidad de Yui para enfadarse por perder una partida clasificatoria.
 
-Todo parecía normal.
-
-Demasiado normal.
+El camino parecía normal, aunque Ren siguiera buscando la Luna.
 
 Cada cierto tiempo Ren levantaba la vista hacia el cielo.
 
 La Luna ya no podía verse.
 
-Aun así...
+Aun así…
 
 Seguía buscándola.
 
@@ -192,15 +190,11 @@ Otra vez.
 
 Ren dobló la esquina unos segundos después.
 
-Suspiró.
+Unos metros más atrás, Aoi venía por el mismo camino. Al oír las voces, se detuvo junto al muro, a un lado de la entrada del callejón. Desde allí vio a Ren colocarse entre el chico y los tres mayores.
 
-Siempre era el mismo callejón.
+El pasaje se estrechaba entre la pared del gimnasio y una verja de servicio. El chico estaba junto a la verja, con los tres bloqueándole el paso. Ren entró desde la esquina y se situó entre ellos, dejando libre la salida hacia el patio.
 
-Siempre el mismo problema.
-
-Todo el colegio sabía que Aizaki no empezaba peleas.
-
-Lo raro era que tampoco las terminaba.
+En algunos cursos superiores circulaba un rumor sobre Aizaki: no empezaba peleas. Lo extraño era que tampoco las terminaba.
 
 —Oigan.
 
@@ -210,59 +204,21 @@ Los tres giraron.
 
 Ren dejó escapar el aire lentamente.
 
-Control antes que fuerza.
+*Control antes que fuerza.*
 
 El primero lanzó un golpe directo.
 
-Ren apenas movió el brazo.
+Ren salió de su trayectoria con un paso corto y desvió la muñeca con el antebrazo. El impulso dejó al agresor de rodillas.
 
-El puño cambió de dirección apenas unos centímetros.
+El segundo intentó entrar por la derecha. Ren giró sobre el pie de atrás y el golpe pasó de largo. No abandonó el espacio entre los tres y el chico.
 
-Fue suficiente.
+El tercero avanzó con más rabia que técnica. Ren bloqueó su hombro, lo guio hacia la pared y lo soltó en cuanto perdió el equilibrio.
 
-El atacante perdió el equilibrio y terminó de rodillas.
-
-El segundo apareció por detrás.
-
-Ren dio un paso lateral.
-
-Nada más.
-
-El golpe atravesó el aire.
-
-El tercero avanzó con más rabia que técnica.
-
-Ren bloqueó.
-
-Desvió.
-
-Giró la muñeca.
-
-El cuerpo del agresor perdió completamente el centro de gravedad.
-
-Los tres volvieron a intentarlo.
-
-Una vez.
-
-Dos.
-
-Tres.
-
-Cada movimiento de Ren era mínimo.
-
-Nunca parecía rápido.
-
-Simplemente...
-
-Siempre estaba donde el golpe no llegaba.
+Los otros dos amagaron con volver a acercarse. Ren no los persiguió ni levantó los puños; solo mantuvo libre la salida y el cuerpo entre ellos y el muchacho. Cada movimiento cortaba un ángulo o desviaba un ataque.
 
 El líder retrocedió un paso.
 
-Ren vio el miedo en la cara del líder.
-
-No porque golpeara fuerte.
-
-Sino porque ni siquiera parecía necesitar hacerlo.
+Ren vio el miedo en la cara del líder. No había necesitado golpearlo para dejar claro que no pasaría junto a él.
 
 Ren respiró una sola vez.
 
@@ -278,23 +234,21 @@ Sin mirar atrás.
 
 El chico de primer año seguía inmóvil.
 
-—¡Senpai...!
+—¡Senpai…!
 
 Ren recogió la mochila del suelo y se la devolvió.
 
-—No viste nada.
+—Pero… —El chico tenía el teléfono en la mano, todavía grabando.
 
-—Pero...
+Ren miró la pantalla. Por un instante pensó en pedirle el móvil. El muchacho aún temblaba; obligarlo a entregarlo o a borrar el video después de que el peligro había pasado sería usar la fuerza contra alguien a quien acababa de proteger.
 
-—Nada.
+Ren bajó la mano.
 
-El chico bajó la vista. Tenía el teléfono en la mano, todavía grabando.
+—Vete a casa. Si vuelven, enséñaselo a un profesor.
 
-Ren lo vio.
+El chico asintió.
 
-No dijo nada.
-
-Le dio una ligera palmada en el hombro y siguió caminando, como si acabara de esquivar la lluvia.
+Le dio una palmada breve en el hombro y se marchó sin esperar respuesta.
 
 A sus espaldas, la pantalla siguió encendida.
 
@@ -306,7 +260,7 @@ Caminó directamente hacia la ventana.
 
 La abrió.
 
-Del otro lado, Aoi ya estaba apoyada sobre el marco de la suya.
+Del otro lado del pasillo, Aoi ya estaba apoyada sobre el marco de su ventana.
 
 Parecía que hubiera estado esperándolo.
 
@@ -316,35 +270,21 @@ Ren levantó la vista.
 
 —¿Eso qué?
 
-—Ganas... y desapareces.
+—Te vi en el callejón. Podrías haberlos dejado en el suelo. No lo hiciste.
 
 Él guardó silencio.
 
-—Podrías haberlos dejado en el suelo.
-
-No lo hiciste.
-
-—No hacía falta.
-
-—¿Por qué nunca terminas una pelea?
+—¿Por qué te detuviste cuando ya no podían hacerle daño?
 
 Ren apoyó los brazos sobre el marco de la ventana.
 
-Miró hacia el pequeño espacio que separaba ambas casas.
+Miró hacia el estrecho pasillo bajo sus ventanas.
 
 Era un silencio que Aoi conocía bien.
 
-—Porque si la termino, esperarán que la siguiente también termine igual.
+—Porque, cuando el peligro termina, seguir golpeando no acaba la pelea; la convierte en castigo. Si sigo atacando cuando ya no hace falta, dejo de defender a alguien. Empiezo a pelear por mí. Y ya vi lo que pasa cuando alguien no sabe cuándo detenerse. No quiero convertirme en esa persona.
 
-Ella frunció el ceño.
-
-—Eso sigue sin responder mi pregunta.
-
-Ren sonrió apenas.
-
-—Si sigo atacando cuando ya no hace falta, dejo de defender a alguien. Empiezo a pelear por mí. Y ya vi lo que pasa cuando alguien no sabe cuándo detenerse. No quiero convertirme en esa persona.
-
-Aoi permaneció callada.
+Aoi frunció el ceño, todavía inquieta. No insistió.
 
 Después apoyó también los brazos sobre su ventana.
 
@@ -352,7 +292,7 @@ Después apoyó también los brazos sobre su ventana.
 
 Ren no respondió.
 
-Porque, por desgracia...
+Porque, por desgracia…
 
 Ella tenía razón.
 
@@ -372,17 +312,13 @@ No necesitó preguntar qué había ocurrido.
 
 Takumi asintió lentamente.
 
-—Bien.
-
-Eso significa que todavía recuerdas por qué entrenas.
+—Bien. No te excediste.
 
 Ren bajó la mirada.
 
 Takumi apoyó una mano sobre su hombro.
 
 —Contener no es lo mismo que reprimir.
-
-Y reprimir tampoco es vivir.
 
 Ren permaneció en silencio.
 
@@ -392,11 +328,7 @@ Después habló.
 
 Takumi sonrió apenas.
 
-—Lo sé.
-
-Solo procura que, cuando llegue el día en que tengas que hacerlo...
-
-sea porque ya no existía otra opción.
+—Lo sé. Solo procura que, cuando llegue el día en que tengas que hacerlo, sea porque ya no existía otra opción.
 
 ***
 
@@ -412,20 +344,14 @@ Ella también estaba despierta.
 
 Durante toda su vida, aquella luz siempre había significado tranquilidad.
 
-Aquella noche...
+Aquella noche…
 
 No consiguió sentirla.
 
 Levantó lentamente la vista.
 
-La Luna permanecía inmóvil sobre el cielo nocturno.
+La Luna permanecía inmóvil, como si esperara.
 
-Demasiado inmóvil.
-
-Como si estuviera esperando.
-
-Y, por primera vez desde que todo comenzó...
-
-Ren sintió que él también estaba esperando.
+Ren sintió que él también lo hacía.
 
 Continuará…

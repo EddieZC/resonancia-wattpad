@@ -102,7 +102,7 @@ Ren bajó la mirada.
 
 —No.
 
-Era la primera vez que no intentaba mentirle para tranquilizarla.
+Esta vez tampoco intentó ofrecerle una mentira.
 
 Aoi apretó los dedos alrededor del teléfono.
 

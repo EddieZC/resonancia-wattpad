@@ -84,6 +84,8 @@ Información que conoce:
 ✔ Existe la Arena y evalúa individuos.
 ✔ La Arena fue creada para encontrar al Último Observador.
 ✔ Su expediente R-0001 existe desde antes de nacer.
+✔ Al cierre del Arco 1, vio 1,7 % y la advertencia anónima del 1 %; no vio
+  0,9 %, 1,1 % ni 1,4 %.
 
 ✘ No sabe qué es el Corazón del Meteorito.
 ✘ No sabe quién es el Último Observador.
@@ -106,6 +108,7 @@ Información conocida:
 ✔ La Arena mide emociones.
 ✔ Lyra fue enviada por su familia a investigar a Ren (capítulo 27).
 ✔ La abuela sigue frágil y a veces no la reconoce.
+✔ Ren le mostró la sincronización 1,7 % en el capítulo 8.
 
 ✘ No conoce el alcance completo de la misión de Lyra.
 ✘ No sabe qué es el símbolo.
@@ -163,7 +166,9 @@ Arena, pero no conoce el alcance del Proyecto Luna.
 ```
 Takumi: 42–45. Sabe que Ren oculta algo; le enseñó “control antes que fuerza”.
 Miyako: 40–43. Centro emocional; nota más de lo que dice.
-Yui: 13. Gamer, sarcástica; investiga los pulsos lunares y los patrones.
+Yui: 13. Gamer, sarcástica; investiga los pulsos lunares y los patrones. Al
+cierre del Arco 1, ella, Takumi y Miyako no conocen ningún valor concreto de la
+sincronización.
 ```
 
 ## Daichi Moriyama
@@ -245,22 +250,25 @@ Equipo. Confianza creciente. Mika lo molesta, pero lo respeta.
 
 ---
 
-# 5. SECRETOS
+# 5. INFORMACIÓN CONOCIDA Y SECRETOS
 
-## Secretos que conoce el lector
+## Información que conoce el lector
 
 ```
-✔ Hay alienígenas.
-✔ Existe la Resonancia.
-✔ Existe la Arena.
+✔ Al cierre del Arco 1: el lector conoce 0,9 % (laptop), 1,1 %, 1,4 % y
+  1,7 % (teléfono), y la advertencia del 1 %.
+✔ Ren solo vio el 1,7 % y la advertencia del 1 %; se lo mostró a Aoi.
+✔ Llegaron alienígenas. Existe la Resonancia y la Arena.
 ✔ La Arena busca al Último Observador.
 ✔ Ren es el heredero.
 ✔ El símbolo apareció en su mano.
 ```
 
-## Secretos que conocen los protagonistas
+## Información que conocen los protagonistas
 
 ```
+✔ Al cierre del Arco 1, Ren y Aoi conocen el 1,7 % y la advertencia del 1 %.
+✔ Yui, Takumi y Miyako no conocen todavía ningún porcentaje concreto.
 ✔ La Arena mide personas.
 ✔ Hay diferentes civilizaciones.
 ✔ Existe el expediente R-0001.
@@ -268,7 +276,7 @@ Equipo. Confianza creciente. Mika lo molesta, pero lo respeta.
 ✔ El consejo mantiene una contención activa.
 ```
 
-## Secretos ocultos
+## Secretos que siguen ocultos
 
 ```
 ✘ Qué es el Vacío.
@@ -287,10 +295,15 @@ Equipo. Confianza creciente. Mika lo molesta, pero lo respeta.
 ```
 Capítulo 1
 El accidente de hace dos años; la mano de Ren tiembla; el callejón que evita.
-Resolver: Arco 5, capítulo 35 (se revela el accidente y que la víctima sobrevivió; su identidad queda pendiente para la secuela).
+El profesor de la sala de maestros murmura “Otra vez…”: textura/semilla
+pendiente, con resolución aún por decidir.
+Resolver: Arco 5, capítulo 35 (se revela el accidente y que la víctima
+sobrevivió; su identidad queda pendiente para la secuela).
 
 Capítulo 1–2
-El glitch del juego de Yui; la abuela de Aoi la confunde.
+El glitch de la partida compartida de Ren y Yui aparece en la computadora de
+Ren; no se atribuye como un fallo exclusivo de Yui. La abuela de Aoi tiene
+momentos de confusión y lucidez.
 Resolver: la abuela en el Arco 10; el glitch puede quedar como textura.
 
 Capítulo 3
@@ -298,15 +311,25 @@ El video del callejón.
 Resolver: la fama de Ren en el Arco 4.
 
 Capítulo 4
-La tabla I.R.; la sincronización al 0,9 %; “si ya pasaste el 1 %...”.
+La tabla I.R.; el registro preliminar 0,9 % aparece en la laptop de Ren sin que
+él lo vea; “si ya pasaste el 1 %...”.
 Resolver: Arco 6, capítulo 43 (100 %).
 
 Capítulo 7
-El llavero de estrella y el de gato; la promesa del festival.
+En el festival, Aoi conserva el llavero de gato y Ren la estrella; promesa de
+una salida a solas antes de que termine el verano. El 1,7 % no aparece todavía.
 Resolver: Arco 9, capítulo 80; Arco 10, capítulo 88.
 
+Capítulo 8
+Ren ve la sincronización 1,7 % en su teléfono y se la muestra a Aoi. La mudanza
+queda congelada el martes, no cancelada.
+
 Capítulo 9
-“EVALUACIÓN APROBADA”; la presión en el pecho.
+“EVALUACIÓN APROBADA”; Aoi intenta contactar a su madre y abuela en el hospital
+y decide quedarse temporalmente con los Aizaki mientras esperan señal o una
+ruta segura. Ren recuerda el 1,7 % y la advertencia del 1 %, responde con
+incertidumbre y siente que algo lo encontró; no aparece una marca física. La
+voz no pronuncia su nombre y las estructuras se inclinan al final.
 Resolver: Arco 4, capítulo 32.
 
 Capítulo 13
@@ -362,8 +385,9 @@ El anillo 1; la puerta.
 Resolver: Arco 5, capítulo 33.
 
 Capítulo 31
-El llavero de gato; la promesa de volver. **Aquí Aoi le pone la estrella en
-la mano a Ren y se queda el gato** (traspaso explícito, decisión de Fase 0).
+El intercambio de llaveros y la promesa de volver. Ren devuelve explícitamente
+la estrella a Aoi; después, Aoi le presta el gato. Desde entonces, Ren lleva
+el gato y Aoi la estrella.
 Resolver: Arco 9, capítulo 80; Arco 10, capítulo 88.
 
 Capítulo 32
@@ -422,11 +446,10 @@ Cuando se responda una, se elimina de esta lista.
 
 **1. El llavero de estrella y de gato (cap. 7, 27, 31, 32).**
 Aoi conserva el **gato** y Ren la **estrella** desde el festival (cap. 7). En el
-cap. 31 hay un **traspaso explícito en página**: Aoi le pone la estrella en la
-mano a Ren y se queda el gato. El cap. 27 se corrige (Aoi no recibió el gato
-de Ren: se lo quedó ella). El cap. 32 mantiene "En el bolsillo de Aoi, la
-estrella seguía esperando" solo si se aplica el traspaso; en la versión
-corregida, Ren lleva la estrella y Aoi el gato.
+cap. 31 Ren devuelve explícitamente la estrella a Aoi; después, Aoi le presta
+el gato. Desde entonces, Ren lleva el **gato** y Aoi la **estrella**, como
+continúa en los caps. 32 y el prompt 33. El cap. 27 se corrige para que no
+atribuya a Ren haberle dado el gato: Aoi ya lo conservaba desde el festival.
 
 **2. Título del capítulo 16.**
 Pasa de "La Primera Derrota Humana" a **"La Derrota que Duele de Verdad"**
@@ -469,13 +492,12 @@ El encabezado de capítulo es siempre:
 Separador decimal **coma** (`0,9 %`, `2,3 %`). Siempre un espacio antes de
 `%` (`87 %`, `91 %`, `97 %`).
 
-**7. POV del capítulo 24.**
-Es el **único capítulo de la saga 1 en otro POV** (Lyra y el consejo).
-Se registra como **excepción explícita** a la regla de tercera persona
-limitada centrada en Ren, porque es la única forma de que el lector vea el
-expediente R-0001. En el cap. 24 la voz de Lyra debe quedar anclada desde el
-primer párrafo (sin recapitular la escena anterior) y el corte al consejo se
-marca con `***`.
+**7. Narrador omnisciente cinematográfico.**
+Ren es el foco predominante, no un límite absoluto. Los capítulos 2 y 24, los
+cortes al consejo y las panorámicas globales son usos válidos; el capítulo 24
+no es una excepción. Mantener un foco claro por escena o secuencia, marcar con
+`***` los cambios amplios de lugar, tiempo o conciencia y evitar alternar
+conciencias dentro de una frase o dejar pronombres ambiguos.
 
 **8. Calendario.**
 Véase §9. Regla base: **Día absoluto 1 = lunes**; **Arena Día 1 = sábado**
@@ -502,6 +524,53 @@ Los 32 capítulos están normalizados. La norma completa está en `07`
 - Cierre `Continuará…` (sin negrita) o `**FIN DEL ARCO N.**`.
 - La línea de título del capítulo usa guion corto: `## Capítulo NN - Título`.
 Los nombres de archivo de los capítulos y de la biblia llevan tildes.
+
+### Decisiones aprobadas para la revisión del Arco 1 — 13/12/2026
+
+Estas decisiones fueron aprobadas por el autor para corregir continuidad y
+fijar una fuente de verdad antes de revisar la prosa. No reabren otras
+decisiones ya cerradas.
+
+1. **Barrio (D01–D03):** la residencia está en Japón. Las casas Aizaki y
+   Kanzaki son contiguas; sus ventanas se enfrentan sobre un pasillo lateral
+   estrecho. Aoi cruza por una repisa o un pequeño techo, no sobre una calle.
+   No se fija el nombre de la ciudad.
+2. **Narración (D04–D05):** narrador omnisciente cinematográfico, con Ren como
+   foco predominante pero no exclusivo. Los capítulos 2 y 24, los cortes al
+   consejo y las panorámicas globales son válidos. Mantener un foco legible por
+   secuencia y transiciones claras.
+3. **Protocolo (D06):** detección remota → registro y sincronización pasiva →
+   aprobación pública → construcción de la Arena → evaluación y Fase 01 de
+   Clasificación, anunciadas formalmente después de completarse la Arena.
+4. **Llaveros (D07):** festival: Aoi/gato y Ren/estrella. En el capítulo 31,
+   Ren devuelve la estrella a Aoi y luego Aoi le presta el gato. Después:
+   Ren/gato y Aoi/estrella.
+5. **Sincronización (D08):** es una medida de la Arena, no un poder. El 1,7 %
+   pertenece al capítulo 8, no al 7. Ren solo conoce el 1,7 % y la advertencia
+   anónima del 1 %; Aoi conoce el 1,7 % porque Ren se lo muestra. El lector
+   conoce 0,9 %, 1,1 %, 1,4 % y 1,7 %. Yui, Takumi y Miyako todavía no conocen
+   un valor concreto. El 0,9 % aparece en la laptop de Ren; los demás valores,
+   en su teléfono.
+6. **Sinceridad (D09):** después de compartir el 1,7 %, Ren no vuelve a ocultar
+   información en el capítulo 9 como si esa confianza no hubiera cambiado.
+7. **Mudanza (D10):** queda congelada, no cancelada, el martes. Ren comunica a
+   su familia que no desea mudarse antes de que la llamada de la empresa
+   resuelva provisionalmente el conflicto.
+8. **Clímax y ritmo (D11–D12):** el capítulo 9 tendrá expansión selectiva con
+   un objetivo aproximado de 1.600–2.000 palabras, sin cuota ni relleno. Los
+   capítulos 3 y 6 pueden seguir siendo breves si contienen un episodio
+   completo; se prioriza la claridad, no alargarlos por una cifra.
+
+### Estado de implementación de CORRECCIONES ARCO 1
+
+Las fases 0–7 están implementadas; la revisión y aprobación del autor siguen
+pendientes. El capítulo 9 tiene 1.604 palabras: Aoi decide quedarse
+temporalmente con los Aizaki mientras intenta contactar a su familia; Ren
+expresa incertidumbre real y la presión no aparece como marca. Los capítulos 1–9
+están normalizados; `09` quedó actualizado con el contador real (Arco 1:
+14.475 palabras) y las fichas 01–09, 31 y 32 reflejan la prosa corregida. La
+auditoría automática y las búsquedas manuales pasan; falta la Fase 8 de QA
+final y revisión del autor.
 
 ### Cerradas en revisiones anteriores
 
@@ -547,14 +616,14 @@ la única forma de que el lector siga el ritmo de las pruebas.
 
 | Día abs. | Semana | Cap. | Suceso |
 |---|---|---|---|
-| 1 | lunes | 1 y 2 | Examen, estuche, la línea blanca en la Luna. Caps. 1 y 2 son **el mismo día** (POV Ren / POV Aoi) |
+| 1 | lunes | 1 y 2 | Examen, estuche, la línea blanca en la Luna. Caps. 1 y 2 son **el mismo día** (foco en Ren / foco en Aoi) |
 | 2 | martes | 3 | El callejón, el video, Takumi |
 | 3 | miércoles | 4 | La tabla I.R., "SIN CLASIFICAR", sincronización 0,9 % |
 | 4 | jueves | 5 (1.ª parte) | La oferta de trabajo, la caminata con Aoi |
 | 5 | viernes | 5 (2.ª parte) | La confesión interrumpida, sincronización 1,1 % |
 | 6 | sábado | 6 | Los pulsos lunares, sincronización 1,4 % |
-| 7 | domingo | 7 | El día normal, el festival, sincronización 1,7 % |
-| 8-9 | lunes-martes | 8 | La crisis, la mudanza congelada |
+| 7 | domingo | 7 | El día normal y el festival; todavía sin 1,7 % |
+| 8-9 | lunes-martes | 8 | Fallos de comunicación el lunes; el martes Ren ve el 1,7 % y lo comparte con Aoi. La empresa congela la mudanza |
 | 10 | miércoles | 9 | Llegan las naves. "EVALUACIÓN APROBADA" |
 
 ## 9.3 Arco 2 — días de la Arena (semana 2)

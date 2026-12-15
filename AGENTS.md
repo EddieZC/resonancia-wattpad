@@ -209,3 +209,14 @@ reabrir sin registrar el motivo.
 3. Al terminar un capítulo, actualizar el estado de continuidad (crear
    `Registro de Continuidad/` si se va a usar ese flujo).
 4. Escribir en español con tildes correctas y respetar el estilo Wattpad/anime.
+
+## Agentes de OpenCode (flujo de revisión)
+
+- Agente principal: `orquestador` (cambia con Tab). Subagentes en `.opencode/agent/`.
+- Canon: `BIBLIA DE LA NOVELA/` (00-09) y `Registro de Continuidad/`.
+- Capítulos definitivos: carpetas `ARCO 1 ...` a `ARCO 10 ...`.
+- Trabajo de los agentes: `Revision IA/Arco N - Cap XX/` (plan, personajes, borrador, notas de revisión).
+- Ningún borrador pasa a un ARCO sin aprobación explícita del autor.
+- Solo el Archivista modifica la biblia y el registro, y solo tras un capítulo aprobado.
+- No modificar `Utilidades/`.
+- Idioma: español.

@@ -29,15 +29,16 @@ oferta de mudanza, el festival de verano y la ruptura del cielo.
 fondo. Introducir a Aoi, la familia Aizaki y la primera anomalía lunar.
 
 **Resumen:** Ren despierta de un sueño con una arena blanca. Aoi entra por la
-ventana, lo despierta y lo arrastra al examen. En clase, Ren atrapa un estuche
-en el aire sin mirar; todos lo atribuyen a la suerte, pero a él le tiembla la
-mano. Por la tarde corre a casa por una partida con Yui, evita el callejón del
-accidente y llega en tiempo récord. Esa noche ve una línea blanca cruzar la
-luna. Lejos de la Tierra, un protocolo detecta un “patrón anómalo” y activa una
-evaluación.
+ventana y lo despierta para el examen. En clase, Ren atrapa un estuche en el aire
+sin mirar; el aula queda en silencio y después le tiembla la mano. Por la tarde
+corre a casa por la partida compartida con Yui, evita el callejón del accidente
+y llega en tiempo récord. Esa noche ve una línea blanca cruzar la Luna. Lejos de
+la Tierra, un protocolo detecta un “patrón anómalo” e inicia un registro
+preliminar.
 
-**Siembra:** el temblor de la mano, el callejón que evita, el glitch de Yui, la
-frase “sujeto detectado”.
+**Siembra:** el temblor de la mano, el callejón que evita, el glitch de la
+partida compartida de Ren y Yui (la imagen aparece en la computadora de Ren) y
+la frase “sujeto detectado”.
 
 ### 2. La Idiota de la Casa de al Lado
 
@@ -47,8 +48,9 @@ Mika como mejor amiga.
 **Resumen:** Aoi despierta a las 3:47 a.m. con la sensación de que alguien
 pronunció su nombre. Su abuela, que ayer no la reconoció, tiene un momento de
 claridad y le pregunta si Ren “otra vez se sentó al final”. En el colegio, Haru
-confirma que tres satélites desaparecieron sobre la Luna. Mika acompaña a Aoi
-hasta las 6:40 p.m. Aoi no se atreve a contarle a Ren lo de su abuela.
+le muestra fechas y coordenadas de tres satélites que dejaron de transmitir en
+la misma zona del cielo. Mika acompaña a Aoi hasta las 6:40 p.m. Aoi no se atreve
+a contarle a Ren lo de su abuela.
 
 **Siembra:** la abuela y “la noche del accidente”; la silla junto a la ventana.
 
@@ -59,9 +61,10 @@ que fuerza.
 
 **Resumen:** Un chico de primer año es acosado por tres estudiantes. Ren
 interviene sin golpear: esquiva, desvía y desequilibra hasta que los agresores
-se van. El chico lo graba sin que Ren lo impida. Aoi le pregunta por qué nunca
-termina las peleas; Ren responde que, si lo hace, empezará a pelear por sí
-mismo. Takumi le dice que contener no es reprimir.
+se van. Aoi presencia la pelea. Ren ve que el chico lo graba, pero decide no
+arrebatarle el teléfono cuando el peligro ya terminó. Aoi le pregunta por qué
+se detiene; Ren explica que seguir golpeando sería castigo, no defensa. Takumi
+le aconseja no confundir contención con represión.
 
 **Siembra:** el video del callejón.
 
@@ -76,7 +79,7 @@ tabla I.R., todos tienen clasificación menos él: **AIZAKI, REN — SIN
 CLASIFICAR**. Yui investiga los pulsos lunares y Takumi advierte que no acepten
 permisos extraños. En un foro aparece la frase “Si ya pasaste el 1 %, ya es
 demasiado tarde”. Esa noche, la laptop muestra **PERFIL REGISTRADO —
-SINCRONIZACIÓN: 0.9 %**.
+SINCRONIZACIÓN: 0,9 %**.
 
 **Siembra:** el 1 %, la sincronización y la tabla que parpadea.
 
@@ -89,7 +92,7 @@ y camina con Ren por el barrio; le pide que no desaparezca sonriendo. Esa noche,
 Takumi le dice a Ren que la decisión no está tomada. Al día siguiente, Aoi
 prepara su confesión, pero Yui y la rutina familiar la interrumpen. Cuando por
 fin se queda a solas con Ren en la cocina, una alerta global corta la frase en
-mitad. El teléfono de Ren marca **SINCRONIZACIÓN: 1.1 %**.
+mitad. El teléfono de Ren marca **SINCRONIZACIÓN: 1,1 %**.
 
 **Siembra:** la promesa de avisar y la confesión que queda pendiente.
 
@@ -99,11 +102,13 @@ mitad. El teléfono de Ren marca **SINCRONIZACIÓN: 1.1 %**.
 patrón.
 
 **Resumen:** El colegio ve la transmisión del Observatorio Internacional. Haru
-dice que los pulsos son demasiado iguales: “alguien está contando”. Aoi teme por
-su abuela, que sigue en el hospital. Yui descubre que los pulsos no vienen de la
-Luna, sino de detrás de ella. La tabla I.R. parpadea. Takumi cancela la semana
-de clases. A medianoche, tres pulsos recorren la Luna y el teléfono de Ren sube
-a **SINCRONIZACIÓN: 1.4 %**.
+explica que los fenómenos pueden ser periódicos, pero estos pulsos no muestran
+deriva ni variación. Aoi teme por su abuela, que sigue en el hospital. Yui
+compara las coordenadas públicas de varios observatorios y calcula que el origen
+aparente queda detrás de la Luna. La tabla I.R. parpadea. El director suspende el
+resto de actividades del sábado; Takumi pide a Yui que no vaya al colegio esa
+semana. A medianoche, tres pulsos recorren la Luna y el teléfono de Ren marca
+**SINCRONIZACIÓN: 1,4 %**, que él no ve.
 
 **Siembra:** la cuenta regresiva y “no quiero que llegue a cero”.
 
@@ -114,10 +119,10 @@ Ren y Aoi.
 
 **Resumen:** Miyako declara un domingo de “normalidad obligatoria”. La familia
 desayuna, juega y va al parque. Ren le dice a Aoi que no quiere irse. Por la
-noche van al festival de verano; entre fuegos artificiales, Aoi le pide que,
-antes de que termine el verano, se vean una vez más, solos. Ren lo promete. Una
-luz geométrica aparece sobre el cielo y desaparece entre el humo. El teléfono
-marca **SINCRONIZACIÓN: 1.7 %**.
+noche van al festival de verano; entre fuegos artificiales, Aoi le pide una
+salida a solas antes de que termine el verano. Ren lo promete. Aoi conserva el
+llavero de gato y Ren la estrella. Una luz geométrica aparece sobre el cielo y
+desaparece entre el humo.
 
 **Siembra:** el llavero de estrella, la promesa y la luz que no es un fuego
 artificial.
@@ -127,11 +132,14 @@ artificial.
 **Función:** escalar la crisis, cerrar la trama de la mudanza y preparar la
 llegada de las naves.
 
-**Resumen:** La empresa congela la mudanza por la crisis. Los perros ladran,
-los pájaros se van y las comunicaciones caen por zonas. Aoi se queda en casa
-Aizaki porque su madre sigue en el hospital con su abuela. La televisión muestra
-una sombra colosal cruzando las nubes: “No estamos solos”. Ren y Aoi se prometen
-no fingir que nada cambió. El teléfono vibra con **SINCRONIZACIÓN: 1.7 %**.
+**Resumen:** El lunes, los perros ladran, los pájaros se van y las comunicaciones
+caen por zonas. El martes, Ren comunica a su familia que no quiere mudarse y la
+empresa congela el traslado. Aoi se queda en casa Aizaki porque su madre sigue
+en el hospital con su abuela. La televisión muestra una sombra colosal cruzando
+las nubes: “No estamos solos”. Aoi le pide a Ren que no finja que nada cambió;
+él se compromete a decírselo si algo pasa.
+Al final, Ren ve **SINCRONIZACIÓN: 1,7 %** en su teléfono y se lo muestra a Aoi;
+acuerdan contárselo a Takumi por la mañana.
 
 **Siembra:** la presencia que ya está aquí.
 
@@ -141,14 +149,19 @@ no fingir que nada cambió. El teléfono vibra con **SINCRONIZACIÓN: 1.7 %**.
 evaluación.
 
 **Resumen:** Un zumbido grave despierta a Ren. Las naves aparecen sobre las
-ciudades, inmóviles y sin motores visibles. Todas las pantallas se encienden:
-“CIVILIZACIÓN TERRESTRE. CONFIRMACIÓN ACEPTADA. EVALUACIÓN APROBADA.
-PREPÁRENSE PARA LA CLASIFICACIÓN”. Aoi intenta llamar a su madre y no hay señal.
-Ren siente una presión en el pecho, como si algo lo hubiera reconocido. Aoi le
-toma la mano y le pide que no la suelte.
+ciudades, con superficies que absorben la luz y sin motores visibles. Todas las
+pantallas anuncian: **“CIVILIZACIÓN TERRESTRE”, “CONFIRMACIÓN ACEPTADA”,
+“EVALUACIÓN APROBADA”** y **“PREPÁRENSE PARA LA CLASIFICACIÓN”**. Aoi intenta
+llamar a su madre y a su abuela en el hospital; sin señal, decide quedarse
+temporalmente con los Aizaki hasta que puedan comunicarse o encontrar una ruta
+segura. Ren recuerda el 1,7 % y la advertencia del 1 %, pero no sabe qué mide el
+porcentaje; solo siente que algo lo encontró. Aoi percibe su reacción. La voz no
+pronuncia el nombre de Ren, aunque algo lo reconoce sin identificarlo. Aoi le
+toma la mano una sola vez y le pide que no la suelte; las estructuras se inclinan
+como si fueran a escuchar.
 
-**Cierre:** **FIN DEL ARCO 1.** Nadie sabe el nombre de Ren. Ni siquiera el
-cielo.
+**Cierre:** **FIN DEL ARCO 1.** La voz no pronuncia el nombre de Ren. Las
+estructuras se inclinan, como si fueran a escuchar.
 
 ---
 
@@ -352,7 +365,7 @@ del consejo.
 
 **Resumen:** La palabra “compatibilidad” aparece sobre ambos como un diagnóstico.
 La prueba exige no hablar, pero Ren y Lyra se comunican igual; el sistema marca
-**COMUNICACIÓN VERBAL: INFRACCIÓN** y Lyra sonríe: “Vale la pena”. La sincronía
+**COMUNICACIÓN VERBAL: INFRACCIÓN** y Lyra sonríe: “Vale la pena”. La sincronización
 sube al **97–99 %** y la pantalla muestra **COMPATIBILIDAD: FUERA DE RANGO**. El
 consejo de observadores debate si estudiarlo o eliminarlo. Se menciona el
 expediente **R-0001**.
@@ -488,8 +501,9 @@ y consolidar el grupo.
 la Luna, no por heroísmo, sino porque no quiere que otros paguen por su
 silencio. Pone una condición: no más secretos dentro del grupo. Haru traza la
 ruta, Mika prepara una distracción y Aoi vigila las trampas. Antes de entrar,
-Aoi le presta el llavero de gato y le hace prometer que volverá. En el nivel -5,
-la puerta se abre sola: **“ACCESO CONCEDIDO, SUJETO R.”**
+Ren se quita la estrella que llevaba desde el festival y se la devuelve a Aoi.
+Después, ella le presta el llavero de gato y le hace prometer que volverá. En
+el piso -5, la puerta se abre sola: **“ACCESO CONCEDIDO, SUJETO R.”**
 
 **Siembra:** la cámara de resonancia, el llavero de gato y la puerta que
 reconoce a Ren.

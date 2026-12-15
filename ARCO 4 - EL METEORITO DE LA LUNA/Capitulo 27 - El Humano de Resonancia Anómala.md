@@ -376,7 +376,7 @@ Ren se calló.
 
 Aoi respiró hondo. Tenía los ojos brillantes, pero no lloraba.
 
-Metió la mano en el bolsillo y sacó el llavero de gato que Ren le había dado en el festival. Lo apretó hasta que las puntas se le clavaron en la palma. No lo hizo para amenazarlo. Lo hizo para no gritar.
+Metió la mano en el bolsillo y sacó el llavero de gato del festival. Lo apretó hasta que las puntas se le clavaron en la palma. No lo hizo para amenazarlo. Lo hizo para no gritar.
 
 —No me da miedo que ella sepa más —dijo—. Me da miedo que tú prefieras su verdad a la mía.
 

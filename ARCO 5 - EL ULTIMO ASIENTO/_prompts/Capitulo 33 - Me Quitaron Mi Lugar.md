@@ -6,13 +6,13 @@
 
 > **Estado:** pendiente de escritura.
 > **Extensión objetivo:** 1.800–2.500 palabras.
-> **POV:** Ren, tercera persona limitada.
+> **Foco:** narrador omnisciente cinematográfico, con Ren como foco predominante y foco claro por escena.
 
 ---
 
 ## PROMPT PARA GENERAR EL CAPÍTULO
 
-Escribe el capítulo 33 de **RESONANCIA: El Último Asiento Frente a la Arena**, dentro del Arco 5 — *El Último Asiento*. Mantén el estilo de la novela: tercera persona limitada centrada en Ren, diálogos rápidos, humor natural, descripciones cinematográficas y un cierre con gancho.
+Escribe el capítulo 33 de **RESONANCIA: El Último Asiento Frente a la Arena**, dentro del Arco 5 — *El Último Asiento*. Mantén el estilo de la novela: narrador omnisciente cinematográfico con Ren como foco predominante y claro por escena, diálogos rápidos, humor natural, descripciones cinematográficas y un cierre con gancho.
 
 ### Contexto inmediato
 

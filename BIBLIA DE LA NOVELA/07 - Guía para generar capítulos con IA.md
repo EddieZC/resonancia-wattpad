@@ -182,16 +182,16 @@ Epílogo
 
 # ESTILO DE NARRACIÓN
 
-Narrador en tercera persona limitada.
+Usa un **narrador omnisciente cinematográfico**. Ren es el foco predominante,
+pero no es el límite absoluto de lo que puede narrarse.
 
-La historia sigue principalmente el punto de vista de Ren.
+Los capítulos 2 y 24, los cortes al consejo y las panorámicas globales son usos
+válidos de la omnisciencia cuando aportan a la historia. El capítulo 24 no es
+una excepción al modelo narrativo.
 
-Solo cambiar de perspectiva cuando aporte algo importante.
-
-> **Única excepción registrada:** el capítulo 24 está en el POV de Lyra y del
-> consejo, porque es la única forma de que el lector vea el expediente
-> R-0001 sin que Ren esté presente. Cuando se escriba un capítulo en otro POV,
-> hay que **anotarlo en `08` §8** como excepción, igual que el cap. 24.
+Para que la omnisciencia sea legible, mantén un foco claro por escena o
+secuencia. Marca con `***` los cambios amplios de lugar, tiempo o conciencia;
+no alternes conciencias dentro de una misma frase ni uses pronombres ambiguos.
 
 Las descripciones deben ser visuales, como si fueran escenas de anime.
 
