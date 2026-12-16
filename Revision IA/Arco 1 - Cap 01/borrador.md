@@ -8,7 +8,11 @@
 
 El despertador sonó a las 6:10 a.m.
 
-Ren Aizaki no abrió los ojos. En el sueño, estaba en una arena blanca, enorme, y alguien le gritaba algo que no podía entender. Despertó justo cuando las graderías a su alrededor empezaban a brillar.
+Ren Aizaki no abrió los ojos. En el sueño, estaba de pie en el centro de un coliseo enorme, de esos que solo existían en los libros de historia: gradas blancas dispuestas en anillos concéntricos, fila tras fila, elevándose hasta perderse en una luz sin cielo. Todo era inmenso. Todo estaba vacío.
+
+Al borde de la plataforma central lo esperaba una figura negra, alta y quieta, con la silueta de una persona. No tenía rostro. Le hablaba. Ren veía moverse aquella oscuridad como unos labios que se abrían y se cerraban, pero las palabras no llegaban a sus oídos; solo quedaban suspendidas en el aire, como ecos de algo que aún no había sucedido.
+
+Despertó justo cuando las gradas a su alrededor empezaban a brillar.
 
 Se quedó inmóvil unos segundos, intentando recordar.
 
@@ -140,7 +144,7 @@ Ren había oído esa frase desde niño. Esa mañana sonó distinta: una adverten
 
 ***
 
-Caminaron al colegio discutiendo, como siempre. En la esquina, Mika los esperaba con la mochila torcida en un hombro y la chaqueta del uniforme abierta.
+Caminaron al colegio charlando, como siempre. En la esquina, Mika los esperaba con la mochila torcida en un hombro y la chaqueta del uniforme abierta.
 
 —Por fin —dijo Mika—. Ya era hora.
 
@@ -149,16 +153,6 @@ Caminaron al colegio discutiendo, como siempre. En la esquina, Mika los esperaba
 —Con cara de dormidos.
 
 Se pusieron a caminar los tres.
-
-—Le pusiste azúcar al arroz —dijo Aoi.
-
-—Fue un experimento culinario.
-
-—Fue un crimen contra la humanidad, Ren. Mi lengua aún lo recuerda.
-
-—Yo solo lo vi —dijo Mika—. Y me arrepiento.
-
-Ren suspiró.
 
 En el camino, Ren notó que el cielo había perdido intensidad durante la noche. El azul parecía lavado.
 
@@ -294,23 +288,7 @@ Ren no quiso apostar.
 
 Encendió su computadora. El juego estaba en el lobby; la partida clasificatoria de la noche anterior figuraba como derrota. Rango: Bronce 3.
 
-La pantalla parpadeó.
-
-Por un segundo, el juego desapareció. En su lugar quedó un fondo blanco, unas gradas enormes y una voz que decía algo en un idioma que no era humano.
-
-Luego el juego regresó al lobby.
-
-—¿Viste eso? —gritó Yui desde abajo—. Se me cayó el internet.
-
-Ren miró la pantalla.
-
-—No vi nada.
-
-*Mentira.*
-
-Yui. El Bronce 3.
-
-*Necesitaba… ganar.*
+Ren suspiró. Empezó a jugar.
 
 ***
 
@@ -476,13 +454,13 @@ Su superficie reflejaba luz que no provenía del sol.
 
 En algún lugar dentro de esa estructura, un protocolo se activó. No era una conversación. Era un proceso. Sistemático. Frío.
 
-**SUJETO DETECTADO.**
+**INICIANDO PROTOCOLO.**
 
-**PATRÓN ANÓMALO.**
+**PROCESANDO...**
 
-**CONFIRMACIÓN REQUERIDA.**
+**PROCESANDO...**
 
-**INICIAR REGISTRO.**
+**REQUIERE APROBACIÓN.**
 
 Nadie en la Tierra escuchó aquel mensaje.
 

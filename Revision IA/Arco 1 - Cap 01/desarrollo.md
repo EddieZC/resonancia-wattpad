@@ -166,3 +166,88 @@ Funciona como primer capítulo de Resonancia: en un solo día (lunes, Día 1) pr
 
 - **Veredicto:** capítulo sólido como apertura de arco; cumple la función de `06`, 4–5 objetivos de `07`, todas las siembras de la ficha 01, y tiene un gancho final eficaz. La prosa y las voces no requieren reescritura.
 - **Recomendación:** **sí, pasar a corrección dirigida.** Prioridad: hallazgo 1 (bloqueante, duplicado con cap. 2), hallazgos 2 y 3 (graves/medios estructurales: 5:15 y pluma de Takumi), después 4–7. Con esos ajustes el capítulo queda dentro de los techos de estilo y de la referencia de extensión sin cambiar escenas ni hechos aprobados.
+
+---
+
+## Tercera pasada — correcciones del autor
+
+- **Archivo verificado:** `Revision IA/Arco 1 - Cap 01/borrador.md` (471 líneas; copia corregida tras las decisiones del autor del 15/12/2026 y con los ajustes menores de la segunda pasada ya aplicados: recorte de "y cayó en el aire", orden de "Ren abrió un ojo." y reordenamiento del arranque de las 5:15 p.m.).
+- **Fecha:** 15/12/2026.
+- **Referencias:** `notas-autor.md`; `06` (entrada del cap. 1); `07` (formato, techos de densidad, objetivos); `08` §6, §8 y §9; `01`; `Registro de Continuidad/01 - El Chico del Último Asiento.md`; `Capitulo 02`; caps. 09–12 (Arena, protocolo y aprobación); `continuidad.md` (tercera pasada).
+- **Extensión estimada:** ≈ 2.203 palabras (2.264 del original − 47 de la segunda pasada − 14 netas de esta: el sueño suma ~90 y las supresiones ~104). Queda ≈ 3 palabras (0,1 %) por encima de la referencia de 2.200: es referencia de ritmo, no cuota, y no hay relleno. Recuento exacto: `Utilidades/contar-palabras.ps1`.
+
+### Veredicto
+
+**Listo para la aprobación del autor.** Las cuatro decisiones nuevas funcionan desde desarrollo: el sueño ampliado abre con fuerza, no nombra ni interpreta la Arena y convierte la premonición en una semilla legítima; las supresiones del gag y del glitch dejan transiciones limpias y un capítulo más doméstico, con el misterio sostenido por el sueño, "Otra vez…", la línea de la Luna y el nuevo bloque; "Ren suspiró y empezó a jugar." cierra de forma correcta aunque plana; y el bloque final mantiene un gancho más abstracto pero eficaz. **Sin bloqueantes ni graves.** Quedan una **desalineación documental pendiente** (ya prevista en `notas-autor.md`) y cuatro observaciones menores opcionales.
+
+### 1. Evaluación de los cambios nuevos
+
+- **Sueño inicial ampliado (11–15).** Funciona: tres párrafos, 125 palabras, abren con una imagen fuerte y convierten la antigua línea abstracta ("una arena blanca, enorme") en una escena concreta: coliseo, "gradas blancas dispuestas en anillos concéntricos", "plataforma central", figura negra alta sin rostro que habla sin que las palabras lleguen. No sobre-explica ni adelanta demasiado: no nombra la Arena, no dice que sea alienígena ni futura, no interpreta el sueño y Ren no lo describe después (381: "Ren tampoco explicó más."). "Como ecos de algo que aún no había sucedido" (13) es sugerencia poética, no explicación. El "coliseo... de esos que solo existían en los libros de historia" justifica la imagen desde el marco de Ren y resuena con el cap. 10 ("Como si el cielo estuviera construyendo un coliseo"); los anillos y la plataforma central coinciden con `04` §EL PLANO DE LA ARENA. La única reserva es de registro: la "figura negra" no coincide literalmente con la figura enmascarada de los caps. 10–14 (armadura lisa, máscara plateada con dos líneas verticales); como imagen onírica no es contradicción y el `continuity-editor` ya la dejó como semilla sin interpretar. Conviene que quede registrada en `08` §6/§8 y que no se le asigne identidad todavía.
+- **Retirada del gag del azúcar al arroz (147–157).** La transición "Se pusieron a caminar los tres." (155) → "En el camino, Ren notó…" (157) queda limpia y no deja ecos huérfanos en capítulos posteriores. Único reparo menor: "Caminaron al colegio discutiendo, como siempre." (147) era el marco del gag desaparecido; ahora no hay ninguna discusión en página que lo ilustre. No rompe nada; se puede dejar como resumen o cambiar el verbo (ver hallazgo 3).
+- **Retirada del glitch (279–291).** El tramo queda ordenado: tras la amenaza de Yui y "Ren no quiso apostar.", "Encendió su computadora… Rango: Bronce 3." (289) conserva el dato que necesita el diálogo de las 7:15 ("Bajé de rango", 347) y "Ren suspiró y empezó a jugar." (291) enlaza con el `***` y las 5:15 p.m. sin resabios de "Se me cayó el internet", "No vi nada" ni "*Mentira.*". La tarde pierde su único sobresalto intermedio, pero el capítulo no queda cojo: el sueño, "Otra vez…" (233), el estallido del estuche y la línea de la Luna sostienen la tensión. **"Ren suspiró y empezó a jugar."** cierra la escena de forma correcta y suficiente; es una salida plana (no un mini-gancho), pero el cambio de escena ya está marcado con `***` y no hace falta más. Si se quiere un cierre más seco, en la voz cortada del capítulo: "Ren suspiró. Empezó a jugar." (ver hallazgo 4).
+- **Nuevo bloque final (455–463).** `**INICIANDO PROTOCOLO.** / **PROCESANDO...** / **PROCESANDO...** / **REQUIERE APROBACIÓN.**` mantiene el formato de bloque de sistema (negrita, suelto, sin raya) y el gancho: "No era una conversación. Era un proceso. Sistemático. Frío." (455) + "Nadie en la Tierra escuchó aquel mensaje. / No habría importado si lo hubieran hecho. / Ya era demasiado tarde." (465–469). Al no nombrar sujeto ni patrón, el gancho se vuelve más abstracto: el lector ya no sabe que el sistema detectó a alguien, y "Ya era demasiado tarde" se apoya en el sueño y en la línea de la Luna más que en una consecuencia explícita. Aun así funciona como pregunta abierta ("¿qué protocolo?, ¿quién debe aprobarlo?") y "REQUIERE APROBACIÓN." enlaza bien con "CONFIRMACIÓN ACEPTADA." y "EVALUACIÓN APROBADA." del cap. 9 sin adelantar la evaluación. No es defecto; ver hallazgo 2 como observación de intensidad.
+- **Ajustes adicionales ya incorporados (no anunciados en la lista):** "y cayó en el aire" fue recortado (129), "Ren abrió un ojo." pasó antes de "—Vas a matarte un día de estos." (51–53) y la salida de las 5:15 abre con el encargo de Miyako antes de la salida de Ren (295). Los tres resuelven observaciones menores anteriores.
+
+### 2. Cumplimiento, ritmo y misterio
+
+- **Función de `06`:** sigue completa (Ren, rutina, sueño, Aoi y la ventana, familia Aizaki, reflejos anormales, asiento del fondo, primera anomalía lunar). El sueño ampliado añade la premonición del coliseo, que es ahora la siembra principal.
+- **Cambio frente al plan registrado:** el capítulo ya **no** contiene dos de las cuatro siembras que le atribuían `06` y la ficha 01: el glitch de la pantalla y la frase "SUJETO DETECTADO"/"PATRÓN ANÓMALO". Es consecuencia de las decisiones del autor y está previsto en `notas-autor.md`; afecta a la sincronización de la biblia, no a la calidad del capítulo (ver hallazgo 1 y notas al final).
+- **Objetivos de `07` (≥ 3):** cumple 4–5: desarrollar personaje (Ren contiene el reflejo, miente por instinto en "Perfectamente"), fortalecer relaciones (Aoi, familia, Yui, Mika), generar misterio (sueño, "Otra vez…", línea de la Luna, protocolo) y preparar conflicto futuro (protocolo a la espera de aprobación). El "avance de la historia" queda algo más leve que en la versión con detección explícita, pero se sostiene.
+- **"Lo que NO debe revelarse":** respetado. El sueño no nombra la Arena, no explica la figura ni su relación con Ren, y no se revelan Resonancia, Compatibilidad, Luna-fortaleza, Vacío ni la identidad del protocolo. "REQUIERE APROBACIÓN." no adelanta la evaluación.
+- **Ritmo:** la apertura crece ~90 palabras, pero el capítulo queda en ~2.203 y se lee sin relleno; las supresiones compensan. El tramo 4:47–7:15 es ahora más cotidiano (sin glitch), lo que no produce arrastre. No hay repetición de episodio con el cap. 2: solo coincide la línea horaria "Son las 7:05 a.m." (151), permitida.
+- **Tensión y emoción:** el estuche y el temblor (201–223) conservan su función; la mano de Aoi sobre la de Ren (417–419) mantiene el avance romántico mínimo; el humor restante no corta escenas tensas.
+- **Estructura:** apertura con imagen fuerte; 9 separadores `***` (145, 227, 239, 269, 293, 323, 365, 421, 447) que delimitan 10 escenas con cambios claros; foco de la escena de la Luna en Ren (391); gancho final con consecuencia ("Ya era demasiado tarde."), sin depender de "Continuará…".
+
+### 3. Formato y densidad (comprobado por lectura y búsqueda en el archivo)
+
+- **Encabezado de 3 líneas + `---`:** correcto (1–7), guion corto en "ARCO 1 -…" y "Capítulo 01 -…".
+- **Separadores:** 9 `***` solo entre escenas; ningún `---` dentro del cuerpo.
+- **Diálogo y comillas:** rayas pegadas al texto; sin comillas rectas ni tipográficas en el cuerpo (0 coincidencias de `"`, `“`, `”`).
+- **Chat:** 427–439 en formato canónico `**Aoi:** _texto_` / `**Ren:** _texto_`.
+- **Bloque de sistema:** 457–463 en negrita, suelto, sin raya; formato válido de `07`.
+- **Cierre:** `Continuará…` en línea propia y sin negrita (471).
+- **Números y horas:** 6:10 a.m., 6:41 a.m., 7:05 a.m., 7:30 a.m., 4:30 p.m., 4:47 p.m., 5:15 p.m., 7:15 p.m., 7:40 p.m.; sin porcentajes ni decimales en el capítulo.
+- **Techos de densidad de `07`:**
+  - `Como si…`: 1 (261, "como si lo persiguieran") — ≤ 2,5.
+  - `Demasiado + adjetivo`: 1 aparición de "demasiado" (469, "Ya era demasiado tarde", adverbio) — dentro de ≤ 1,2 aun contándola.
+  - `por primera vez`: 0.
+  - `…en el pecho`: 0.
+  - `—Lo sé.` / `—No lo sé.` / `—¿Por qué?` aislados: 0.
+  - **Bloques de diálogo de 3+ líneas repetidos: 0.** Solo coincide una línea suelta con el cap. 2 ("Son las 7:05 a.m."). Recomiendo pasar `Utilidades/auditar-duplicados.ps1` antes de publicar.
+- **Extensión:** ≈ 2.203 palabras; en el borde superior de la referencia (1.500–2.200), sin relleno.
+
+### 4. Hallazgos de esta pasada
+
+**Sin bloqueantes ni graves.** Los cuatro son MEDIO/MENOR o notas de registro:
+
+#### 1. MEDIO (documental; no de prosa) — El capítulo ya no contiene dos siembras que le atribuyen `06`, la ficha 01 y `08` §6
+- **Dónde:** 289–291 (sin glitch) y 457–463 (bloque final sin "SUJETO DETECTADO" ni "PATRÓN ANÓMALO"). Contrasta con `06` 31–41 (resumen y siembra), ficha 01 (11 y 41–44), `08` §6 303–307 y `09` 12 (2.264 palabras).
+- **Qué falla:** el resumen de `06` y la ficha describen un glitch y una detección ("detecta un 'patrón anómalo' e inicia un registro preliminar") que ya no están en el capítulo. Es una decisión explícita del autor (glitch diferido al final del arco; protocolo genérico a la espera de aprobación) y está anotada en `notas-autor.md`, pero si el capítulo pasa a definitivo sin actualizar la biblia, el índice, la ficha y `09` describirán un capítulo que ya no existe.
+- **Sugerencia:** no tocar el capítulo por esto. Tras la aprobación del autor, el Archivista debe actualizar ficha 01, `06` (resumen y siembra), `08` §6/§8 y `09` (conteo y total del arco), según el detalle de `notas-autor.md` y `continuidad.md`. Es condición de cierre, no defecto de la prosa.
+
+#### 2. MENOR — El gancho final mantiene la amenaza, pero pierde el ancla concreta con Ren
+- **Dónde:** 455–469, en especial 457–463.
+- **Qué falla:** sin sujeto ni patrón, el lector no sabe qué o a quién está procesando el protocolo; "Ya era demasiado tarde." (469) queda apoyado solo en el sueño y en la línea de la Luna. El bloque sigue siendo sugerente y "REQUIERE APROBACIÓN." abre una buena pregunta, pero el "avance del arco" del cierre es más abstracto que con "SUJETO DETECTADO".
+- **Sugerencia (opcional):** no revertir la decisión del autor. Si en el futuro se quiere un anclaje mínimo sin nombrar sujeto, basta una línea de proceso neutra que conecte con la anomalía/línea de la Luna; con el texto actual el gancho se sostiene.
+
+#### 3. MENOR — "Caminaron al colegio discutiendo, como siempre." (147) queda sin ejemplo en la escena
+- **Dónde:** 147; tras eliminar el diálogo del arroz (153–159 del borrador anterior), ya no hay una discusión visible en el camino.
+- **Qué falla:** el narrador promete una discusión que el lector no ve; es una frase-resumen, no un error, pero queda algo hueca al lado de la limpieza del resto.
+- **Sugerencia (opcional):** "Caminaron al colegio, como siempre." o "Caminaron al colegio hablando de tonterías, como siempre." Cualquiera de las dos conserva el tono sin añadir texto.
+
+#### 4. MENOR — "Ren suspiró y empezó a jugar." (291) cierra la escena de forma correcta pero plana
+- **Dónde:** 289–291, cierre de la escena de la computadora.
+- **Qué falla:** después del reto de Yui y de "Rango: Bronce 3.", la escena termina en una acotación neutra; no deja un último gesto de voz ni de intención. No es un problema de ritmo (el `***` siguiente resuelve), solo de fuerza.
+- **Sugerencia (opcional):** partirlo en dos frases secas: "Ren suspiró. Empezó a jugar." Si se prefiere, dejar como está: funciona.
+
+### 5. Otras observaciones para `continuity-editor` / Archivista (fuera de mi alcance)
+
+- **Figura negra del sueño (13):** no coincide literalmente con la figura enmascarada de los caps. 10–14 (armadura lisa, máscara plateada con dos líneas verticales). No contradice el canon; conviene registrar en `08` §6/§8 que es una semilla sin identidad asignada y confirmar si el autor la quiere distinta de la figura enmascarada o como su versión onírica.
+- **"Al final del arco" (nota del autor):** el Arco 1 cierra en el cap. 9 con las naves y "EVALUACIÓN APROBADA"; el coliseo desciende al final del cap. 10 y la Arena se ensambla en los caps. 11–12 (Arco 2). Al actualizar la documentación conviene precisar "la Arena que se construirá tras la aprobación (caps. 10–12)" y no "al final del Arco 1".
+- **Pendientes de la segunda pasada que siguen abiertos:** cap. 2, línea 103 ("No repitió el discurso de siempre…") y el saludo de la esquina del cap. 2 (113–117) frente a 149–153 del cap. 1. Ya están anotados en `notas-autor.md`; no afectan al cap. 1.
+- **Ficha 01 / `09`:** el recuento de palabras (2.264) y las pistas deben actualizarse tras la aprobación; incluye el total del Arco 1 en `09`.
+
+### 6. Conclusión de la tercera pasada
+
+- **Sí, listo para aprobación del autor.** No hay bloqueantes ni graves. El sueño ampliado cumple como premonición sin explicar; las supresiones dejan transiciones limpias; el cierre de la escena del juego es funcional; el bloque final conserva un gancho más abstracto pero válido. Las cuatro observaciones son opcionales salvo la actualización documental (hallazgo 1), que es condición para pasar el capítulo a definitivo.
+- **Tras la aprobación:** el Archivista actualiza ficha 01, `06`, `08` §6/§8 y `09`; el `continuity-editor` deja registrada la figura negra y el traslado del glitch al final del arco.
