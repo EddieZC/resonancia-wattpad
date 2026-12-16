@@ -13,7 +13,7 @@ organizados en carpetas por arco.
 
 ## Estructura
 
-- `BIBLIA DE LA NOVELA/` → 00 cómo usar · 01 concepto y tono · 02 personajes
+- `BIBLIA DE LA NOVELA/` → 00 cómo usar · 01 concepto y tono · 02 personajes 
   principales · 03 secundarios · 04 mundo/Arena/Resonancia · 05 resumen de arcos
   · 06 índice de capítulos · 07 guía para generar capítulos con IA ·
   08 continuidad y pendientes.
@@ -21,8 +21,9 @@ organizados en carpetas por arco.
 - `Utilidades/` → scripts de QA: `auditar-duplicados.ps1` (detecta calcos y
   desajustes de formato) y `contar-palabras.ps1` (recuentos y sincronía con
   `09`). Ejecutar el primero **antes** de dar por publicado un capítulo.
-- `PLAN DE REVISION E IMPLEMENTACION - ARCOS 1 A 4.md` → auditoría completa de
-  los capítulos 1–32 con 109 hallazgos y el plan de corrección por fases.
+- `PLAN DE REVISION E IMPLEMENTACION - ARCOS 1 A 4.md` y
+  `CORRECCIONES ARCO 1.md` ya no están en el repo; sus decisiones vigentes
+  quedaron congeladas en `08` §8 y `04`.
 - Imágenes PNG sueltas en la raíz (referencias visuales).
 
 ## Canon esencial
@@ -56,9 +57,10 @@ organizados en carpetas por arco.
 Decisiones tomadas y **cerradas**. El detalle está en `08` §8 y `04`. No
 reabrir sin registrar el motivo.
 
-- **Llavero**: Aoi conserva el gato y Ren la estrella desde el festival (cap. 7).
-  En el cap. 31 hay un traspaso explícito en página (Aoi le da la estrella a
-  Ren y se queda el gato).
+- **Llavero**: desde el festival (cap. 7), Aoi conserva el gato y Ren la
+  estrella. En el cap. 31 hay un traspaso explícito en página: Ren devuelve la
+  estrella a Aoi y Aoi le presta el gato. Desde entonces (cap. 32 en adelante),
+  Ren lleva el gato y Aoi la estrella.
 - **Título del cap. 16**: "La Derrota que Duele de Verdad" (la primera derrota
   ya fue la de Daichi, cap. 13). Actualizado en `05`, `06`, `09` y en el nombre
   del archivo.
@@ -100,16 +102,21 @@ reabrir sin registrar el motivo.
 
 - Biblia completa (00–09). El índice `06` es la versión vigente y limpia de los
   arcos 1–3 (24 capítulos escritos).
-- Capítulos 1 y 2 reescritos y ajustados. Cap. 1: 2.313 palabras; cap. 2:
-  2.169. Correcciones de continuidad: Aoi despierta a Ren y Mika se suma al
+- Capítulos 1 y 2 reescritos y ajustados. Cap. 1: 2.204 palabras (revisión
+  aprobada el 15/12/2026; ver `08` §8); cap. 2: 2.040. Correcciones de
+  continuidad: Aoi despierta a Ren y Mika se suma al
   trayecto, examen anunciado, 31 minutos, escena del profesor desde ambos POV,
   horas unificadas (clases hasta las 4:30 p.m., luna a las 7:40 p.m.), visita
   de Mika de 5:00 a 6:40 p.m., y "Resonancia" y "Compatibilidad" retiradas del
   protocolo del cap. 1. Semillas emocionales: la mano de Ren tiembla después
   de atrapar el estuche, evita un callejón por un accidente de hace dos años y
-  el juego de Yui sufre un glitch con la arena y una voz; Aoi ve el temblor y
+  sueña con un coliseo de gradas blancas y una figura negra que le habla sin
+  que oiga sus palabras (la Arena antes de aparecer); Aoi ve el temblor y
   recuerda "la noche del accidente", teme que su abuela no la reconozca y Mika
-  la apoya. La cronología de los caps. 1–2 y el plan del cap. 2 se integraron
+  la apoya. El glitch del juego de Yui fue retirado del cap. 1: se reserva para
+  antes de que aparezcan las naves, ese mismo día, a nivel mundial (fallos en
+  equipos electrónicos digitales como monitores), pendiente de escribir. La
+  cronología de los caps. 1–2 y el plan del cap. 2 se integraron
   en `05 - Resumen de arcos.md` y `06 - Índice de capítulos.md`. Mika queda
   definida como mejor amiga de Aoi.
 - **Arco 1 (9 capítulos, 1–9):** el cap. 3 siembra el video del callejón que
@@ -212,7 +219,7 @@ reabrir sin registrar el motivo.
 
 ## Agentes de OpenCode (flujo de revisión)
 
-- Agente principal: `orquestador` (cambia con Tab). Subagentes en `.opencode/agent/`.
+- Agente principal: `orquestador` (cambia con Tab). Subagentes en `.opencode/agents/`.
 - Canon: `BIBLIA DE LA NOVELA/` (00-09) y `Registro de Continuidad/`.
 - Capítulos definitivos: carpetas `ARCO 1 ...` a `ARCO 10 ...`.
 - Trabajo de los agentes: `Revision IA/Arco N - Cap XX/` (plan, personajes, borrador, notas de revisión).

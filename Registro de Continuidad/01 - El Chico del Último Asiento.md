@@ -49,7 +49,10 @@ Arena: pago previsto al final del Arco 1, cuando la Arena aparezca); el bloque
 genérico del protocolo remoto (“REQUIERE APROBACIÓN.”), coherente con la
 decisión D06 (la aprobación llega antes del final del arco). El glitch de la
 partida compartida de Ren y Yui fue retirado de este capítulo: el autor lo
-reserva para finales del Arco 1, sin capítulo asignado todavía.
+ubicará antes de que aparezcan las naves, ese mismo día (el día de la llegada
+de las naves, Día 10 / cap. 9), pero a nivel mundial: fallos en equipos
+electrónicos digitales como monitores. Pendiente de escribir, sin capítulo
+asignado todavía.
 
 ## Estado del mundo
 

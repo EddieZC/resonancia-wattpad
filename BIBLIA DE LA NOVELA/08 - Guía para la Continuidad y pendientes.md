@@ -307,9 +307,10 @@ final del Arco 1.
 
 Capítulo 1–2
 El glitch de la partida compartida de Ren y Yui fue retirado del capítulo 1
-(decisión del autor, 15/12/2026): se reserva para finales del Arco 1, para que
-tenga similitud con el sueño de Ren. Pista movida/pendiente de reubicación,
-sin capítulo asignado todavía.
+(decisión del autor, 15/12/2026): se ubicará antes de que aparezcan las naves,
+ese mismo día (el día de la llegada de las naves, Día 10 / cap. 9), pero a
+nivel mundial: fallos en equipos electrónicos digitales como monitores. Se
+escribirá más adelante; aún sin capítulo asignado.
 La abuela de Aoi tiene momentos de confusión y lucidez (cap. 2).
 Resolver: la abuela en el Arco 10.
 
@@ -592,9 +593,11 @@ bloques duplicados, 0 problemas de formato). Decisiones registradas:
    explica en el texto.
 2. **Glitch de la computadora retirado del capítulo 1.** Ya no hay parpadeo de
    pantalla, voz ni "Se me cayó el internet". El glitch de la partida compartida
-   de Ren y Yui se reserva para finales del Arco 1 (con similitud con el sueño
-   de Ren); pista pendiente de reubicación, sin capítulo asignado. Se conserva
-   la derrota y el Bronce 3.
+   de Ren y Yui se ubicará antes de que aparezcan las naves, ese mismo día (el
+   día de la llegada de las naves, Día 10 / cap. 9), pero a nivel mundial:
+   fallos en equipos electrónicos digitales como monitores. Pendiente de
+   escribir, sin capítulo asignado todavía. Se conserva la derrota y el
+   Bronce 3.
 3. **Bloque final del sistema genérico.** Ya no dice "SUJETO DETECTADO",
    "PATRÓN ANÓMALO", "CONFIRMACIÓN REQUERIDA" ni "INICIAR REGISTRO". Ahora es:
    "INICIANDO PROTOCOLO.", "PROCESANDO...", "PROCESANDO...", "REQUIERE
