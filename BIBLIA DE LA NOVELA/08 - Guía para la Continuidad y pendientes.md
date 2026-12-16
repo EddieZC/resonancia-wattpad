@@ -297,14 +297,21 @@ Capítulo 1
 El accidente de hace dos años; la mano de Ren tiembla; el callejón que evita.
 El profesor de la sala de maestros murmura “Otra vez…”: textura/semilla
 pendiente, con resolución aún por decidir.
-Resolver: Arco 5, capítulo 35 (se revela el accidente y que la víctima
-sobrevivió; su identidad queda pendiente para la secuela).
+El sueño de Ren: un coliseo de gradas blancas en anillos concéntricos y una
+figura negra alta, de silueta humana y sin rostro, que le habla sin que las
+palabras lleguen a sus oídos; es la Arena antes de que aparezca (decisión del
+autor, 15/12/2026). No se nombra la Arena ni se explica el sueño en el texto.
+Resolver: el accidente en el Arco 5, capítulo 35 (se revela que la víctima
+sobrevivió; su identidad queda pendiente para la secuela); la Arena, al
+final del Arco 1.
 
 Capítulo 1–2
-El glitch de la partida compartida de Ren y Yui aparece en la computadora de
-Ren; no se atribuye como un fallo exclusivo de Yui. La abuela de Aoi tiene
-momentos de confusión y lucidez.
-Resolver: la abuela en el Arco 10; el glitch puede quedar como textura.
+El glitch de la partida compartida de Ren y Yui fue retirado del capítulo 1
+(decisión del autor, 15/12/2026): se reserva para finales del Arco 1, para que
+tenga similitud con el sueño de Ren. Pista movida/pendiente de reubicación,
+sin capítulo asignado todavía.
+La abuela de Aoi tiene momentos de confusión y lucidez (cap. 2).
+Resolver: la abuela en el Arco 10.
 
 Capítulo 3
 El video del callejón.
@@ -568,9 +575,32 @@ pendientes. El capítulo 9 tiene 1.604 palabras: Aoi decide quedarse
 temporalmente con los Aizaki mientras intenta contactar a su familia; Ren
 expresa incertidumbre real y la presión no aparece como marca. Los capítulos 1–9
 están normalizados; `09` quedó actualizado con el contador real (Arco 1:
-14.475 palabras) y las fichas 01–09, 31 y 32 reflejan la prosa corregida. La
+14.415 palabras) y las fichas 01–09, 31 y 32 reflejan la prosa corregida. La
 auditoría automática y las búsquedas manuales pasan; falta la Fase 8 de QA
 final y revisión del autor.
+
+### Corrección del capítulo 1 aprobada por el autor — 15/12/2026
+
+El autor aprobó la prosa corregida del capítulo 1 (2.204 palabras; QA: 0
+bloques duplicados, 0 problemas de formato). Decisiones registradas:
+
+1. **Sueño inicial ampliado.** Ren sueña con un coliseo enorme de gradas
+   blancas en anillos concéntricos y una figura negra alta, de silueta humana y
+   sin rostro, que le habla sin que las palabras lleguen a sus oídos; despierta
+   cuando las gradas empiezan a brillar. Es la Arena que aparecerá más
+   adelante: Ren sueña con ella antes de que exista. No se nombra ni se
+   explica en el texto.
+2. **Glitch de la computadora retirado del capítulo 1.** Ya no hay parpadeo de
+   pantalla, voz ni "Se me cayó el internet". El glitch de la partida compartida
+   de Ren y Yui se reserva para finales del Arco 1 (con similitud con el sueño
+   de Ren); pista pendiente de reubicación, sin capítulo asignado. Se conserva
+   la derrota y el Bronce 3.
+3. **Bloque final del sistema genérico.** Ya no dice "SUJETO DETECTADO",
+   "PATRÓN ANÓMALO", "CONFIRMACIÓN REQUERIDA" ni "INICIAR REGISTRO". Ahora es:
+   "INICIANDO PROTOCOLO.", "PROCESANDO...", "PROCESANDO...", "REQUIERE
+   APROBACIÓN.". Coherente con D06: la aprobación llega antes del final del
+   arco; el capítulo 1 ya no fija la detección de un sujeto.
+4. **Gag del azúcar al arroz eliminado** (sin impacto de canon registrado).
 
 ### Cerradas en revisiones anteriores
 

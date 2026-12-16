@@ -1,6 +1,6 @@
 # CAPÍTULO 1 — El Chico del Último Asiento
 
-**Arco:** 1 · **Momento:** Día 1 (lunes) · **Narración:** omnisciente cinematográfica · **Foco predominante:** Ren · **Extensión:** 2.264 palabras
+**Arco:** 1 · **Momento:** Día 1 (lunes) · **Narración:** omnisciente cinematográfica · **Foco predominante:** Ren · **Extensión:** 2.204 palabras
 
 ## Función
 
@@ -8,12 +8,13 @@ presentar a Ren, su rutina, sus reflejos anormales y el asiento del fondo. Intro
 
 ## Información nueva para el lector
 
-Ren despierta de un sueño con una arena blanca. Aoi grita desde su habitación, cruza por la repisa, entra por su ventana y lo apura para el examen. En clase, atrapa un estuche en el aire y, después, le tiembla la mano por un recuerdo. Por la tarde corre a casa para recuperar rango con Yui, evita el callejón que lleva dos años esquivando y llega en tiempo récord. El juego muestra un breve glitch en la computadora de Ren. Esa noche, él y Aoi ven una línea blanca cruzar la Luna. Lejos de la Tierra, un protocolo detecta un “patrón anómalo” e inicia el registro remoto.
+Ren despierta de un sueño: un coliseo enorme de gradas blancas en anillos concéntricos alrededor de una plataforma central, con una figura negra alta, de silueta humana y sin rostro, que le habla aunque las palabras no llegan a sus oídos; despierta justo cuando las gradas empiezan a brillar. Aoi grita desde su habitación, cruza por la repisa, entra por su ventana y lo apura para el examen. En clase, atrapa un estuche en el aire y, después, le tiembla la mano por un recuerdo. Por la tarde corre a casa para recuperar el rango con Yui (derrota y Bronce 3 por quedarse dormido), evita el callejón donde hace dos años alguien salió lastimado y llega en tiempo récord. En el techo, Aoi le pregunta si tuvo un sueño raro; él admite que sí, sin describirlo. Esa noche, ambos ven una línea blanca cruzar la Luna y luego chatean: “Ya es real.” Lejos de la Tierra, un protocolo remoto se activa: procesa y requiere aprobación.
 
 ## Información que conocen los personajes
 
-- Ren conoce el sueño y la línea blanca; no sabe qué significan.
-- Aoi y Ren ven juntos la línea en la Luna. Aoi advierte el temblor de su mano.
+- Ren apenas recuerda el sueño; ni él ni nadie sabe qué significan el sueño ni la línea blanca.
+- Aoi y Ren ven juntos la línea en la Luna. Aoi sabe que Ren tuvo un sueño raro, pero no sabe cuál.
+- Ren siente que su mano tiembla por el recuerdo; no lo explica. (Que Aoi advierta el temblor se muestra de forma explícita en el cap. 2.)
 - La familia ve a Takumi atrapar una pluma sin mirar. El motivo de sus reflejos y del temblor de Ren sigue sin explicarse.
 
 ## Personajes que aparecen
@@ -28,20 +29,27 @@ Ren despierta de un sueño con una arena blanca. Aoi grita desde su habitación,
 ## Secretos que siguen ocultos
 
 - Qué es la Resonancia de Ren y por qué la mano le tiembla
-- Qué vio el sistema al detectarlo (la arena del sueño)
+- Qué procesa el protocolo remoto y qué requiere aprobación
+- Que el sueño de Ren (el coliseo de gradas blancas) es la Arena que aparecerá más adelante; ni el lector ni los personajes lo saben en este capítulo
 
 ## Preguntas abiertas
 
 - ¿Qué vio Ren en la Luna?
 - ¿Qué le hizo temblar la mano?
+- ¿Qué era la figura negra del sueño y qué quería decirle?
+- ¿Qué procesa el protocolo remoto y por qué requiere aprobación?
 - ¿A qué se refería el profesor de la sala de maestros al murmurar “Otra vez…”? Semilla sin pago decidido.
 
 ## Pistas sembradas y pago previsto
 
-El temblor de la mano, el callejón que evita, el glitch de la partida compartida
-de Ren y Yui (la imagen aparece en la computadora de Ren) y la frase “sujeto
-detectado”. El pago del temblor y del callejón se plantea para el Arco 5; el
-sentido del “Otra vez…” sigue pendiente de decisión.
+El temblor de la mano y el callejón que evita (pago previsto en el Arco 5,
+capítulo 35: se revela el accidente); la frase “Otra vez…” (pendiente de
+decisión); el sueño con el coliseo de gradas blancas y la figura negra (la
+Arena: pago previsto al final del Arco 1, cuando la Arena aparezca); el bloque
+genérico del protocolo remoto (“REQUIERE APROBACIÓN.”), coherente con la
+decisión D06 (la aprobación llega antes del final del arco). El glitch de la
+partida compartida de Ren y Yui fue retirado de este capítulo: el autor lo
+reserva para finales del Arco 1, sin capítulo asignado todavía.
 
 ## Estado del mundo
 

@@ -28,17 +28,20 @@ oferta de mudanza, el festival de verano y la ruptura del cielo.
 **Función:** presentar a Ren, su rutina, sus reflejos anormales y el asiento del
 fondo. Introducir a Aoi, la familia Aizaki y la primera anomalía lunar.
 
-**Resumen:** Ren despierta de un sueño con una arena blanca. Aoi entra por la
-ventana y lo despierta para el examen. En clase, Ren atrapa un estuche en el aire
-sin mirar; el aula queda en silencio y después le tiembla la mano. Por la tarde
-corre a casa por la partida compartida con Yui, evita el callejón del accidente
-y llega en tiempo récord. Esa noche ve una línea blanca cruzar la Luna. Lejos de
-la Tierra, un protocolo detecta un “patrón anómalo” e inicia un registro
-preliminar.
+**Resumen:** Ren despierta de un sueño con un coliseo enorme de gradas blancas
+en anillos concéntricos y una figura negra alta, de silueta humana y sin
+rostro, que le habla sin que las palabras lleguen a sus oídos. Aoi entra por la
+ventana y lo despierta para el examen. En clase, Ren atrapa un estuche en el
+aire sin mirar; el aula queda en silencio y después le tiembla la mano. Por la
+tarde corre a casa por la partida compartida con Yui (derrota y Bronce 3),
+evita el callejón del accidente y llega en tiempo récord. En el techo, Aoi le
+pregunta si tuvo un sueño raro; esa noche ven una línea blanca cruzar la Luna.
+Lejos de la Tierra, un protocolo remoto se activa: procesa y requiere
+aprobación.
 
-**Siembra:** el temblor de la mano, el callejón que evita, el glitch de la
-partida compartida de Ren y Yui (la imagen aparece en la computadora de Ren) y
-la frase “sujeto detectado”.
+**Siembra:** el temblor de la mano, el callejón que evita, el sueño con el
+coliseo de gradas blancas (la Arena, aún sin nombre ni explicación), el “Otra
+vez…” del profesor y el bloque genérico del protocolo remoto.
 
 ### 2. La Idiota de la Casa de al Lado
 
