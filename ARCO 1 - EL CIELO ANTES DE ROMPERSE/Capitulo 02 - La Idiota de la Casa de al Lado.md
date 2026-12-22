@@ -84,7 +84,7 @@ Antes de salir, se detuvo frente a la habitación de su abuela.
 
 La puerta estaba entreabierta.
 
-Dentro olía a menta y a ropa guardada. Sobre la mesa de noche había un vaso de agua, tres frascos de medicina y una foto en blanco y negro de una mujer joven que se parecía a su madre.
+Dentro había olor a menta y a ropa guardada. Sobre la mesa de noche había un vaso de agua, tres frascos de medicina y una foto en blanco y negro de una mujer joven que se parecía a su madre.
 
 En la puerta había una foto reciente de Aoi y su abuela. Aoi la enderezó.
 
@@ -92,7 +92,7 @@ Ayer su abuela la había mirado sin reconocerla.
 
 Aoi no lo dijo en voz alta. Solo se prometió que hoy sería un día bueno.
 
-La silla de siempre seguía junto a la ventana, orientada hacia la calle.
+La silla de siempre seguía junto a la ventana, orientada hacia afuera.
 
 Hacia la casa de los Aizaki.
 
@@ -100,9 +100,27 @@ La abuela nunca lo había dicho en voz alta, pero Aoi sospechaba que aquella sil
 
 Cerró la puerta sin hacer ruido.
 
-A las 6:41 a.m., Aoi cruzó por la repisa estrecha entre las casas, entró por la ventana de Ren y lo despertó. No repitió el discurso de siempre; esta vez solo le dijo que el examen era a las 7:30 a.m. y que, si volvía a dormirse, publicaría las fotos de su infancia.
+El pasillo hasta su cuarto estaba helado.
 
-Ren se levantó.
+Volvió a abrir su ventana: la repisa brillaba húmeda y el aire le entró por las mangas del uniforme.
+
+Cruzó sin mirar abajo.
+
+Por el cristal se veía la habitación a oscuras y una silueta enterrada hasta las orejas.
+
+Otra vez.
+
+Ya le había gritado desde su cuarto. No había servido de nada.
+
+Abrió la ventana de Ren y entró.
+
+El discurso de siempre tampoco habría servido. Aoi lo empujó del hombro hasta que se dio la vuelta. Le recordó, con calma, que conservaba fotos suyas de niño.
+
+Eso lo despertó.
+
+Ren preguntó la hora.
+
+—Las 6:41 a.m. —dijo Aoi—. El examen es a las 7:30 a.m.
 
 A las 7:00 a.m., después de desayunar en casa de los Aizaki, salieron juntos.
 
@@ -110,7 +128,7 @@ A las 7:00 a.m., después de desayunar en casa de los Aizaki, salieron juntos.
 
 Mika estaba apoyada en la esquina, con la mochila colgada de un hombro y el uniforme a medio abrochar.
 
-—Llegaron tarde.
+—Por fin —dijo Mika—. Ya era hora.
 
 —Son las 7:05 a.m. —dijo Aoi.
 
@@ -119,6 +137,18 @@ Mika estaba apoyada en la esquina, con la mochila colgada de un hombro y el unif
 Aoi lo aceptó. Olía a canela.
 
 Ren caminaba unos pasos adelante.
+
+—¿Dormiste? —le preguntó Aoi.
+
+—Lo suficiente.
+
+—Mientes.
+
+—¿Cómo lo sabes?
+
+—Tengo años de práctica.
+
+Aoi sonrió.
 
 —¿Tu mamá otra vez con las revisiones? —preguntó Mika, bajando la voz.
 
@@ -182,7 +212,7 @@ El amanecer pasó inadvertido para Aoi.
 
 ***
 
-El colegio olía a cera y a nervios.
+En el colegio se respiraba cera y nervios.
 
 En el aula, Aoi buscó su sitio. El de Ren estaba en la última fila, junto a la ventana, como siempre.
 
@@ -194,7 +224,7 @@ Ren lo había elegido el primer día de preparatoria.
 
 La profesora había dicho: "Siéntense donde quieran, pero no se acostumbren."
 
-Ren caminó hasta el fondo sin dudar. Dejó la mochila en el suelo, se sentó junto a la ventana y mantuvo la vista en el patio.
+Aquel primer día, Ren caminó hasta el fondo sin dudar. Dejó la mochila en el suelo, se sentó junto a la ventana y mantuvo la vista en el patio.
 
 Aoi lo miró desde la segunda fila.
 
@@ -214,23 +244,13 @@ Mika miró la pared que tenía enfrente. Luego a Ren. Luego a Aoi.
 
 Desde entonces, aquel era el asiento de Ren. El sitio desde donde se veía todo el patio y no se veía a nadie.
 
-Aoi se sentó delante, giró el cuerpo y apoyó el codo sobre el escritorio de él.
+Esta mañana, Aoi se sentó delante, giró el cuerpo y apoyó el codo sobre el escritorio de él.
 
 —Buenos días, idiota.
 
 —Buenos días.
 
-—¿Dormiste?
-
-—Lo suficiente.
-
-—Mientes.
-
-—¿Cómo lo sabes?
-
-—Tengo años de práctica.
-
-Aoi sonrió.
+Antes de que entrara el profesor, Aoi le preguntó si estaba bien. Él contestó que perfectamente. Ella le recordó que mentía hasta mal.
 
 _Idiota de la casa de al lado._ Así la llamaba él desde que tenían ocho años.
 
@@ -310,7 +330,9 @@ Haru giró la libreta. En la última página había una lista de fechas, horas y
 
 —Sobre la Luna.
 
-Mika apareció con un jugo en la mano.
+Aoi levantó la vista. Pensó en la silla de su abuela.
+
+Mika apareció con un jugo en la mano, removiéndolo con la pajita.
 
 —¿Quién se murió?
 
@@ -320,9 +342,9 @@ Mika apareció con un jugo en la mano.
 
 Nadie se rió.
 
-—Los satélites no desaparecen.
+—Los satélites no desaparecen —dijo Aoi.
 
-—Exacto.
+—Exacto —confirmó Haru.
 
 Mika dejó de jugar con la pajita.
 
@@ -336,9 +358,9 @@ La puerta se cerró. Aoi oyó la frase y miró hacia allí. Al otro lado del com
 
 Las clases terminaron a las 4:30 p.m.
 
-Aoi volvió a casa sola.
+Aoi llegó a casa sola.
 
-Habían vuelto antes del mediodía. La casa olía a la sopa que su madre había preparado esa mañana.
+Su madre y su abuela habían vuelto antes del mediodía. La casa tenía olor a la sopa que su madre había preparado esa mañana.
 
 Su madre había dejado una nota sobre la mesa: "Fui a la farmacia. Tu abuela está dormida. Vuelvo en una hora. Hay sopa en el refrigerador."
 
@@ -358,6 +380,8 @@ Sus ojos, casi siempre nublados, se veían despejados.
 
 —Aoi.
 
+La misma nota de las 3:47 a.m. Solo que esta vez alguien decía su nombre desde mucho más cerca.
+
 —¿Te traigo algo? ¿Agua?
 
 —No. —La abuela extendió una mano y le agarró la muñeca. No con fuerza. Con precisión—. ¿Otra vez se sentó al final?
@@ -374,7 +398,7 @@ La anciana no parpadeó.
 
 —Siempre elige el sitio desde donde se ve todo.
 
-El escalofrío le recorrió la espalda. Aoi se quedó quieta, con una pregunta en la punta de la lengua y miedo de que su abuela volviera a perderse si respondía.
+El escalofrío le recorrió la espalda. Aoi apretó los dedos en la manta y se guardó la pregunta. Si su abuela volviera a perderse, quién sabía cuándo volvería.
 
 —¿Abuela?
 
@@ -388,15 +412,15 @@ Aoi tragó.
 
 —Sí, abuela. Ahora mismo.
 
-Le acomodó la manta, le acercó el vaso de agua y salió de la habitación sin hacer ruido.
+Le acomodó la manta, le acercó el vaso de agua y cerró la puerta despacio.
 
 En el pasillo se quedó un momento con la espalda contra la pared.
 
 _¿Otra vez?_
 
-La palabra se le quedó pegada como una astilla.
+La palabra se le quedó como una astilla.
 
-No era la primera vez que su abuela decía algo así. Tenía momentos de lucidez: frases claras en medio de la confusión. Su madre los llamaba "momentos"; Aoi nunca le había preguntado qué significaba.
+No era la primera vez. Su madre llamaba "momentos" a esas frases; Aoi nunca preguntó qué significaba.
 
 Tampoco esa tarde.
 
@@ -408,9 +432,31 @@ Lo llamó idiota en voz baja. Sonrió.
 
 A las 5:00 p.m., Mika apareció en la entrada con la excusa de devolverle un libro que nunca le había prestado.
 
-Se quedaron ahí hasta que el cielo empezó a ponerse naranja.
+—Toma. —Le tendió un libro.
 
-A las 6:40 p.m., Mika se fue. Aoi seguía pensando en la voz de su abuela.
+—Nunca me lo prestaste.
+
+—Por eso. —Se sentó en el escalón—. ¿Me invitas?
+
+Aoi se sentó.
+
+Mika habló de un profesor y una serie. Aoi contestó con monosílabos. Al cuarto monosílabo, Mika se calló.
+
+—¿Te dijo algo tu abuela?
+
+—Hoy está bien.
+
+—No te he preguntado cómo está.
+
+Aoi miró las baldosas.
+
+Mika no insistió.
+
+Se quedaron hasta que el cielo se puso naranja.
+
+A las 6:40 p.m., Mika se fue.
+
+Aoi seguía pensando en la voz de su abuela.
 
 ***
 
@@ -426,7 +472,7 @@ _Siempre elige el sitio desde donde se ve todo._
 
 Sacudió la cabeza.
 
-Su abuela era mayor. A veces decía cosas raras. Llevaba años mezclando el pasado con el presente, los nombres con las caras.
+Su abuela era mayor. Llevaba años mezclando pasado y presente.
 
 No significaba nada.
 
@@ -437,7 +483,5 @@ Antes de entrar, miró hacia su propia casa.
 La silla seguía junto a la ventana.
 
 Y por un segundo, juró que su abuela estaba mirando directamente hacia ella.
-
-Aoi pasó por la ventana y entró.
 
 Continuará…

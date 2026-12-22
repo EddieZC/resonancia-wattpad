@@ -49,27 +49,44 @@ vez…” del profesor y el bloque genérico del protocolo remoto.
 Mika como mejor amiga.
 
 **Resumen:** Aoi despierta a las 3:47 a.m. con la sensación de que alguien
-pronunció su nombre. Su abuela, que ayer no la reconoció, tiene un momento de
-claridad y le pregunta si Ren “otra vez se sentó al final”. En el colegio, Haru
-le muestra fechas y coordenadas de tres satélites que dejaron de transmitir en
-la misma zona del cielo. Mika acompaña a Aoi hasta las 6:40 p.m. Aoi no se atreve
-a contarle a Ren lo de su abuela.
+pronunció su nombre; solo queda una nota que sigue resonando en su cabeza.
+Antes de salir ve la silla de siempre junto a la ventana de su abuela,
+orientada hacia la casa de los Aizaki. Poco antes de las 6:41 le grita desde
+su cuarto, cruza por la repisa, despierta a Ren (lo empuja y le recuerda que
+conserva fotos suyas de niño) y le da la hora y la del examen. Camino al
+colegio le pregunta "¿Dormiste?" y le dice que miente. Durante el examen, Aoi
+ve que a Ren le tiembla la mano después de atrapar el estuche y recuerda la
+noche del accidente. En el recreo, Haru muestra fechas y coordenadas de tres
+satélites que dejaron de transmitir en la misma zona del cielo: sobre la Luna;
+ante el dato, Aoi piensa en la silla de su abuela. Por la tarde, la abuela
+tiene un momento de lucidez y le pregunta si Ren "otra vez se sentó al final";
+al decir "Aoi.", Aoi lo siente como la misma nota de las 3:47 a.m., solo que
+desde mucho más cerca. De 5:00 a 6:40 p.m., Mika la visita y no consigue que
+cuente nada. A las 7:15, Aoi duda en contarle a Ren lo de su abuela; antes de
+entrar, jura que su abuela la mira directamente.
 
-**Siembra:** la abuela y “la noche del accidente”; la silla junto a la ventana.
+**Siembra:** la abuela y "la noche del accidente"; la silla junto a la
+ventana; el eco de las 3:47 a.m. ("alguien pronunció su nombre"); los tres
+satélites sobre la Luna.
 
 ### 3. El Chico que Nunca Terminaba las Peleas
 
 **Función:** mostrar la filosofía de Ren y la enseñanza de Takumi: control antes
 que fuerza.
 
-**Resumen:** Un chico de primer año es acosado por tres estudiantes. Ren
-interviene sin golpear: esquiva, desvía y desequilibra hasta que los agresores
-se van. Aoi presencia la pelea. Ren ve que el chico lo graba, pero decide no
-arrebatarle el teléfono cuando el peligro ya terminó. Aoi le pregunta por qué
-se detiene; Ren explica que seguir golpeando sería castigo, no defensa. Takumi
+**Resumen:** Un chico de primer año es acosado por tres estudiantes detrás del
+gimnasio comunitario. Ren interviene sin golpear: lee los patrones de los tres,
+esquiva, desvía y desequilibra hasta que los agresores se van. Aoi presencia la
+pelea desde el muro. Hay dos grabaciones: el chico graba con el móvil temblando,
+casi apuntando al suelo, y un vecino sin nombre graba desde una ventana que da
+al pasaje, de frente y estable. Ren ve la grabación del chico corriendo y
+considera quitárselo, pero no lo hace; advierte al vecino con la mirada y decide
+no subir a investigar. Aoi le pregunta por qué se detiene; Ren explica que
+seguir golpeando sería castigo, no defensa. Tras la llamada del tutor, Takumi
 le aconseja no confundir contención con represión.
 
-**Siembra:** el video del callejón.
+**Siembra:** el video del pasaje detrás del gimnasio (dos grabaciones; la
+versión viral en el cap. 4 es la de la ventana).
 
 ### 4. La Clasificación Invisible
 

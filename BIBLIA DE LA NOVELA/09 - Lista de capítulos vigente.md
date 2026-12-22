@@ -10,8 +10,8 @@ en `06 - Índice de capítulos.md`.
 | # | Título | Palabras | Función |
 |---|---|---:|---|
 | 1 | El Chico del Último Asiento | 2.204 | Presenta a Ren, Aoi, la familia y la primera anomalía. |
-| 2 | La Idiota de la Casa de al Lado | 2.040 | Foco en Aoi; la abuela, Mika y los satélites. |
-| 3 | El Chico que Nunca Terminaba las Peleas | 1.331 | La filosofía de Ren y la enseñanza de Takumi. |
+| 2 | La Idiota de la Casa de al Lado | 2.194 | Foco en Aoi; la abuela, Mika y los satélites. |
+| 3 | El Chico que Nunca Terminaba las Peleas | 1.756 | La filosofía de Ren y la enseñanza de Takumi. |
 | 4 | La Clasificación Invisible | 1.572 | Tabla I.R., video viral y “SIN CLASIFICAR”. |
 | 5 | Lo Que Nunca Pudimos Decir | 1.478 | La mudanza y la confesión interrumpida. |
 | 6 | Señales Sobre la Luna | 1.135 | Los pulsos lunares y la cuenta regresiva. |
@@ -19,7 +19,7 @@ en `06 - Índice de capítulos.md`.
 | 8 | Algo Se Está Acercando | 1.633 | Crisis global y mudanza congelada. |
 | 9 | El Cielo Se Rompió | 1.604 | Llegan las naves; “EVALUACIÓN APROBADA”. |
 
-**Total del arco:** 14.415 palabras.
+**Total del arco:** 14.994 palabras.
 
 ## Arco 2 — Los Visitantes del Cielo (10–16)
 
@@ -50,7 +50,7 @@ en `06 - Índice de capítulos.md`.
 
 **Total del arco:** 12.486 palabras.
 
-**Total de los arcos 1-3:** 35.767 palabras.
+**Total de los arcos 1-3:** 36.346 palabras.
 
 ## Arco 4 — El Meteorito de la Luna (25–32)
 
@@ -70,7 +70,7 @@ quedan en `ARCO 4 - EL METEORITO DE LA LUNA/_prompts/ejecutados/`.
 
 **Total del arco:** 16.906 palabras.
 
-**Total de los arcos 1-4:** 52.673 palabras.
+**Total de los arcos 1-4:** 53.252 palabras.
 
 ## Arco 5 — El Último Asiento (33–40)
 

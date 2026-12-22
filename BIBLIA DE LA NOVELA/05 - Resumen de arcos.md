@@ -39,7 +39,7 @@ Presentar a Ren, Aoi, la familia Aizaki, el colegio y la vida cotidiana antes de
 
 ### Resumen
 
-Ren Aizaki lleva una vida tranquila junto a su amiga de la infancia, Aoi Kanzaki, y su familia: Takumi, Miyako y Yui. Ren oculta una habilidad para pelear que nunca utiliza y elige siempre el último asiento, junto a la ventana, desde donde puede verlo todo sin ser visto. Un video del callejón —“El humano que no pelea”— lo vuelve visible para el colegio y para algo mucho más grande. La tabla I.R. aparece con una fila imposible: **AIZAKI, REN — SIN CLASIFICAR**.
+Ren Aizaki lleva una vida tranquila junto a su amiga de la infancia, Aoi Kanzaki, y su familia: Takumi, Miyako y Yui. Ren oculta una habilidad para pelear que nunca utiliza y elige siempre el último asiento, junto a la ventana, desde donde puede verlo todo sin ser visto. Un video del pasaje detrás del gimnasio —“El humano que no pelea”— lo vuelve visible para el colegio y para algo mucho más grande. La tabla I.R. aparece con una fila imposible: **AIZAKI, REN — SIN CLASIFICAR**.
 
 La posible mudanza y los sentimientos no confesados de Aoi marcan los últimos días de normalidad. Una notificación registra el perfil de Ren; el 0,9 % aparece en su laptop y los valores 1,1 %, 1,4 % y 1,7 % en su teléfono. Ren no ve los primeros tres; en el capítulo 8 descubre el 1,7 % y se lo muestra a Aoi. El domingo, la familia vive un día normal y el festival de verano termina con una promesa: Aoi conserva el llavero de gato y Ren la estrella. Las comunicaciones empiezan a fallar el lunes. El martes, antes de la llamada de la empresa, Ren dice a su familia que no quiere mudarse; la empresa congela el traslado, no lo cancela.
 

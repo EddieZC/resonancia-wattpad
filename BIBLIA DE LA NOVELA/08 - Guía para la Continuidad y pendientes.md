@@ -305,18 +305,24 @@ Resolver: el accidente en el Arco 5, capítulo 35 (se revela que la víctima
 sobrevivió; su identidad queda pendiente para la secuela); la Arena, al
 final del Arco 1.
 
-Capítulo 1–2
-El glitch de la partida compartida de Ren y Yui fue retirado del capítulo 1
-(decisión del autor, 15/12/2026): se ubicará antes de que aparezcan las naves,
-ese mismo día (el día de la llegada de las naves, Día 10 / cap. 9), pero a
-nivel mundial: fallos en equipos electrónicos digitales como monitores. Se
-escribirá más adelante; aún sin capítulo asignado.
-La abuela de Aoi tiene momentos de confusión y lucidez (cap. 2).
+Capítulo 2
+La abuela de Aoi tiene momentos de confusión y lucidez; la silla junto a la
+ventana, orientada hacia la casa de los Aizaki (cap. 2).
 Resolver: la abuela en el Arco 10.
+El eco de las 3:47 a.m.: Aoi despierta con la sensación de que alguien
+pronunció su nombre y, cuando la abuela dice su nombre, lo siente como "la
+misma nota de las 3:47 a.m. Solo que esta vez alguien decía su nombre desde
+mucho más cerca". Conexión posible con las 3:07 a.m. del cap. 4.
+Resolver: pendiente de decisión del autor.
+Tres satélites dejan de transmitir en la misma zona del cielo: sobre la Luna
+(cap. 2). Resolver: pendiente de fijar (se conecta con la verdadera naturaleza
+de la Luna).
 
 Capítulo 3
-El video del callejón.
-Resolver: la fama de Ren en el Arco 4.
+El video del pasaje detrás del gimnasio. Hay dos grabaciones (la del chico,
+temblorosa, y la de la ventana, estable y de frente) y la versión viral es la
+de la ventana.
+Resolver: el video viral en el capítulo 4 del Arco 1 ("El humano que no pelea").
 
 Capítulo 4
 La tabla I.R.; el registro preliminar 0,9 % aparece en la laptop de Ren sin que
@@ -333,6 +339,11 @@ Ren ve la sincronización 1,7 % en su teléfono y se la muestra a Aoi. La mudanz
 queda congelada el martes, no cancelada.
 
 Capítulo 9
+El glitch de la partida compartida de Ren y Yui fue retirado del capítulo 1
+(decisión del autor, 15/12/2026): se ubicará antes de que aparezcan las naves,
+ese mismo día (el día de la llegada de las naves, Día 10 / cap. 9), pero a
+nivel mundial: fallos en equipos electrónicos digitales como monitores.
+Pendiente de escribir dentro del cap. 9.
 “EVALUACIÓN APROBADA”; Aoi intenta contactar a su madre y abuela en el hospital
 y decide quedarse temporalmente con los Aizaki mientras esperan señal o una
 ruta segura. Ren recuerda el 1,7 % y la advertencia del 1 %, responde con
@@ -605,6 +616,33 @@ bloques duplicados, 0 problemas de formato). Decisiones registradas:
    arco; el capítulo 1 ya no fija la detección de un sujeto.
 4. **Gag del azúcar al arroz eliminado** (sin impacto de canon registrado).
 
+### Corrección del capítulo 3 aprobada por el autor — 22/12/2026
+
+El autor aprobó la prosa corregida del capítulo 3 (1.756 palabras; QA: 0
+bloques duplicados, 0 problemas de formato; Arco 1: 14.994 palabras).
+Decisiones registradas:
+
+1. **Video del altercado: dos grabaciones.** El chico de primer año graba con
+   el móvil temblando (encuadre apuntando más al suelo) y un vecino sin nombre
+   graba desde una ventana que da al pasaje del gimnasio, de frente. La versión
+   viral del cap. 4 será la de la ventana; la suposición de Aoi en el cap. 4
+   ("El chico de primer año / Probablemente") queda como suposición. Ren
+   advierte al vecino, le molesta que lo graben y no va tras él; deja ir al
+   chico sin quitarle el teléfono.
+2. **Motivo de Ren:** no le gusta que lo graben porque no le gusta destacar
+   (su norma); no se ata al accidente de hace dos años.
+3. **Nada de infancia adelantada.** El cap. 3 no adelanta la infancia de Ren,
+   la defensa infantil de Aoi, el entrenamiento con Takumi ni el accidente:
+   eso se reserva para su explicación con peso en el Arco 5, cap. 35. No se
+   toca el canon del accidente ni el prompt del cap. 35.
+4. **POV de Takumi:** la idea queda para el futuro como recuerdo dentro del
+   cap. 35; no se registra como canon aprobado en esta ronda (solo intención).
+5. **Redacción:** se quitó "aquella misma presión" (queda "una presión en la
+   nuca" como intuición de Ren, sin registrar pista nueva) y se usó "detrás del
+   gimnasio" / "el pasaje" en lugar de "callejón", para no confundir con el
+   callejón del accidente (cap. 1). El cap. 4 sigue usando "el video del
+   callejón" como denominación coloquial.
+
 ### Cerradas en revisiones anteriores
 
 - Ryo Tanaka sobrevive a la guerra, gravemente herido y con la mano izquierda perdida.
@@ -650,7 +688,7 @@ la única forma de que el lector siga el ritmo de las pruebas.
 | Día abs. | Semana | Cap. | Suceso |
 |---|---|---|---|
 | 1 | lunes | 1 y 2 | Examen, estuche, la línea blanca en la Luna. Caps. 1 y 2 son **el mismo día** (foco en Ren / foco en Aoi) |
-| 2 | martes | 3 | El callejón, el video, Takumi |
+| 2 | martes | 3 | El pasaje del gimnasio, el video (dos grabaciones), Takumi |
 | 3 | miércoles | 4 | La tabla I.R., "SIN CLASIFICAR", sincronización 0,9 % |
 | 4 | jueves | 5 (1.ª parte) | La oferta de trabajo, la caminata con Aoi |
 | 5 | viernes | 5 (2.ª parte) | La confesión interrumpida, sincronización 1,1 % |

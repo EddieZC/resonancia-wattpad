@@ -102,8 +102,11 @@ reabrir sin registrar el motivo.
 
 - Biblia completa (00–09). El índice `06` es la versión vigente y limpia de los
   arcos 1–3 (24 capítulos escritos).
-- Capítulos 1 y 2 reescritos y ajustados. Cap. 1: 2.204 palabras (revisión
-  aprobada el 15/12/2026; ver `08` §8); cap. 2: 2.040. Correcciones de
+- Capítulos 1, 2 y 3 reescritos y ajustados. Cap. 1: 2.204 palabras (revisión
+  aprobada el 15/12/2026; ver `08` §8); cap. 2: 2.194 (revisión aprobada el
+  16/12/2026; ver ficha 02 y `08` §6); cap. 3: 1.756 (revisión de contenido
+  aprobada el 22/12/2026; ver ficha 03 y `08` §8: pelea con lectura de patrones,
+  dos grabaciones del video, sin adelantar infancia ni accidente). Correcciones de
   continuidad: Aoi despierta a Ren y Mika se suma al
   trayecto, examen anunciado, 31 minutos, escena del profesor desde ambos POV,
   horas unificadas (clases hasta las 4:30 p.m., luna a las 7:40 p.m.), visita
@@ -119,8 +122,10 @@ reabrir sin registrar el motivo.
   cronología de los caps. 1–2 y el plan del cap. 2 se integraron
   en `05 - Resumen de arcos.md` y `06 - Índice de capítulos.md`. Mika queda
   definida como mejor amiga de Aoi.
-- **Arco 1 (9 capítulos, 1–9):** el cap. 3 siembra el video del callejón que
-  se menciona en el 4 y el 8. El cap. 4 lo desarrolla: el video circula como
+- **Arco 1 (9 capítulos, 1–9):** el cap. 3 siembra el video del pasaje detrás
+  del gimnasio (dos grabaciones: el chico de primer año y un vecino sin nombre
+  desde una ventana; la versión viral es la de la ventana), que se menciona en
+  el 4 y el 8. El cap. 4 lo desarrolla: el video circula como
   "El humano que no pelea", Ren aparece "SIN CLASIFICAR" en la tabla I.R. y el
   sistema registra su perfil al 0,9 %. El cap. 5 cierra con "SINCRONIZACIÓN:
   1.1 %" en el teléfono de Ren, que no lo ve. El cap. 6 fija el sábado tras la
@@ -225,5 +230,6 @@ reabrir sin registrar el motivo.
 - Trabajo de los agentes: `Revision IA/Arco N - Cap XX/` (plan, personajes, borrador, notas de revisión).
 - Ningún borrador pasa a un ARCO sin aprobación explícita del autor.
 - Solo el Archivista modifica la biblia y el registro, y solo tras un capítulo aprobado.
+- El Orquestador puede actualizar `AGENTS.md` para mantener sincronizados conteos, estado, rutas o reglas, sin pedir autorización al autor en cada cambio; dejar constancia del cambio en el informe de cierre.
 - No modificar `Utilidades/`.
 - Idioma: español.

@@ -11,7 +11,7 @@ Como usarla con una IA:
 4. Para reglas de mundo, comparte "04 - Mundo, Arena y Resonancia.md".
 5. Para continuidad, comparte "05 - Resumen de arcos.md" y "06 - Índice de capítulos.md".
 6. Para pedir un capítulo nuevo, comparte también "07 - Guía para generar capítulos con IA.md".
-7. Para saber que sigue y como construir el capítulo leer también el archivo "08 - Guía para la Continuidad y pendientes.md" y al finalizar el capítulo actualizar con en una carpeta "Registro de Continuidad" ahi se ira actualizando.
+7. Para saber que sigue y como construir el capítulo leer también el archivo "08 - Guía para la Continuidad y pendientes.md" y al finalizar se debe crear o actualizar el archivo en mención  en la carpeta "Registro de Continuidad" ahí se ira actualizando, también actualizar los archivos índice de capítulos y lista de capítulos si corresponde modificar.
 
 Regla importante:
 La IA debe respetar la personalidad de los personajes. No debe convertir a Ren en presumido, a Aoi en sumisa, a Takumi en hablador, a Miyako en despistada ni a Yui en inútil. Cada personaje tiene una función emocional y narrativa.
