@@ -1,6 +1,6 @@
 # RESONANCIA: El Último Asiento Frente a la Arena
 
-## ARCO 3 — LA CHICA DEL FONDO DE LA ARENA
+## ARCO 3 - LA CHICA DEL FONDO DE LA ARENA
 
 ## Capítulo 23 - Compatibilidad Anormal
 
@@ -68,7 +68,7 @@ Lyra lo miró.
 
 La pantalla frente a él mostró:
 
-"PAREJA ASIGNADA: SUJETO R / OBSERVADORA L-07."
+**"PAREJA ASIGNADA: SUJETO R / OBSERVADORA L-07."**
 
 Lyra leyó el código.
 
@@ -148,7 +148,7 @@ Se detuvieron al mismo tiempo.
 
 La pantalla mostró:
 
-"SINCRONÍA: 97 %."
+**"SINCRONÍA: 97 %."**
 
 La grada humana quedó en silencio.
 
@@ -158,7 +158,7 @@ Mika se inclinó hacia adelante.
 
 La pantalla añadió:
 
-"COMPATIBILIDAD: FUERA DE RANGO."
+**"COMPATIBILIDAD: FUERA DE RANGO."**
 
 ***
 
@@ -264,7 +264,7 @@ Se miraron.
 
 La pantalla parpadeó.
 
-"COMUNICACIÓN VERBAL: INFRACCIÓN."
+**"COMUNICACIÓN VERBAL: INFRACCIÓN."**
 
 Lyra sonrió.
 
@@ -582,13 +582,13 @@ Lyra miró la Arena.
 
 Esa noche, la pantalla de Ren se encendió sola.
 
-"SUJETO R: COMPATIBILIDAD FUERA DE RANGO."
+**"SUJETO R: COMPATIBILIDAD FUERA DE RANGO."**
 
-"REVISIÓN RESTRINGIDA INICIADA."
+**"REVISIÓN RESTRINGIDA INICIADA."**
 
 Debajo, una línea nueva:
 
-"EXPEDIENTE: R-0001."
+**"EXPEDIENTE: R-0001."**
 
 Ren leyó el número.
 

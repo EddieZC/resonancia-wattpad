@@ -261,15 +261,25 @@ compatibilidad.
 ### 10. El Día Que el Mundo Se Detuvo
 
 **Función:** mostrar la reacción mundial y la espera antes del primer mensaje.
+Versión revisada y ampliada aprobada por el autor (23/12/2026; 1.617 palabras).
 
 **Resumen:** Las naves no atacan; la quietud es peor. La familia se refugia y
-Aoi no puede comunicarse con su madre. A las cinco, todas las pantallas muestran
-“ESPEREN”. Al día siguiente, una figura enmascarada anuncia que no vienen a
-destruir la Tierra, sino a evaluarla. El Protocolo de Arena existe desde antes
-de la humanidad. Al final del día, una plataforma gigantesca desciende del
-cielo: la Arena empieza a construirse.
+Aoi no puede comunicarse con su madre. A las cinco del miércoles, un pulso azul
+deja todas las pantallas en “ESPEREN”. Al día siguiente, a las 9:00 a.m.
+exactas, una figura enmascarada anuncia que no vienen a destruir la Tierra,
+sino a evaluarla: el Protocolo de Arena existe desde antes de la humanidad y ha
+evaluado a miles de especies. Tras “Se evaluará a la Tierra por sus
+individuos”, Miyako pregunta por quien ya no puede más, Takumi habla de
+selección y Aoi sentencia “Por separado. Para que nadie pueda esconderse detrás
+de otro.”; la frase pesa igual en el mundo (viñetas anónimas de mercado,
+estación de tren y hospital). Esa noche, cuando la grieta de la estructura se
+abre (sin iluminar caras ni tejados), Ren está en la puerta sin recordar
+haberse levantado; Aoi a su lado, las caras en las ventanas recortadas contra
+el blanco, Miyako agarrada a Takumi, Takumi en el umbral y Yui la última con
+los labios sellados. Una plataforma gigantesca y circular desciende del cielo.
 
-**Siembra:** “Se evaluará a la Tierra por sus individuos”.
+**Siembra:** “Se evaluará a la Tierra por sus individuos” (pago en el 11) y
+“LA EVALUACIÓN INICIARÁ CUANDO LA ARENA ESTÉ COMPLETA.” (pago en el 11).
 
 ### 11. La Clasificación del Planeta Tierra
 

@@ -25,7 +25,7 @@ en `06 - Índice de capítulos.md`.
 
 | # | Título | Palabras | Función |
 |---|---|---:|---|
-| 10 | El Día Que el Mundo Se Detuvo | 1.312 | La espera y el anuncio del Protocolo de Arena. |
+| 10 | El Día Que el Mundo Se Detuvo | 1.617 | La espera y el anuncio del Protocolo de Arena. |
 | 11 | La Clasificación del Planeta Tierra | 1.156 | La Tierra como civilización emergente. |
 | 12 | Error de Selección | 1.304 | Ren en proximidad nivel 2; Mika seleccionada. |
 | 13 | El Primer Combatiente Humano | 1.391 | Daichi pierde por no saber detenerse. |
@@ -33,7 +33,7 @@ en `06 - Índice de capítulos.md`.
 | 15 | Aoi También Fue Seleccionada | 1.136 | La prueba de lectura emocional de Aoi. |
 | 16 | La Derrota que Duele de Verdad | 1.298 | Mateo cae por amor; “COMPATIBILIDAD”. |
 
-**Total del arco:** 8.866 palabras.
+**Total del arco:** 9.171 palabras.
 
 ## Arco 3 — La Chica del Fondo de la Arena (17–24)
 
@@ -50,7 +50,7 @@ en `06 - Índice de capítulos.md`.
 
 **Total del arco:** 12.486 palabras.
 
-**Total de los arcos 1-3:** 39.224 palabras.
+**Total de los arcos 1-3:** 39.529 palabras.
 
 ## Arco 4 — El Meteorito de la Luna (25–32)
 
@@ -70,7 +70,7 @@ quedan en `ARCO 4 - EL METEORITO DE LA LUNA/_prompts/ejecutados/`.
 
 **Total del arco:** 16.906 palabras.
 
-**Total de los arcos 1-4:** 56.130 palabras.
+**Total de los arcos 1-4:** 56.435 palabras.
 
 ## Arco 5 — El Último Asiento (33–40)
 

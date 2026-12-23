@@ -1,6 +1,6 @@
 # RESONANCIA: El Último Asiento Frente a la Arena
 
-## ARCO 3 — LA CHICA DEL FONDO DE LA ARENA
+## ARCO 3 - LA CHICA DEL FONDO DE LA ARENA
 
 ## Capítulo 17 - El Asiento Más Lejano
 
@@ -445,7 +445,7 @@ Mika se inclinó hacia atrás.
 
 La pantalla sobre su cabeza se encendió.
 
-"UBICACIÓN REGISTRADA."
+**"UBICACIÓN REGISTRADA."**
 
 Ren sintió que todo el esfuerzo de subir hasta el fondo acababa de convertirse en una broma cósmica.
 

@@ -497,21 +497,111 @@ Resolver: Arco 6, capítulo 48; Arco 9, capítulo 79; Arco 10, capítulo 88 (cic
 
 ```
 ¿Quién creó la Arena?
+> Lo que hoy se llama la Arena no nació siendo una red. El Primer Observador contuvo el Vacío y fundó el primer tribunal: tras el caos de un tiempo en que cada civilización pretendía gobernar sobre las demás, solo un poder superior a todas podía imponer silencio. Pero el Primer Observador no quiso reinar. Creó un lugar donde los conflictos se dirimieran sin guerra: el que ganaba obtenía el derecho a decidir sobre su política y su territorio; el que perdía, aceptaba las condiciones del vencedor. Con los siglos, aquel tribunal creció hasta convertirse en la red de Arenas.
+> 
+> El Último Observador fue el último en ocupar el asiento supremo de ese sistema. No era un rey: era un juez. Cuando desapareció, la Arena activó su protocolo secreto: buscar al siguiente. El Primer Observador había diseñado la Arena para que el asiento nunca dependiera de la sangre ni de la fuerza, sino de ser elegido. Ese es el secreto que se revela en las últimas sagas.
+> 
+> Al final, Ren entiende que la Arena dejó de cumplir su promesa. Fue creada para decidir sin guerra, pero terminó obligando a pelear para tener derecho a decidir. La Tierra no quería combatir y aun así fue arrastrada a la Arena; cuando perdió, se quedó sin asiento. Ren destruye primero la Arena local (cap. 81) y luego desmonta la red (cap. 87), porque no quiere ser el nuevo juez de un sistema que se volvió una obligación. En su lugar propone un sistema de decisiones compartidas, basado en la cooperación y la libertad.
+> 
+> **Causa combinada de eliminacion de la arena:** el diseño original tenía un defecto —quien no gana no decide— y el Administrador lo explotó hasta el extremo. Así Ren no destruye la idea del equilibrio, sino un sistema que dejó de servir a su propósito.
+
 ¿Quién es el Último Observador y cuál era su nombre?
+
+> No fue el Primer Observador. El Primero contuvo el Vacío y creó el sello. El Último fue el que tuvo que sentarse después, cuando ya no quedaba nadie más capaz de sostener el juicio. Durante millones de años decidió qué civilizaciones merecían continuar. Salvó a muchas; a otras las borró. Nunca supo si era un salvador o un verdugo. Cuando desapareció, el universo solo recordó su cargo. La Arena busca a alguien que pueda ocupar su lugar sin convertirse en el Vacío.
+
+Su nombre fue borrado de todos los registros, y el relato nunca lo recupera. La respuesta a “¿cuál era su nombre?” es, dentro de la historia, **“ninguno que conserve el universo”**. La IA puede mostrar algo como:
+
+> NOMBRE: ELIMINADO.  
+> TÍTULO CONSERVADO: EL OBSERVADOR DEL VACÍO.
+
+Ventaja: encaja con el canon actual, con el cap. 63 y con el tema de Ren. El puesto se comió su identidad; Ren teme convertirse en algo que no reconoce y al final se niega a ser un cargo. El nombre borrado no es un dato que falte: es una herida. Además, evita inventar un nombre que suene humano o japonés en un juez anterior a la humanidad.
+
 ¿Qué es el Vacío?
+
+> No es un dios, una facción ni un villano con ejército. Es una fuerza primordial de aniquilación y reinicio: borra civilizaciones que se estancaron, que se volvieron crueles o que ya no pueden avanzar, y deja espacio para que otras nazcan. No se puede destruir; solo contener o redirigir. Está sellado en el Corazón del Meteorito.
+> 
+> No tiene representantes ni comandantes: quienes dicen hablar en su nombre lo interpretan, y el Administrador es uno de ellos. Cuando el Vacío se filtra a través del fragmento del Primer Observador que vive en Ren, no se manifiesta como fuego ni como rayos, sino como silencio: la luz se apaga, el sonido desaparece y la materia deja de existir. Cada uso cuesta recuerdos; cuanto más poder, más humanidad pierde Ren.
+> 
+> El Vacío no es un monstruo que espera en la oscuridad. Es lo que queda cuando una civilización deja de avanzar y el universo sigue sin ella. No juzga: borra. No odia: reinicia. Cuando pasa, no hay fuego: hay silencio. La luz se apaga, el sonido desaparece, la materia deja de existir.
+> 
+> No se puede destruir. Solo contener o redirigir. El Primer Observador lo encerró en el Corazón del Meteorito, pero el sello necesita a alguien que lo sostenga. Por eso existe la Arena: para encontrar a alguien capaz de contenerlo sin convertirse en él.
+> 
+> 
 ¿Qué es el Corazón?
+
+> El llamado “meteorito” nunca fue una roca. El Corazón es un núcleo de energía creado por los primeros Observadores y guardado en el interior de la Luna. Es a la vez motor y prisión: alimenta a la Arena, mantiene activas las evaluaciones y sostiene el sello que encierra al Vacío. A cambio, se alimenta de Resonancia y de vidas; los participantes desaparecidos en el Arco 4 fueron parte de ese combustible.
+> 
+> No es un objeto pasivo. Reconoce al heredero, reacciona a Ren y puede amplificar Resonancias, despertar recuerdos antiguos, alterar el equilibrio entre civilizaciones y reiniciar sistemas de la Arena. Destruirlo libera al Vacío; controlarlo convierte al heredero en su prisionero. Por eso todas las facciones quieren encontrarlo.
+> 
+> El meteorito no era una roca: era un corazón. No el de la Luna, sino el de todo el sistema. Los primeros Observadores lo crearon para alimentar la Arena y, sobre todo, para guardar al Vacío bajo llave. Cada prueba, cada Resonancia despertada, cada vida que desaparece en la Arena termina alimentando ese núcleo.
+> 
+> Por eso el Corazón no es un tesoro: es una prisión que respira. Quien lo destruya abre la celda. Quien lo controle, se condena a vigilarla.
+> 
+> 
 ¿Por qué Ren es anómalo?
+
+> Porque antes de nacer, un fragmento del Primer Observador fue sellado dentro de él. Ese fragmento es la única barrera entre el Vacío y su conciencia; por eso la Arena no puede leer su Resonancia: no es que no exista, es que algo más antiguo devuelve la lectura en blanco. El sistema lo clasificó como “ANOMALÍA” porque no tenía otra palabra para lo que no podía medir.
+> 
+> El fragmento no lo convirtió en otra especie: Ren sigue siendo humano. Pero su vida fue diseñada desde antes de nacer por ese fragmento, sin que el consejo lo supiera. Cada prueba, cada coincidencia y cada vínculo fueron una preparación para que pudiera contener al Vacío sin convertirse en él. Por eso su Resonancia despierta solo al proteger a otros, predice patrones sin saber cómo y a veces arrastra ecos de recuerdos ajenos. Por eso su expediente R-0001 existe antes de su nacimiento y por eso dice: “El sujeto no fue creado. Fue esperado.”
+> 
+> El sistema lo llamó anomalía porque no tenía otra palabra para lo que no podía leer. La anomalía de Ren no es un error de nacimiento: es una custodia. Antes de que naciera, un fragmento del Primer Observador fue sellado en él. Es la única barrera entre el Vacío y su conciencia; lo que la Arena intenta medir, el fragmento lo cubre.
+> 
+> Ren no es un dios, ni un experimento, ni la reencarnación de nadie: es un humano al que se le confió un pedazo de algo más antiguo que el universo conocido. Por eso su Resonancia no despierta por ambición: despierta cuando protege. Por eso la Arena lleva años esperándolo sin saber qué esperaba. Su expediente es anterior a su nacimiento. No fue creado: fue esperado.
+
 ¿Por qué Lyra no puede hablar?
+
+> No es muda ni simplemente reservada: tiene un bloqueo biológico que le impide revelar cierta información. Lyra puede hablar de cualquier otra cosa, pero cuando intenta decir lo que sabe por su vínculo con el Observador —el Vacío, el verdadero propósito del Proyecto Luna, lo que hay bajo la Luna— las palabras se le atascan. Si insiste, le sangra la nariz, se desmaya y puede morir; en el capítulo 28 solo logró escribir “LUNA” antes de caer inconsciente.
+> 
+> El bloqueo no es un castigo de la Arena actual: es anterior a ella. La civilización de Lyra estuvo vinculada al Observador; su familia tiene peso en el consejo y la envió como observadora (L-07) a investigar la anomalía de Ren. El bloqueo forma parte de ese vínculo: es la garantía de que los observadores pueden mirar, pero no contar lo que ven.
+> 
+> No es que no tenga palabras. Es que alguien les puso una cerradura antes de que yo naciera. Puedo señalarte una puerta. Puedo escribir una palabra en el suelo. Puedo decirte que hay algo bajo la Luna. Pero si intento decir qué es, la sangre me sube a la garganta y el mundo se apaga.
+> 
+> Mi familia lo llama prudencia. Yo lo llamo jaula.
+
 ¿Qué pasó con los participantes desaparecidos?
-¿Por qué Lyra, y no otro observador, tiene esa compatibilidad?
+
+> No desaparecieron por accidente ni se fugaron: fueron consumidos por el Corazón del Meteorito. La Arena seleccionaba a participantes con Resonancia alta o anómala y los “reintegraba”: su Resonancia y sus vidas se convertían en combustible para alimentar las evaluaciones y mantener el sello que encierra al Vacío. No quedaban cuerpos; quedaban registros marcados como “REINTEGRADOS”, “SIN CONTINUIDAD” o “ARCHIVADOS”.
+> 
+> El patrón se repite cada doce años, tres meses y siete días, y los nombres aparecen siempre de dos en dos. Fuera del patrón hay tres registros: “El primero no regresó. El segundo tampoco. El tercero está en camino.” Los dos primeros fueron herederos anteriores que despertaron y murieron alimentando el Corazón; el tercero es Ren, el primero que sobrevivió. La Arena nunca fue un torneo: era un sacrificio con forma de evaluación.
+> 
+> No desaparecieron por accidente ni se fugaron: fueron consumidos por el Corazón del Meteorito. La Arena seleccionaba a participantes con Resonancia alta o anómala y los “reintegraba”: su Resonancia y sus vidas se convertían en combustible para alimentar las evaluaciones y mantener el sello que encierra al Vacío. No quedaban cuerpos; quedaban registros marcados como “REINTEGRADOS”, “SIN CONTINUIDAD” o “ARCHIVADOS”.
+> 
+>> **REINTEGRADOS. SIN CONTINUIDAD. ARCHIVADOS.** No se llamaba desaparición. Se llamaba devolución. Cada doce años, tres meses y siete días, la Arena devolvía al Corazón a los Resonantes que había reunido. Su Resonancia alimentaba las pruebas. Su vida alimentaba el sello. No quedaba cuerpo; quedaba un registro.
+> 
+> El primero no regresó. El segundo tampoco. El tercero está en camino.
+
+
 ¿Hasta dónde puede llegar el símbolo?
+> El símbolo es la marca del fragmento del Primer Observador y funciona como credencial, sensor, llave y ancla, no como un arma. Puede identificar a Ren como heredero, delatarlo cuando el Vacío o la Resonancia se agitan, abrir mecanismos antiguos del Observador y servir de ancla para contener o redirigir una fracción del Vacío cuando Ren alcanza la Resonancia Total. Su límite es el de un sello: no destruye al Vacío ni convierte a Ren en un dios; lo convierte en la barrera que lo contiene. Cada uso le cuesta recuerdos y humanidad. Cuando Ren regresa a la Tierra, el símbolo ya no brilla: queda como una cicatriz.
+> 
+> El símbolo no se limita a la mano cuando Ren alcanza la Resonancia Total. En el momento de la manifestación, las líneas oscuras se extienden desde la palma por el brazo y el pecho, como una red de raíces de luz negra. No es una armadura: es el fragmento asomando a través de su piel. Por un instante, Ren es casi una puerta. Después las líneas retroceden y el símbolo vuelve a la mano. Cuando Ren sale del Corazón y vuelve a la Tierra, no queda ni luz ni red: solo una cicatriz.
+>  
 ¿Quién es el Administrador?
+Es la cabeza del consejo de observadores y el antagonista final de la Arena. No es el representante enmascarado —ese es solo su voz pública—, ni un dios, ni el Último Observador. Es un observador antiguo: cuando el Último Observador desapareció y el puesto quedó vacante, él se puso al frente del consejo para que el sistema siguiera funcionando. Nunca ocupó el asiento vacío: no era el heredero. Era el custodio. Frío y burocrático, no es cruel por placer. Cree que el reinicio del Vacío es necesario y que Ren es un candidato defectuoso porque conserva su humanidad. No obedece la votación del consejo del cap. 54: actúa por su cuenta, convencido de que Ren es la última oportunidad de reiniciar el universo sin destruirlo. Cuando dice hablar por el Vacío, lo interpreta: el Vacío no tiene representantes ni comandantes. Es un intérprete, no un emisario. Ren lo derrota en el cap. 79 sin destruirlo; queda incapacitado y el sistema lo abandona. No vuelve a aparecer. ¿Crees que soy el enemigo? Soy el único que hizo los números. Ustedes llaman libertad a repetir el mismo error. Yo vi civilizaciones enteras elegir su propia perdición. El Vacío no necesita que yo lo convenza: solo necesita que alguien se atreva a dejar que haga su trabajo. Por eso te necesitaba, Ren. Eres el último que puede reiniciar el universo sin destruirlo... si dejas de ser humano.
+
 ¿Qué relación hay entre el Primer y el Último Observador?
+No son la misma persona. Son los dos extremos de la misma orden. El Primer Observador fue el primero: contuvo al Vacío, creó el sello y diseñó la Arena para que el puesto del juez no dependiera de la sangre ni de la fuerza, sino de ser elegido. El Último Observador fue el último de esa cadena: ocupó el asiento supremo durante millones de años, juzgó qué civilizaciones vivían y cuáles desaparecían, y cuando desapareció dejó el puesto vacante. Entre ellos hay generaciones de observadores y millones de años; no son maestro y alumno, sino principio y final de una misma herencia. El Primero dejó el sello y un fragmento que vive en Ren; el Último dejó el asiento vacío. Ren es el heredero del Último y el portador del fragmento del Primero: en él se encuentran las dos mitades. No es la reencarnación de ninguno de los dos. Uno quiso encerrar al Vacío. El otro quiso decidir quién vivía. No se conocieron: el Primero pertenece al origen; el Último, al final de la orden. El Primero creó el sello; el Último sostuvo el juicio que el sello exigía. Cuando el Último desapareció, el puesto quedó vacante. La Arena no busca al Primero: busca a quien ocupe el lugar del Último. Pero el fragmento del Primero ya había elegido a Ren. Por eso Ren es el heredero del Último y, a la vez, la obra del Primero.
+
 ¿Qué le pasó a Takumi?
+De joven, cuando lo llamaron cobarde, Takumi peleó para demostrar que no lo era. Ganó, pero la pelea no terminó con él: el rencor siguió y se cobró a la persona que estaba a su lado. Su mejor amigo quedó herido de gravedad —o murió— por algo que Takumi desató al querer probarse. Takumi no pudo recuperar lo que perdió: ni la salud de su amigo, ni la confianza de quienes lo rodeaban, ni la imagen que tenía de sí mismo. Desde entonces entendió que ganar una pelea no es lo mismo que proteger a nadie. Por eso no confunde la calma con la ausencia de miedo, y por eso le enseñó a Ren que el control no es evitar la pelea: es decidir cuándo pelear y para qué. No para ganar. Para volver.
+
 ¿Quién resultó herido en el accidente del callejón? (Pendiente para la secuela; el cap. 35 solo revela que sobrevivió).
+
+> Era un chico o chica del mismo barrio, quizá uno o dos años mayor que Ren, a quien Ren no conocía más allá de verlo pasar. Aquella noche algo lo asustó —una discusión, una amenaza, un forcejeo—; Ren reaccionó con reflejos de entrenamiento y la persona cayó mal. Ren huyó, o se quedó paralizado, y luego supo que había sobrevivido. Nunca fue a buscarla.
+> 
+> En la secuela, esa persona es alguien común: trabaja, estudia, tiene una cicatriz o una cojera leve. No busca venganza; tal vez ni siquiera recuerda bien la noche. Ren sí. El reencuentro no es una pelea: es una disculpa que llega dos años tarde y una lección: que sobrevivir no borra lo que pasó, y que el perdón no es algo que Ren merezca, sino algo que el otro decide darle o no.
+> 
 ¿Qué significa exactamente "EVALUACIÓN APROBADA" y qué hará la clasificación?
-¿Qué provocó el glitch digital del Día 10 y qué significan los signos que solo Ren ve?
+
+“EVALUACIÓN APROBADA” no es un veredicto sobre la humanidad: es la autorización administrativa para que la Tierra entre en el Protocolo de Evaluación. El mensaje significa que la civilización terrestre fue reconocida, que su evaluación fue aprobada y que debe prepararse para ser clasificada. No promete supervivencia, no declara vencedores y no pide consentimiento. La clasificación tiene dos niveles. Primero, el planeta: la Tierra es registrada como Civilización Emergente Nivel 0, con resonancia irregular, baja estabilidad colectiva y alto potencial individual. Después, las personas: el sistema clasifica a cada individuo por Resonancia, adaptación, voluntad, estrategia y respuesta bajo presión, y le asigna una posición en la Arena según su prioridad de observación. Esa posición decide quién será seleccionado, quién quedará en observación secundaria y quién será vigilado de cerca. La Fase 01 — Clasificación será la primera ronda de pruebas: fuerza, adaptación, estrategia, lectura de patrones, respuesta al miedo. La fuerza es solo una variable. La clasificación no es un examen que se aprueba una vez: puede actualizarse, y hay casos que el sistema no puede cerrar. El de Ren es uno de ellos. “EVALUACIÓN APROBADA. PREPÁRENSE PARA LA CLASIFICACIÓN.” No significa que ustedes hayan aprobado. Significa que la evaluación de su civilización ha sido aprobada. La diferencia es importante: ustedes no son los examinadores. Serán clasificados por lo que son, por lo que pueden llegar a ser y por lo que hacen cuando tienen miedo. La fuerza es una variable. La obediencia no es una virtud. La posición que ocupen en la Arena indicará cuánto les conviene observarles.
+
 ¿Qué es la grieta de luz abierta desde el lado de la Luna y por qué su luz no se refleja?
+
+La grieta no es un meteoro, un arma ni una grieta en la roca: es la primera abertura de una puerta de la Luna. La fortaleza lunar se abrió un instante desde su lado y esa abertura se vio en el cielo de la Tierra como una línea blanca, perfecta, “como si alguien hubiera rajado la realidad”. Es la misma clase de puerta que después se abre en la estructura negra para bajar la plataforma de la Arena, y la misma que el mecanismo del cap. 32 hace crecer en la superficie lunar. Su luz no ilumina ni se refleja porque no es luz que viaje por nuestro espacio. Es el borde de una abertura entre dos lugares: se ve, pero no se proyecta sobre la materia. No hay fotones que atraviesen la atmósfera, que calienten el aire ni que reboten en un escaparate. Por eso la calle sigue en penumbra y los cristales no la devuelven. No es una lámpara: es una costura.
+
+Esa abertura tiene dos caras complementarias, no enfrentadas. Como puerta, es la abertura por la que se libera la plataforma: la Arena apenas está empezando a empujarla, el pulso azul de las estructuras responde y la grieta se abre lo suficiente para que la Tierra vea que la Luna la ha mirado. Como ojo, es la mirada del juicio: la Luna es el centro de juicio y, al abrirse la evaluación, lo primero que hace no es enviar naves, sino mirar. La línea blanca es el barrido de esa mirada: no alumbra, observa; no toca, lee. Por eso Ren siente presión en el pecho —el fragmento reconoce la puerta— y no le aparece ninguna marca: la mirada todavía no lo ha identificado, pero ya sabe que está ahí. No es el Vacío: el Vacío se manifiesta como silencio y ausencia de luz, no como una línea blanca. Las grietas de las estructuras del cap. 10 son el mismo ojo abriéndose en cada Arena local para liberar la plataforma, y la grieta lunar del cap. 32 es la puerta del juicio abriéndose del todo.
+
+
 ```
 
 Cuando se responda una, se elimina de esta lista.
@@ -522,11 +612,17 @@ Cuando se responda una, se elimina de esta lista.
 
 ## Personajes
 
-- Nombre de la madre de Aoi.
-- Nombre de la abuela de Aoi.
-- Nombre de la civilización y facción de Lyra.
-- Nombre propio del Último Observador (solo se usará su título en la novela).
-
+- Nombre de la madre de Aoi.  Chinatsu Kanzaki
+|**Chinatsu Kanzaki**|千夏|“mil veranos”|Cálida, luminosa; apodo “Natsu”|
+- Nombre de la abuela de Aoi 
+|**Sumire Kanzaki**|菫|“violeta”|Delicada, con un toque poético|
+- Nombre de la civilización y facción de Lyra. - **Facción: Casa Veyra** (se pronuncia _VEI-ra_). Significa **“los que sostienen el velo”**. Es una de las casas observadoras con peso en el consejo; la familia de Lyra pertenece a ella.
+- Nombre propio del Último Observador (solo se usará su título en la novela). |   |
+|Nombre|Pronunciación|Significado|Uso|
+|---|---|---|---|
+|**Sael** (recomendado)|_Sa-el_|“el que queda al final / último testigo”|Sobrio, antiguo, fácil de borrar de la memoria|
+|**Nemos**|_NE-mos_|“nadie”|Irónico: su nombre es Nadie porque fue borrado|
+ 
 ## Mundo
 
 - Reglas avanzadas de la Resonancia Total (límites y combinación con otros).
@@ -622,6 +718,10 @@ Los 32 capítulos están normalizados. La norma completa está en `07`
 - Coma decimal y espacio antes de `%`.
 - Cierre `Continuará…` (sin negrita) o `**FIN DEL ARCO N.**`.
 - La línea de título del capítulo usa guion corto: `## Capítulo NN - Título`.
+- Mensajes de sistema de la Arena en bloque: sueltos y en negrita `**"…"**`
+  en todos los arcos (arcos 2–3 normalizados el 23/12/2026); los comentarios
+  de público o foro, los carteles y las citas van en comillas rectas sin
+  negrita.
 Los nombres de archivo de los capítulos y de la biblia llevan tildes.
 
 ### Decisiones aprobadas para la revisión del Arco 1 — 13/12/2026
@@ -914,6 +1014,15 @@ misterio del amanecer y la presión bajo la camiseta con el corte del zumbido;
 el cierre canónico (**FIN DEL ARCO 1.**) queda intacto y no hay cambios de
 canon adicionales. "SINCRONIZACIÓN EN OBSERVACIÓN." no se menciona (sigue
 pendiente; ver §5 y §6).
+
+### Decisión de formato — 23/12/2026
+
+El autor aprueba normalizar los mensajes de sistema de la Arena en bloque: van
+sueltos (en su propia línea) y en negrita `**"…"**` en todos los arcos. Ya se
+aplicó en los arcos 1 y 4; los arcos 2–3 quedaron normalizados el 23/12/2026.
+Los comentarios de público o foro, los carteles y las citas siguen en comillas
+rectas sin negrita (los 8 comentarios de público/foro de los caps. 10–24 se
+quedaron como estaban). Sin cambios de canon.
 
 ### Cerradas en revisiones anteriores
 

@@ -1,6 +1,6 @@
 # RESONANCIA: El Último Asiento Frente a la Arena
 
-## ARCO 4 — EL METEORITO DE LA LUNA
+## ARCO 4 - EL METEORITO DE LA LUNA
 
 ## Capítulo 30 - El Último Asiento
 

@@ -1,6 +1,6 @@
 # RESONANCIA: El Último Asiento Frente a la Arena
 
-## ARCO 2 — LOS VISITANTES DEL CIELO
+## ARCO 2 - LOS VISITANTES DEL CIELO
 
 ## Capítulo 16 - La Derrota que Duele de Verdad
 
@@ -228,7 +228,7 @@ El alienígena apoyó dos dedos sobre su frente.
 
 La pantalla mostró:
 
-"RENDICIÓN EMOCIONAL."
+**"RENDICIÓN EMOCIONAL."**
 
 Derrota.
 
@@ -346,7 +346,7 @@ Ren soltó una risa sin alegría.
 
 La pantalla de su teléfono se encendió sola.
 
-"PRÓXIMA FASE: COMPATIBILIDAD."
+**"PRÓXIMA FASE: COMPATIBILIDAD."**
 
 Aoi vio la palabra.
 

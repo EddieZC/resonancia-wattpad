@@ -1,6 +1,6 @@
 # RESONANCIA: El Último Asiento Frente a la Arena
 
-## ARCO 3 — LA CHICA DEL FONDO DE LA ARENA
+## ARCO 3 - LA CHICA DEL FONDO DE LA ARENA
 
 ## Capítulo 22 - La Competencia Gamer
 
@@ -234,7 +234,7 @@ Haru reaccionó a tiempo, pero perdió una defensa.
 
 La pantalla frente a Ren parpadeó.
 
-"PREDICCIÓN CORRECTA."
+**"PREDICCIÓN CORRECTA."**
 
 Ren se echó hacia atrás.
 
@@ -460,13 +460,13 @@ Estaba mirando a Ren.
 
 En la pantalla de Ren, apareció un mensaje.
 
-"COMPARACIÓN COGNITIVA DISPONIBLE."
+**"COMPARACIÓN COGNITIVA DISPONIBLE."**
 
 Ren retrocedió.
 
 —No.
 
-"SU PATRÓN DE PREDICCIÓN ANTICIPÓ EL 91 % DE LAS JUGADAS GANADORAS."
+**"SU PATRÓN DE PREDICCIÓN ANTICIPÓ EL 91 % DE LAS JUGADAS GANADORAS."**
 
 Mika abrió los ojos.
 
@@ -506,7 +506,7 @@ Ren sintió que el aire se volvía más pesado.
 
 La pantalla añadió una segunda línea:
 
-"PATRÓN DE PREDICCIÓN: SUJETO R."
+**"PATRÓN DE PREDICCIÓN: SUJETO R."**
 
 Ren cerró los ojos.
 

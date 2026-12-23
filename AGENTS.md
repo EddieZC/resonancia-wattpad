@@ -68,7 +68,10 @@ reabrir sin registrar el motivo.
 - **Chat**: un solo formato, `**Nombre:** _texto_`.
 - **Separadores**: `---` entre capítulos y tras el encabezado; `***` entre
   escenas dentro de un capítulo. Guion corto `-` en los encabezados, nunca
-  raya.
+  raya (normalizado en los 32 capítulos el 23/12/2026).
+- **Mensajes de sistema**: en bloque, sueltos y en negrita `**"…"**` en
+  todos los arcos (arcos 2–3 normalizados el 23/12/2026); los comentarios de
+  público o foro y las citas van en comillas rectas sin negrita.
 - **Números**: coma decimal (`0,9 %`) y siempre espacio antes de `%`.
 - **POV**: el cap. 24 es la única excepción registrada (Lyra y el consejo), y
   queda anotado en `04` y `08`.
@@ -194,15 +197,19 @@ reabrir sin registrar el motivo.
 - **Arco 2 (7 capítulos, 10–16):** Mika queda conectada como la mejor amiga
   de Aoi y también seleccionada. Los caps. 12, 13 y 16 recibieron dos pasadas
   de expansión (13 y 16 quedaron en ~1.300). La cronología del arco está
-  integrada en `05` y `06`.
+  integrada en `05` y `06`. El cap. 10 se revisó el 23/12/2026 (Modo B): se
+  amplió de 1.312 a 1.617 palabras (reacción tras "por sus individuos",
+  panorámica mundial anónima y beat de la familia/barrio ante la plataforma),
+  `Como si…` bajó de 7 a 2, la grieta de la estructura ya no ilumina caras ni
+  tejados (`08` §7) y se corrigió la ficha 10.
 - **Arco 3 (8 capítulos, 17–24):** Mika sigue siendo la mejor amiga de Aoi;
   Lyra queda presentada como observadora. Revisión final del Arco 3: corregidos
   el "sin hablar" del cap. 23, el 91 % del 22, la conversación duplicada del
   21, el typo "species" del 19 y la transición Mika/Aoi del 20.
 - **Escritos con prosa real:** Arco 1 (9 capítulos, 1–9: 17.872 palabras), Arco 2 (7 capítulos,
-  10–16), Arco 3 (8 capítulos, 17–24) y Arco 4 (8 capítulos, 25–32: 1.954,
-  1.989, 1.960, 1.897, 2.080, 1.954, 2.162 y 2.659 palabras). Total de los
-  arcos 1–4: 56.130 palabras. Los arcos 5–10
+  10–16: 9.171 palabras), Arco 3 (8 capítulos, 17–24) y Arco 4 (8 capítulos, 25–32: 1.962,
+  1.990, 1.962, 1.898, 2.115, 1.958, 2.353 y 2.668 palabras). Total de los
+  arcos 1–4: 56.435 palabras. Los arcos 5–10
   tienen prompts listos, pendientes de prosa: Arco 5 (33–40), Arco 6 (41–48),
   Arco 7 (49–56), Arco 8 (57–65), Arco 9 (66–81) y Arco 10 (82–88), cada uno
   en su carpeta `_prompts/`. La estructura completa queda en **88 capítulos**.

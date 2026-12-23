@@ -1,6 +1,6 @@
 # RESONANCIA: El Último Asiento Frente a la Arena
 
-## ARCO 2 — LOS VISITANTES DEL CIELO
+## ARCO 2 - LOS VISITANTES DEL CIELO
 
 ## Capítulo 10 - El Día Que el Mundo Se Detuvo
 
@@ -10,7 +10,7 @@ El mundo no explotó.
 
 Eso fue lo primero que Ren pensó.
 
-No hubo fuego cayendo del cielo, ni ciudades reducidas a polvo, ni rayos partiendo edificios como en las películas que Yui veía a escondidas cuando decía que estaba estudiando.
+No hubo fuego cayendo del cielo: las ciudades seguían en pie y ningún rayo partió un edificio. Nada que ver con las películas que Yui veía a escondidas cuando decía que estaba estudiando.
 
 Hubo algo peor.
 
@@ -18,13 +18,13 @@ Quietud.
 
 Las estructuras negras permanecían suspendidas sobre el cielo, inmóviles, enormes, silenciosas. Una sobre la ciudad. Otras sobre países lejanos, repetidas en todas las pantallas que todavía funcionaban.
 
-La gente del barrio seguía en la calle, mirando hacia arriba como si el cuello se les hubiera olvidado bajar.
+La gente del barrio seguía en la calle, mirando hacia arriba, con el cuello trabado, sin acordarse de bajarlo.
 
 Nadie gritaba.
 
 Eso era lo que más miedo daba.
 
-Un perro ladró una vez. Luego se calló. Una bicicleta cayó al suelo y nadie se agachó a recogerla. Un teléfono sonó dentro de una casa y siguió sonando hasta que se apagó.
+Un perro ladró una vez. Luego se calló. Una bicicleta cayó al suelo y nadie se agachó a recogerla. Un teléfono fijo sonó dentro de una casa y siguió sonando hasta que se apagó.
 
 Aoi no soltaba la mano de Ren.
 
@@ -50,7 +50,7 @@ Aoi no se movió.
 
 —Todos adentro —dijo Takumi.
 
-Nadie discutió.
+No hizo falta que lo repitiera.
 
 Ni siquiera Aoi.
 
@@ -74,13 +74,13 @@ Yui tenía tres pantallas abiertas.
 
 Conectó la tablet a la televisión. La pantalla parpadeó.
 
-—No hay frecuencia —dijo—. No hay satélite. Es como si estuviera en todas partes.
+—No hay frecuencia —dijo—. No hay satélite. Está en todas partes.
 
-Miyako puso tazas de té sobre la mesa. Le temblaban un poco las manos, pero su voz salió suave.
+Miyako puso tazas de té sobre la mesa. Le temblaban un poco las manos, pero la voz le salió suave.
 
 —Aoi, llama a tu mamá.
 
-Aoi reaccionó como si acabara de recordar que tenía un cuerpo.
+Aoi dio un respingo, recordando tarde que tenía un cuerpo.
 
 Sacó el teléfono.
 
@@ -108,7 +108,7 @@ Aoi apretó los dedos alrededor del teléfono.
 
 —Gracias.
 
-Miyako sirvió el té que nadie bebió. Takumi revisó las cerraduras de la casa una por una, como si una puerta pudiera detener algo que ocupaba el cielo.
+Miyako sirvió el té que nadie bebió. Takumi revisó las cerraduras de la casa una por una. Ninguna puerta detendría a algo que ocupaba el cielo; las probó igual.
 
 Yui se sentó en el suelo con la tablet contra el pecho.
 
@@ -146,15 +146,11 @@ Tres.
 
 Luego, cada pantalla volvió a encenderse.
 
-No había presentadores.
-
-No había logos.
-
-No había ruido.
+Se habían ido los presentadores, los logos y el ruido.
 
 Solo una superficie blanca y una línea de texto que apareció en todos los idiomas.
 
-"ESPEREN."
+**"ESPEREN."**
 
 Yui dejó caer la tablet sobre la mesa.
 
@@ -172,7 +168,7 @@ Aoi miró a Ren.
 
 Ren miró por la ventana.
 
-La estructura negra seguía inmóvil, como si hubiera detenido el cielo con una sola orden.
+La estructura negra seguía inmóvil, y la quietud del cielo parecía una orden ya acatada.
 
 —A que empiecen —dijo.
 
@@ -194,7 +190,7 @@ Llegó a las 9:00 a.m. exactas.
 
 Todas las pantallas del planeta se encendieron a la vez.
 
-Ren estaba en la sala con su familia y Aoi. Nadie había dormido bien. Yui tenía ojeras de final de torneo. Miyako preparaba café que nadie terminaba. Takumi llevaba la misma camisa del día anterior, algo que en otra situación habría sido prueba de fin del mundo por sí sola.
+Ren estaba en la sala con su familia y Aoi. Nadie había dormido bien. Yui tenía ojeras de final de torneo. Miyako seguía poniendo café que se quedaba frío. Takumi llevaba la misma camisa del día anterior, algo que en otra situación habría sido prueba de fin del mundo por sí sola.
 
 La pantalla se volvió blanca.
 
@@ -208,7 +204,7 @@ Cuando habló, cada persona la escuchó en su propio idioma.
 
 —Civilización terrestre. No vinimos a destruirlos.
 
-Nadie respiró.
+La sala se quedó a medio aliento.
 
 —Vinimos a evaluarlos.
 
@@ -242,6 +238,8 @@ La figura alzó una mano. Detrás de ella aparecieron imágenes: planetas, estru
 
 Miyako cerró los ojos.
 
+La voz de la figura no hizo una pausa.
+
 —No se evaluará a la Tierra por sus armas. No se evaluará a la Tierra por sus gobiernos. Se evaluará a la Tierra por sus individuos.
 
 Takumi apretó la mandíbula.
@@ -252,11 +250,27 @@ Yui miró a Ren sin decir nada.
 
 Ren fingió no notarlo.
 
+Miyako seguía con los ojos cerrados. Los abrió despacio.
+
+—¿Y si a alguien no le quedan fuerzas para otro examen? —preguntó, sin apartar la vista de la pantalla—. ¿Y si evalúan a quien ya no puede más?
+
+Takumi apoyó una mano en el hombro de Miyako. No dijo nada.
+
+Aoi apretó los labios.
+
+—Por sus individuos —repitió, con una dureza que la sala no esperaba—. Por separado. Para que nadie pueda esconderse detrás de otro.
+
+Ren miró la pantalla blanca. Individuos. La palabra tendría que haber sonado a millones de personas. Sonaba a una fila esperando ser llamada por su nombre.
+
+En el resto del planeta, la frase cayó con el mismo peso. En un mercado, una vendedora preguntó en voz alta si "individuos" incluía a los niños. En una estación de tren, un hombre con el billete en la mano leyó el anuncio y volvió a guardárselo en el bolsillo. En una sala de espera de hospital, una mujer apagó el televisor y todos los que estaban allí se miraron entre sí.
+
+En el barrio, la gente empezó a salir de sus casas sin rumbo.
+
 ***
 
-Horas después, las calles seguían llenas de gente sin saber si correr, rezar o grabar.
+Horas después, el barrio seguía en la calle, sin saber si correr, rezar o grabar.
 
-En casa, el silencio era raro. No era ausencia de sonido. Era exceso de pensamientos.
+En casa, el silencio era raro, espeso de pensamientos.
 
 Aoi estaba sentada en el escalón de la entrada, abrazando sus rodillas.
 
@@ -270,9 +284,7 @@ Ren salió con dos botellas de agua y le ofreció una.
 
 —Se nota.
 
-La broma cayó entre ambos, pequeña pero necesaria.
-
-Aoi miró la nave.
+Aoi sonrió apenas un segundo y volvió a mirar la nave.
 
 —Dijeron que no vinieron a destruirnos.
 
@@ -314,7 +326,7 @@ Yui no respondió.
 
 Esa noche, una segunda línea apareció en todas las pantallas.
 
-"LA EVALUACIÓN INICIARÁ CUANDO LA ARENA ESTÉ COMPLETA."
+**"LA EVALUACIÓN INICIARÁ CUANDO LA ARENA ESTÉ COMPLETA."**
 
 Yui leyó la frase en voz alta.
 
@@ -329,6 +341,14 @@ Ren miró al cielo.
 Sobre la ciudad, la estructura negra abrió lentamente una grieta de luz en su parte inferior.
 
 Algo empezó a descender.
+
+Ren ya estaba en la puerta. No recordaba haberse levantado. Aoi lo siguió y se quedó a su lado, con el hombro pegado al suyo.
+
+En el barrio se abrieron ventanas una tras otra. Ahora nadie bajaba a la calle. En cada ventana había una cara vuelta hacia la grieta, quieta, recortada contra el blanco.
+
+Miyako se agarró al brazo de Takumi. Takumi se quedó en el umbral, una mano en el marco. Yui apareció la última, con los ojos muy abiertos y los labios sellados.
+
+En la calle no se oyó una sola voz. Arriba, la grieta seguía creciendo sobre los tejados.
 
 No una nave.
 

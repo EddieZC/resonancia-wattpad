@@ -1,6 +1,6 @@
 # RESONANCIA: El Último Asiento Frente a la Arena
 
-## ARCO 3 — LA CHICA DEL FONDO DE LA ARENA
+## ARCO 3 - LA CHICA DEL FONDO DE LA ARENA
 
 ## Capítulo 21 - El Humano Más Cobarde
 
@@ -116,11 +116,11 @@ Ren asintió.
 
 La Arena lo marcó.
 
-"INTERVENCIÓN NO AUTORIZADA."
+**"INTERVENCIÓN NO AUTORIZADA."**
 
 Luego añadió:
 
-"EVASIÓN ACTIVA REGISTRADA."
+**"EVASIÓN ACTIVA REGISTRADA."**
 
 La grada estalló.
 

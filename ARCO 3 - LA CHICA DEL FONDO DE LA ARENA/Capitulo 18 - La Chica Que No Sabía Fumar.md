@@ -1,6 +1,6 @@
 # RESONANCIA: El Último Asiento Frente a la Arena
 
-## ARCO 3 — LA CHICA DEL FONDO DE LA ARENA
+## ARCO 3 - LA CHICA DEL FONDO DE LA ARENA
 
 ## Capítulo 18 - La Chica Que No Sabía Fumar
 
@@ -8,7 +8,7 @@
 
 La pantalla sobre el asiento de Ren seguía encendida.
 
-"UBICACIÓN REGISTRADA."
+**"UBICACIÓN REGISTRADA."**
 
 Ren la miró durante tres segundos completos.
 
@@ -54,7 +54,7 @@ Mika se puso de pie también.
 
 La pantalla respondió antes que ella.
 
-"SEGUIMIENTO ACTIVO."
+**"SEGUIMIENTO ACTIVO."**
 
 Ren cerró los ojos.
 
@@ -354,7 +354,7 @@ Aoi la ignoró.
 
 La pantalla volvió a hablar:
 
-"RUTA NO AUTORIZADA."
+**"RUTA NO AUTORIZADA."**
 
 —Estoy buscando a un idiota —dijo Aoi.
 
@@ -362,7 +362,7 @@ La pantalla guardó silencio un segundo.
 
 Luego mostró:
 
-"ESPECIFIQUE."
+**"ESPECIFIQUE."**
 
 Aoi se quedó mirando la pantalla.
 
@@ -474,7 +474,7 @@ No podía subir más.
 
 La pantalla frente a ella mostraba:
 
-"ACCESO DENEGADO."
+**"ACCESO DENEGADO."**
 
 Aoi golpeó la barrera con la palma.
 
@@ -524,7 +524,7 @@ Lyra sostuvo su mirada sin vergüenza, sin miedo, sin esa distancia teatral de l
 
 La pantalla sobre el asiento de Ren volvió a encenderse.
 
-"CONTACTO REGISTRADO."
+**"CONTACTO REGISTRADO."**
 
 Aoi, desde la barrera, leyó la frase.
 

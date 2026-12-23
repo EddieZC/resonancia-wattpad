@@ -1,6 +1,6 @@
 # RESONANCIA: El Último Asiento Frente a la Arena
 
-## ARCO 3 — LA CHICA DEL FONDO DE LA ARENA
+## ARCO 3 - LA CHICA DEL FONDO DE LA ARENA
 
 ## Capítulo 24 - Expediente Restringido
 
@@ -24,7 +24,7 @@ La puerta no tenía cerradura.
 
 Tenía una pregunta.
 
-"DESIGNACIÓN."
+**"DESIGNACIÓN."**
 
 Lyra puso la mano sobre la superficie.
 
@@ -44,7 +44,7 @@ Lyra no se detuvo.
 
 Eso fue lo que más la asustó.
 
-"ACCESO AUTORIZADO: OBSERVADORA L-07."
+**"ACCESO AUTORIZADO: OBSERVADORA L-07."**
 
 Lyra respiró hondo.
 
@@ -52,7 +52,7 @@ Lyra respiró hondo.
 
 La pantalla parpadeó.
 
-"REGISTROS DISPONIBLES: 0."
+**"REGISTROS DISPONIBLES: 0."**
 
 Lyra frunció el ceño.
 
@@ -60,21 +60,21 @@ Lyra frunció el ceño.
 
 La pantalla tardó más esta vez.
 
-"REGISTRO CLASIFICADO."
+**"REGISTRO CLASIFICADO."**
 
 —Abrir.
 
-"ACCESO DENEGADO."
+**"ACCESO DENEGADO."**
 
 Lyra cerró los ojos.
 
 —Autorización de observación directa. Piso cuatro.
 
-"ACCESO DENEGADO."
+**"ACCESO DENEGADO."**
 
 —Piso tres.
 
-"ACCESO DENEGADO."
+**"ACCESO DENEGADO."**
 
 Lyra apretó los dedos contra el pedestal.
 
@@ -84,17 +84,17 @@ La pantalla quedó en silencio.
 
 Luego mostró:
 
-"ARCHIVO VINCULADO: R-0001."
+**"ARCHIVO VINCULADO: R-0001."**
 
 Lyra sintió que el aire se volvía más frío.
 
 —Abrir.
 
-"ADVERTENCIA: CONTENIDO RESTRINGIDO."
+**"ADVERTENCIA: CONTENIDO RESTRINGIDO."**
 
 —Abrir.
 
-"ADVERTENCIA: LA LECTURA DE ESTE ARCHIVO SERÁ REGISTRADA."
+**"ADVERTENCIA: LA LECTURA DE ESTE ARCHIVO SERÁ REGISTRADA."**
 
 Lyra dudó.
 
@@ -112,15 +112,15 @@ Eso fue lo primero que la inquietó.
 
 Un expediente de miles de años debería tener miles de páginas. Aquel tenía una.
 
-"EXPEDIENTE: R-0001."
+**"EXPEDIENTE: R-0001."**
 
-"ESTADO: ELIMINADO."
+**"ESTADO: ELIMINADO."**
 
-"ORIGEN: DESCONOCIDO."
+**"ORIGEN: DESCONOCIDO."**
 
-"VINCULACIÓN: [BLOQUEADO]."
+**"VINCULACIÓN: [BLOQUEADO]."**
 
-"OBSERVACIÓN:"
+**"OBSERVACIÓN:"**
 
 Lyra leyó la última línea dos veces.
 
@@ -156,7 +156,7 @@ La línea seguía ahí.
 
 La pantalla mostró un último dato.
 
-"FECHA DE ELIMINACIÓN: ANTERIOR AL REGISTRO TERRESTRE."
+**"FECHA DE ELIMINACIÓN: ANTERIOR AL REGISTRO TERRESTRE."**
 
 Lyra leyó la frase dos veces.
 
@@ -182,7 +182,7 @@ El silencio del pasillo se volvió más profundo.
 
 La pantalla parpadeó.
 
-"EXPEDIENTE R-0001: ESTADO ELIMINADO."
+**"EXPEDIENTE R-0001: ESTADO ELIMINADO."**
 
 Lyra sintió que el suelo se movía.
 

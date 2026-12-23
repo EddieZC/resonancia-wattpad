@@ -1,6 +1,6 @@
 # RESONANCIA: El Último Asiento Frente a la Arena
 
-## ARCO 2 — LOS VISITANTES DEL CIELO
+## ARCO 2 - LOS VISITANTES DEL CIELO
 
 ## Capítulo 13 - El Primer Combatiente Humano
 
@@ -308,7 +308,7 @@ Y sabía que el sistema también lo había visto mirar.
 
 Una pantalla apareció frente a él.
 
-"LECTURA TÁCTICA REGISTRADA."
+**"LECTURA TÁCTICA REGISTRADA."**
 
 Mika soltó un silbido bajo.
 

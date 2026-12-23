@@ -1,6 +1,6 @@
 # RESONANCIA: El Último Asiento Frente a la Arena
 
-## ARCO 2 — LOS VISITANTES DEL CIELO
+## ARCO 2 - LOS VISITANTES DEL CIELO
 
 ## Capítulo 14 - No Todo Es Pelear
 
@@ -70,7 +70,7 @@ Ren se llevó una mano a la frente.
 
 La pantalla frente a él apareció.
 
-"PREDICCIÓN CORRECTA."
+**"PREDICCIÓN CORRECTA."**
 
 Ren apretó los labios.
 
@@ -128,7 +128,7 @@ Falló.
 
 La pantalla mostró:
 
-"DECISIÓN: EMPÁTICA. EFICIENCIA: BAJA."
+**"DECISIÓN: EMPÁTICA. EFICIENCIA: BAJA."**
 
 Nadie aplaudió.
 
@@ -196,7 +196,7 @@ Mika sonrió lentamente.
 
 La pantalla frente a él parpadeó.
 
-"CANDIDATO PARA EVALUACIÓN COGNITIVA: EN OBSERVACIÓN."
+**"CANDIDATO PARA EVALUACIÓN COGNITIVA: EN OBSERVACIÓN."**
 
 Ren cerró los ojos.
 
@@ -384,7 +384,7 @@ Pero Ren lo vio.
 
 En la Arena, una pantalla apareció frente a Ren.
 
-"COMPARACIÓN COGNITIVA DISPONIBLE."
+**"COMPARACIÓN COGNITIVA DISPONIBLE."**
 
 Ren retrocedió en su asiento.
 
@@ -392,7 +392,7 @@ Ren retrocedió en su asiento.
 
 La pantalla añadió:
 
-"SU PATRÓN DE PREDICCIÓN COINCIDIÓ EN 87 %."
+**"SU PATRÓN DE PREDICCIÓN COINCIDIÓ EN 87 %."**
 
 Mika lo miró como si acabara de encontrar oro.
 

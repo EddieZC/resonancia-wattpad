@@ -1,6 +1,6 @@
 # RESONANCIA: El Último Asiento Frente a la Arena
 
-## ARCO 2 — LOS VISITANTES DEL CIELO
+## ARCO 2 - LOS VISITANTES DEL CIELO
 
 ## Capítulo 15 - Aoi También Fue Seleccionada
 
@@ -50,7 +50,7 @@ Ren se levantó de golpe.
 
 La palabra apareció en su teléfono.
 
-"SELECCIONADA."
+**"SELECCIONADA."**
 
 La cocina quedó muda.
 
@@ -76,7 +76,7 @@ Yui tomó la tablet con dedos temblorosos.
 
 El teléfono de Aoi mostró más información.
 
-"CATEGORÍA: RESONANCIA EMOCIONAL / ANÁLISIS SOCIAL."
+**"CATEGORÍA: RESONANCIA EMOCIONAL / ANÁLISIS SOCIAL."**
 
 Miyako respiró hondo, como si acabara de entender algo que le dolía.
 
@@ -106,7 +106,7 @@ Ren apretó los puños.
 
 El teléfono respondió como si hubiera escuchado.
 
-"TRASLADO PROGRAMADO: 08:00."
+**"TRASLADO PROGRAMADO: 08:00."**
 
 Aoi soltó aire tembloroso.
 
@@ -164,7 +164,7 @@ Aoi apareció en la Arena, no cerca del centro como Ren, sino en una zona latera
 
 Una pantalla flotó frente a ella.
 
-"PROXIMIDAD: NIVEL 4. ESPECIALIDAD: LECTURA EMOCIONAL."
+**"PROXIMIDAD: NIVEL 4. ESPECIALIDAD: LECTURA EMOCIONAL."**
 
 Aoi miró hacia las gradas.
 
@@ -260,7 +260,7 @@ Aoi eligió a la figura que no hacía ruido.
 
 La que sonreía cuando nadie la miraba.
 
-"CORRECTO."
+**"CORRECTO."**
 
 La Arena emitió un pulso azul.
 
@@ -284,7 +284,7 @@ El sistema le estaba mostrando la misma sonrisa.
 
 La voz del sistema preguntó:
 
-"Respuesta emocional esperada: retención, confrontación o renuncia."
+**"Respuesta emocional esperada: retención, confrontación o renuncia."**
 
 Aoi tembló.
 
@@ -320,7 +320,7 @@ Aoi dio un paso al frente.
 
 La Arena quedó en silencio.
 
-"CORRECTO. LECTURA PROFUNDA DETECTADA."
+**"CORRECTO. LECTURA PROFUNDA DETECTADA."**
 
 Ren bajó la mirada.
 

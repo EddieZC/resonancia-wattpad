@@ -1,6 +1,6 @@
 # RESONANCIA: El Último Asiento Frente a la Arena
 
-## ARCO 2 — LOS VISITANTES DEL CIELO
+## ARCO 2 - LOS VISITANTES DEL CIELO
 
 ## Capítulo 12 - Error de Selección
 
@@ -54,7 +54,7 @@ Podía ver líneas de energía recorriendo el suelo como venas azules.
 
 Delante de él, una pantalla flotante mostró su posición.
 
-"PROXIMIDAD: NIVEL 2"
+**"PROXIMIDAD: NIVEL 2"**
 
 Ren parpadeó.
 
@@ -62,7 +62,7 @@ Ren parpadeó.
 
 La pantalla repitió:
 
-"PROXIMIDAD: NIVEL 2"
+**"PROXIMIDAD: NIVEL 2"**
 
 —No, no, no.
 
@@ -234,7 +234,7 @@ La figura no reaccionó.
 
 La pantalla frente a Ren parpadeó.
 
-"ANOMALÍA REGISTRADA."
+**"ANOMALÍA REGISTRADA."**
 
 Ren cerró los ojos.
 
@@ -294,7 +294,7 @@ Demasiado tarde.
 
 Una pantalla flotante apareció frente a él.
 
-"PATRÓN DE ANÁLISIS DETECTADO."
+**"PATRÓN DE ANÁLISIS DETECTADO."**
 
 Ren se quedó helado.
 
@@ -302,7 +302,7 @@ Ren se quedó helado.
 
 La pantalla respondió:
 
-"CONFIRMADO: ANÁLISIS PASIVO."
+**"CONFIRMADO: ANÁLISIS PASIVO."**
 
 Mika sonrió.
 

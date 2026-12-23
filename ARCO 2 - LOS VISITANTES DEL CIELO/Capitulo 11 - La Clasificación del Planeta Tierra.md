@@ -1,6 +1,6 @@
 # RESONANCIA: El Último Asiento Frente a la Arena
 
-## ARCO 2 — LOS VISITANTES DEL CIELO
+## ARCO 2 - LOS VISITANTES DEL CIELO
 
 ## Capítulo 11 - La Clasificación del Planeta Tierra
 
@@ -128,7 +128,7 @@ Yui recibió un punto gris.
 
 La pantalla respondió sola:
 
-"Observación secundaria."
+**"Observación secundaria."**
 
 Yui se quedó ofendida.
 
@@ -150,7 +150,7 @@ El círculo se expandió.
 
 Luego apareció una palabra.
 
-"PENDIENTE."
+**"PENDIENTE."**
 
 Ren tragó saliva.
 
@@ -212,7 +212,7 @@ Yui levantó la mano como si estuviera en clase.
 
 La respuesta apareció en pantalla antes de que nadie pudiera bromear.
 
-"LA POSICIÓN INDICA PRIORIDAD DE OBSERVACIÓN."
+**"LA POSICIÓN INDICA PRIORIDAD DE OBSERVACIÓN."**
 
 Aoi miró a Ren de inmediato.
 
@@ -298,7 +298,7 @@ Solo marcaba caminos.
 
 En la pantalla de Ren, la palabra "PENDIENTE" cambió.
 
-"TRASLADO PROGRAMADO."
+**"TRASLADO PROGRAMADO."**
 
 Aoi vio la notificación y dejó de respirar un segundo.
 
