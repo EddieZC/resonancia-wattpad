@@ -284,15 +284,39 @@ los labios sellados. Una plataforma gigantesca y circular desciende del cielo.
 ### 11. La Clasificación del Planeta Tierra
 
 **Función:** explicar la clasificación planetaria y el sistema de posiciones.
+Versión corregida y ampliada aprobada por el autor (23/12/2026; 2.059 palabras;
+antes 1.156).
 
-**Resumen:** La Tierra es una civilización emergente con “resonancia irregular,
-baja estabilidad colectiva y alto potencial individual”. El sistema clasifica a
-cada individuo por resonancia, adaptación, voluntad, estrategia y respuesta bajo
-presión. Yui recibe “observación secundaria”; Ren recibe “PENDIENTE”. Las gradas
-se ensamblan sobre las ciudades y Takumi advierte: “Si construyen gradas,
-esperan público”. La coordenada de Ren se activa: **TRASLADO PROGRAMADO: 06:00**.
+**Resumen:** Un viernes por la mañana, la figura enmascarada clasifica a la
+Tierra como civilización emergente con “resonancia irregular, baja estabilidad
+colectiva y alto potencial individual” y anuncia que la clasificación planetaria
+decidirá si será protegida, aislada, integrada o descartada (“descartada”,
+dejar de ser evaluada y ser reclamada por el Protocolo). Aoi pregunta por los
+hospitales: su madre y su abuela siguen allí y las llamadas ni siquiera dan
+tono; Miyako le toma la mano. Esa mañana se abren zonas de registro
+involuntario: Yui recibe un punto gris, **“OBSERVACIÓN SECUNDARIA.”**, y Ren un
+círculo blanco, **“PENDIENTE.”**, con una coordenada que deja boca arriba en la
+mesa. La Arena no toca la Tierra: una plataforma flota sobre la bahía, junto a
+la ciudad, rodeada de anillos de luz con gradas; Takumi advierte “Si construyen
+gradas, esperan público”. Al mediodía el sistema explica las posiciones
+(observadores, candidatos y “proximidad”) y la pantalla responde **“LA POSICIÓN
+INDICA PRIORIDAD DE OBSERVACIÓN.”**. Yui intenta ubicar la coordenada de Ren en
+la tablet y fracasa: “la señal entra, pero no sale”. El chat de Mika llega dos
+horas tarde; Mika aún no sabe que fue seleccionada y pide a Aoi que recuerde a
+Ren que cuide de ella. En el paseo hasta la esquina, Aoi reclama la salida
+prometida (“Antes de que se acabe el verano, la cobro”). Al anochecer, columnas
+de luz marcan caminos y el teléfono de Ren pasa a **“TRASLADO PROGRAMADO.”**
+con hora 06:00; Ren intenta contarle a Takumi lo del teléfono y lo del pulso,
+sin cifras, y la columna interrumpe: Takumi aplaza (“Me lo dices en el
+camino.”).
 
-**Siembra:** “La posición indica prioridad de observación”.
+**Siembra:** “La posición indica prioridad de observación” (anclada en el
+“PENDIENTE.” de Ren; pago en el 12); “TRASLADO PROGRAMADO.” a las 06:00
+(pago en el 12, el traslado); la conversación aplazada con Takumi (“Me lo dices
+en el camino”) queda pendiente (el cap. 12 se lleva a Ren con la luz antes de
+que ocurra); la coordenada ilegible (“la señal entra, pero no sale”); la salida
+prometida de Aoi; “Si construyen gradas, esperan público”; el mensaje de Mika
+que prepara su selección (cap. 12).
 
 ### 12. Error de Selección
 

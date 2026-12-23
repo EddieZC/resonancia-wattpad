@@ -86,11 +86,14 @@ Información que conoce:
 ✔ Su expediente R-0001 existe desde antes de nacer.
 ✔ Al cierre del Arco 1, vio 1,7 % y la advertencia anónima del 1 %; no vio
   0,9 %, 1,1 % ni 1,4 %.
+✔ Su teléfono muestra "PENDIENTE" con una coordenada y "TRASLADO
+  PROGRAMADO." a las 06:00 (cap. 11).
 
 ✘ No sabe qué es el Corazón del Meteorito.
 ✘ No sabe quién es el Último Observador.
 ✘ No sabe qué es el Vacío.
 ✘ No sabe por qué el símbolo está en su mano.
+✘ No sabe qué significa "PENDIENTE" ni qué hay en su coordenada.
 ```
 
 ## Aoi
@@ -109,6 +112,10 @@ Información conocida:
 ✔ Lyra fue enviada por su familia a investigar a Ren (capítulo 27).
 ✔ La abuela sigue frágil y a veces no la reconoce.
 ✔ Ren le mostró la sincronización 1,7 % en el capítulo 8.
+✔ Su madre y su abuela siguen en el hospital y no consigue llamarlas; las
+  llamadas "ni siquiera dan tono" (cap. 11).
+✔ Ren queda "PENDIENTE" y la posición indica prioridad de observación
+  (cap. 11).
 
 ✘ No conoce el alcance completo de la misión de Lyra.
 ✘ No sabe qué es el símbolo.
@@ -146,7 +153,10 @@ capítulo 27.
 
 ```
 Edad: 17–18.
-Estado: seleccionada, leal a Aoi, voz del humor.
+Estado: seleccionada, leal a Aoi, voz del humor. A fecha del cap. 11 todavía
+no sabe que fue seleccionada (se entera en el cap. 12); en el cap. 11 solo le
+llega a Aoi un chat con dos horas de retraso, con señal justa para ese
+intercambio.
 Información: sabe que Ren es raro y que Aoi lo quiere; no conoce los secretos
 del consejo.
 ```
@@ -168,7 +178,11 @@ Takumi: 42–45. Sabe que Ren oculta algo; le enseñó “control antes que fuer
 Miyako: 40–43. Centro emocional; nota más de lo que dice.
 Yui: 13. Gamer, sarcástica; investiga los pulsos lunares y los patrones. Al
 cierre del Arco 1, ella, Takumi y Miyako no conocen ningún valor concreto de la
-sincronización.
+sincronización. En el cap. 11, Yui recibe un punto gris ("OBSERVACIÓN
+SECUNDARIA."), intenta localizar la coordenada de Ren con la tablet y fracasa
+("la señal entra, pero no sale"); Ren intenta contarle a Takumi lo del teléfono
+y lo del pulso, sin cifras, y la columna de luz interrumpe: Takumi aplaza
+("Me lo dices en el camino."). Siguen sin conocer ninguna cifra concreta.
 ```
 
 ## Daichi Moriyama
@@ -197,7 +211,11 @@ y sobrevivirá a la guerra, gravemente herido.
 ```
 La Tierra:
 Pánico mundial. Naves sobre las ciudades. Gobiernos colaborando. La vida
-cotidiana sigue, pero con miedo.
+cotidiana sigue, pero con miedo. La ciudad de Ren y Aoi es costera (decisión
+del autor, 23/12/2026): una plataforma de la Arena flota sobre la bahía, junto
+a la ciudad, rodeada de anillos de luz con gradas; otras plataformas se ven a
+lo lejos y sobre el continente (cap. 11). El registro involuntario asigna
+puntos de color en los teléfonos.
 
 Arena:
 Construida y activa. Gradas sobre las ciudades. Fase 02 en curso. El consejo
@@ -279,6 +297,12 @@ Equipo. Confianza creciente. Mika lo molesta, pero lo respeta.
 ✔ Ren vio el aviso “SINCRONIZACIÓN EN OBSERVACIÓN.” (sin cifra) el lunes a la
   1:03 a.m. y el 1,7 % el martes; todavía no sabe qué significa el aviso.
 ✔ Yui, Takumi y Miyako no conocen todavía ningún porcentaje concreto.
+✔ En la clasificación del cap. 11: Yui queda en "OBSERVACIÓN SECUNDARIA." y
+  Ren recibe "PENDIENTE." con una coordenada; el sistema anuncia "LA POSICIÓN
+  INDICA PRIORIDAD DE OBSERVACIÓN." y "TRASLADO PROGRAMADO." a las 06:00.
+✔ Aoi sabe que su madre y su abuela siguen en el hospital sin teléfono;
+  Yui sabe que "la señal entra, pero no sale" y no pudo ubicar la coordenada.
+✔ Mika, a fecha del cap. 11, no sabe que fue seleccionada.
 ✔ La Arena mide personas.
 ✔ Hay diferentes civilizaciones.
 ✔ Existe el expediente R-0001.
@@ -397,7 +421,24 @@ A las 4:22 p.m., una transmisión desde la costa capta una sombra colosal y el
 reportero dice "No estamos solos". Al anochecer, un estruendo sin nada a la
 vista deja la certeza: "Algo ya estaba aquí". Aoi pide "no finjas que no
 cambió" y Ren responde "—No voy a fingir". Ren ve el 1,7 %, se lo muestra a
-Aoi y acuerdan contárselo a Takumi por la mañana.
+Aoi y acuerdan contárselo a Takumi por la mañana. En el cap. 11 Ren intenta
+contárselo (lo del teléfono y lo del pulso), sin decir cifra; la columna de
+luz lo interrumpe y Takumi aplaza ("Mañana. Antes de que vengan." / "Me lo
+dices en el camino."). Takumi sigue sin conocer ninguna cifra concreta.
+
+Capítulo 11
+"LA POSICIÓN INDICA PRIORIDAD DE OBSERVACIÓN."; el "PENDIENTE." de Ren con una
+coordenada; "TRASLADO PROGRAMADO." a las 06:00. Resolver: cap. 12 (traslado y
+proximidad 2 / anillo 2).
+La conversación aplazada con Takumi ("Me lo dices en el camino."): Ren quiso
+contar lo del teléfono y lo del pulso, sin cifras. Queda pendiente: en el
+cap. 12 la luz se lleva a Ren antes de que pueda contárselo.
+La coordenada ilegible: "la señal entra, pero no sale" (Yui con la tablet).
+Resolver: pendiente.
+La salida prometida de Aoi ("Antes de que se acabe el verano, la cobro") y el
+aviso de Takumi ("Si construyen gradas, esperan público"). Resolver: pendiente.
+El chat de Mika ("Y dile a Ren que cuide de ti.") prepara su selección.
+Resolver: cap. 12.
 
 Capítulo 9
 El glitch digital del Día 10 antes de las naves ya está escrito y pagado

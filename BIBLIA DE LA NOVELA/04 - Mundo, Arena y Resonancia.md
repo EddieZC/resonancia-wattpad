@@ -43,6 +43,19 @@ pasillo, no saltando sobre una calle. La repisa y el jardín o pasillo inferior
 hacen compatibles tanto sus cruces habituales como el recuerdo de su infancia
 colgada del marco de la ventana.
 
+## Geografía de la ciudad (confirmada en el cap. 11)
+
+La ciudad es costera (decisión del autor, 23/12/2026): una plataforma de la
+Arena flota sobre la bahía, junto a la ciudad, tan grande que su sombra cubre
+barrios enteros; otra plataforma se ve a lo lejos y otra sobre el continente.
+No se fija el nombre de la ciudad ni de la bahía.
+
+La plataforma no toca la Tierra. En el cap. 11 las gradas se describen como
+anillos de luz (con "anillo alto" como término coloquial para la parte lejana
+del estadio) y "proximidad" es la palabra del sistema, parafraseada por el
+narrador, sin usar "nivel" ni "piso" para las gradas: coherente con la sección
+"EL PLANO DE LA ARENA".
+
 ---
 
 ## ¿Por qué la Tierra?

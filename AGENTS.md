@@ -201,15 +201,20 @@ reabrir sin registrar el motivo.
   amplió de 1.312 a 1.617 palabras (reacción tras "por sus individuos",
   panorámica mundial anónima y beat de la familia/barrio ante la plataforma),
   `Como si…` bajó de 7 a 2, la grieta de la estructura ya no ilumina caras ni
-  tejados (`08` §7) y se corrigió la ficha 10.
+  tejados (`08` §7) y se corrigió la ficha 10. El cap. 11 se revisó y amplió el
+  23/12/2026 (Modo B): de 1.156 a 2.059 palabras (hospital de Aoi, intento de
+  Yui con la tablet, chat de Mika, conversación Takumi–Ren interrumpida sin
+  cifra y paseo ampliado), `Como si…` de 4 a 2, 0 duplicados y 0 problemas de
+  formato; se corrigió la ficha 11 (la «observación secundaria» es de Yui, no
+  de Aoi) y se anotó la ciudad costera en `04`.
 - **Arco 3 (8 capítulos, 17–24):** Mika sigue siendo la mejor amiga de Aoi;
   Lyra queda presentada como observadora. Revisión final del Arco 3: corregidos
   el "sin hablar" del cap. 23, el 91 % del 22, la conversación duplicada del
   21, el typo "species" del 19 y la transición Mika/Aoi del 20.
 - **Escritos con prosa real:** Arco 1 (9 capítulos, 1–9: 17.872 palabras), Arco 2 (7 capítulos,
-  10–16: 9.171 palabras), Arco 3 (8 capítulos, 17–24) y Arco 4 (8 capítulos, 25–32: 1.962,
+  10–16: 10.074 palabras), Arco 3 (8 capítulos, 17–24) y Arco 4 (8 capítulos, 25–32: 1.962,
   1.990, 1.962, 1.898, 2.115, 1.958, 2.353 y 2.668 palabras). Total de los
-  arcos 1–4: 56.435 palabras. Los arcos 5–10
+  arcos 1–4: 57.338 palabras. Los arcos 5–10
   tienen prompts listos, pendientes de prosa: Arco 5 (33–40), Arco 6 (41–48),
   Arco 7 (49–56), Arco 8 (57–65), Arco 9 (66–81) y Arco 10 (82–88), cada uno
   en su carpeta `_prompts/`. La estructura completa queda en **88 capítulos**.
