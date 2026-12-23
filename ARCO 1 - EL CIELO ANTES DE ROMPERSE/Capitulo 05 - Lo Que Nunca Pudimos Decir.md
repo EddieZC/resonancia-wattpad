@@ -14,6 +14,8 @@ El jueves por la tarde, Ren entró a casa y vio a Takumi organizando documentos 
 
 Pasaporte. Contrato. Certificados. Carpetas con etiquetas nuevas.
 
+La caja de cartón seguía abierta en el suelo, junto a una silla, y ya estaba vacía.
+
 Miyako estaba en la cocina, pero no cantaba. Eso ya era señal de emergencia doméstica.
 
 —¿Pasó algo? —preguntó Ren.
@@ -22,7 +24,7 @@ Takumi levantó la vista.
 
 —Sí. Siéntate. Hay que hablar en familia.
 
-Ren supo que su semana acababa de complicarse.
+Ren se sentó.
 
 Yui llegó arrastrando los pies, con audífonos al cuello y una partida pausada en la consola.
 
@@ -48,7 +50,7 @@ Ren miró la carpeta.
 
 —Finales de verano.
 
-El silencio ocupó toda la sala.
+En la cocina, el grifo se cerró de golpe.
 
 Yui fue la primera en hablar, porque a veces el humor era su forma de no quebrarse.
 
@@ -60,7 +62,9 @@ Miyako soltó una risa pequeña, casi sin aire.
 
 —Es información vital.
 
-—Y tu video ya tiene doscientas mil visitas —dijo Yui, sin levantar la vista de la consola.
+Yui dejó el control de la consola a un lado.
+
+—Tu video ya tiene doscientas mil visitas —dijo Yui.
 
 Ren se tensó.
 
@@ -72,9 +76,9 @@ Ren se tensó.
 
 —¿Qué? Ya es tendencia.
 
-Nadie se rió esta vez.
+Miyako se quedó con la vista en la mesa.
 
-Ren no dijo nada. Pensó en el colegio, en el barrio y en la ventana de Aoi. Ella entraba a su casa sin llave, con la confianza de quien sabía que siempre tendría un lugar allí.
+Ren no respondió. Pensó en el colegio, en el barrio y en Aoi. Ella entraba a casa de Ren por la ventana, sin tocar la puerta, con la confianza de quien sabía que siempre tendría un lugar allí.
 
 Todo lo normal empezó a parecer prestado.
 
@@ -102,7 +106,7 @@ Ren no alcanzó a tocar el timbre. Ella ya estaba sentada en el escalón de su c
 
 Ren cerró la boca.
 
-Caminaron sin rumbo por el barrio. Pasaron frente a la tienda donde compraban dulces de niños, frente al poste donde Aoi una vez pegó un cartel de "se busca dignidad de Ren" después de que él perdió un reto absurdo, frente a la cancha de primaria.
+Caminaron sin rumbo por el barrio. Pasaron frente a la tienda donde compraban dulces cuando eran niños, frente a la cancha de primaria y frente al poste donde Aoi pegó una vez un cartel de "Se busca dignidad de Ren", con letra torcida y la cara de Ren dibujada con rotulador, después de que él perdiera un reto absurdo.
 
 El barrio parecía igual.
 
@@ -132,8 +136,6 @@ Ella soltó una risa sin humor.
 
 —Mira quién habla de derechos emocionales. El rey de "no fue nada".
 
-***
-
 Se sentaron frente a la cancha de primaria.
 
 Ren recordaba las rodillas raspadas, los partidos perdidos y a Aoi gritándole instrucciones desde la línea lateral.
@@ -158,7 +160,7 @@ La frase quedó entre ambos.
 
 Ren quiso defenderse, pero no pudo. Porque era cierto.
 
-—Te lo prometo —dijo al fin.
+—Te lo prometo.
 
 Aoi asintió, aunque no parecía completamente convencida.
 
@@ -196,9 +198,15 @@ Takumi asintió.
 
 —Entonces piensa rápido. El mundo también se está moviendo.
 
-Al decirlo, ambos miraron por la ventana. Sobre la Luna, una luz geométrica se encendió y se sostuvo tres segundos completos antes de apagarse.
+Al decirlo, ambos miraron por la ventana. Estaba entreabierta, y el aire frío de la noche se metía sin permiso. Sobre la Luna, una luz geométrica se encendió y se sostuvo tres segundos completos antes de apagarse.
 
-Ren miró la ventana vacía y recordó las carpetas sobre la mesa del comedor. La posibilidad de irse seguía allí.
+Takumi no se movió del escritorio.
+
+—Cierra la ventana —dijo.
+
+Ren se levantó y la cerró. El clic del pestillo sonó más fuerte de lo necesario.
+
+La habitación volvió a ser una habitación. Sobre la mesa del comedor seguían las carpetas. La posibilidad de irse también.
 
 ***
 
@@ -210,15 +218,15 @@ Paso dos: esperar un momento a solas.
 
 Paso tres: hablar antes de acobardarse.
 
-La mañana empezó mal porque su madre salió temprano para acompañar a su abuela a una revisión médica.
+La mañana empezó mal. En el hospital habían adelantado las pruebas de su abuela, y su madre salió temprano con una carpeta bajo el brazo.
 
-—No es nada grave —le dijo desde la puerta, ajustándose el bolso—. Pero quizá tarde.
+—Voy a quedarme hasta que terminen las pruebas —dijo desde la puerta, ajustándose el bolso—. Quizá tarde.
 
 Aoi asintió enseguida.
 
 —Yo me encargo de la casa.
 
-—Y no entres a la de los Aizaki como si vivieras ahí.
+—Y no te instales en la de los Aizaki.
 
 Aoi miró hacia otro lado.
 
@@ -226,19 +234,19 @@ Aoi miró hacia otro lado.
 
 Su madre sonrió, cansada, y le acarició el cabello antes de irse.
 
-Ese gesto dejó a Aoi más vulnerable de lo que quería admitir.
+Aoi se quedó quieta hasta que el portón se cerró.
 
-Aoi sacó el teléfono. La tabla I.R. seguía ahí. La fila de Ren seguía vacía.
+Entonces sacó el teléfono. La tabla I.R. seguía ahí, con su lista interminable de nombres y datos. La fila de Ren seguía sin clasificación.
 
 Cerró la aplicación.
 
 ***
 
-Llegó a casa Aizaki con dos bentos y una determinación que no le cabía en el uniforme.
+Llegó a casa de los Aizaki con dos bentos y una determinación que no le cabía en el uniforme.
 
 —Hoy no acepto evasivas —dijo al entrar.
 
-Ren, sentado en la sala con apuntes abiertos y una cara de absoluto fraude académico, levantó la vista.
+Ren, sentado a la mesa del comedor con los apuntes abiertos y una cara de absoluto fraude académico, levantó la vista.
 
 —Hola para ti también.
 
@@ -256,7 +264,7 @@ Miyako, desde la cocina, sonrió como espectadora privilegiada.
 
 —Eso explica mi trauma —dijo Ren.
 
-Yui apareció detrás del sofá.
+Yui asomó por el arco de la sala.
 
 —Tu trauma es falta de habilidad social.
 
@@ -270,17 +278,41 @@ Yui apareció detrás del sofá.
 
 Aoi soltó una risa. Los hombros se le aflojaron un poco.
 
-***
+Cenaron los bentos en un extremo libre de la mesa. En la sala, Yui encendió la consola. La música del juego llegó al comedor. En la cocina, Miyako tarareaba.
 
-La tarde siguió con una rutina imposible de odiar.
+Aoi bajó la voz.
 
-Yui gritaba por una partida injusta. Ren fingía que estudiaba. Aoi lo corregía de verdad. Miyako repartía té y los observaba de reojo.
+—Ren. Lo de ayer, en la cancha…
 
-Cada vez que Aoi intentaba hablar en serio, algo la frenaba.
+—¿Sí?
 
-El ruido. La gente. Sus propios nervios.
+El tarareo de la cocina se detuvo. Miyako salió con dos tazas y las dejó sobre la mesa, esquivando los cuadernos.
 
-Una vez, Ren se inclinó para recoger un lápiz que ella había dejado caer y quedaron frente a frente. Aoi pensó: *ahora.*
+—Té. Que se enfría.
+
+—Gracias, tía.
+
+Miyako se quedó un segundo de más, enderezando un montón de hojas que ya estaba derecho. Luego volvió a la cocina.
+
+Aoi miró hacia la cocina hasta que Miyako desapareció. Cuando volvió a abrir la boca, su celular vibró sobre el cuaderno.
+
+—¿Tu abuela? —preguntó Ren.
+
+—Es mi mamá. Dice que los resultados salen esta tarde. —Apagó la pantalla—. Da igual. Luego.
+
+Se inclinó sobre el cuaderno de Ren.
+
+—Ahí tienes el signo al revés.
+
+—Estaba probando una teoría.
+
+—¿Qué teoría?
+
+—Que si lo escribo mal, la ecuación se apiada de mí.
+
+Aoi abrió la boca para contestar. Ren se agachó a recoger un lápiz que ella había dejado caer y, al incorporarse, quedaron frente a frente.
+
+*Ahora.*
 
 Entonces Yui gritó desde la sala:
 
@@ -293,6 +325,16 @@ Aoi cerró los ojos.
 —Voy a demandar a tu hermana.
 
 —Haz fila —respondió Ren.
+
+Yui se apoyó en el arco de la sala con el control en la mano.
+
+—¿Alguien ha dicho demandas? —preguntó—. Porque he mirado los dos países y ni demandando me libro. Canadá y Corea empiezan las clases en meses distintos. Si nos vamos en verano, en uno de los dos voy a llegar a mitad de curso. —Se encogió de hombros—. Y sin internet decente.
+
+—¿Y qué prefieres? —preguntó Aoi.
+
+—Que no nos vayamos —dijo Yui, y volvió a la sala.
+
+Aoi miró a Ren. Ren ya estaba subrayando otra cosa.
 
 ***
 
@@ -314,7 +356,7 @@ Ren dejó el plato.
 
 —¿Pasó algo con tu abuela?
 
-—No. O sea, no sé. Mi mamá dice que está bien, pero siempre dice eso cuando quiere que no me preocupe.
+—No. O sea, no sé. Mi mamá dice que está bien, pero se quedó con ella para más pruebas.
 
 —¿Quieres llamarla?
 
@@ -334,7 +376,7 @@ Pensó en la mudanza. Pensó en la promesa de no desaparecer. Pensó en todos lo
 
 —No quiero que te vayas —dijo al fin.
 
-Ren dejó el vaso que estaba secando.
+Aoi dejó el vaso que estaba secando.
 
 —Aoi…
 
@@ -342,15 +384,17 @@ Ren dejó el vaso que estaba secando.
 
 **ALERTA GLOBAL**
 
-Las pantallas de la casa se encendieron solas.
+En la sala, la televisión que Takumi miraba se cortó en seco. Una franja negra ocupó la pantalla, con letras blancas que no eran de ningún canal.
 
 **"Interferencias simultáneas en redes satelitales. Mantengan la calma."**
 
-Yui corrió desde la sala con la tablet en la mano.
+El celular de Aoi vibró sobre la encimera. En la pantalla, la misma frase. Al otro extremo, la tablet de Yui, olvidada junto a la nevera, se encendió sola.
 
-—Se cayeron tres nodos internacionales a la vez. ¡Esto no es normal!
+Yui llegó desde la sala en tres zancadas y la levantó.
 
-Takumi subió el volumen de las noticias. Miyako quedó inmóvil con el control remoto en la mano.
+—Se cayeron tres nodos internacionales a la vez —dijo, con los ojos en la pantalla—. ¡Esto no es normal!
+
+Takumi subió el volumen de la televisión. Miyako apareció en la puerta de la cocina con las manos apretadas en el delantal.
 
 La frase de Aoi se rompió en medio.
 
@@ -358,13 +402,13 @@ Ren la miró, todavía esperando el resto.
 
 Aoi bajó la vista.
 
-El mundo acababa de robarle el valor.
+El resto no salió.
 
 ***
 
 Más tarde, en la puerta, Aoi intentó recuperar su tono burlón.
 
-—Bueno, mi confesión fue derrotada por infraestructura global.
+—Bueno, mi gran discurso fue derrotado por infraestructura global.
 
 Ren parpadeó.
 
@@ -375,6 +419,18 @@ Ren parpadeó.
 —Eso ya lo sé.
 
 —Tonto.
+
+Aoi acomodó el bolso en el hombro.
+
+—¿Y mañana? —preguntó Ren.
+
+—¿Mañana?
+
+—Lo que ibas a decir.
+
+Aoi tardó un segundo en contestar.
+
+—Mañana —dijo—. Paso tres.
 
 Se giró para irse, pero Ren la llamó.
 
@@ -388,7 +444,7 @@ Porque si volteaba, quizá lo decía todo.
 
 ***
 
-Cuando entró a su casa, Ren miró al cielo.
+Antes de entrar en su casa, Ren miró al cielo.
 
 No había estrellas visibles.
 

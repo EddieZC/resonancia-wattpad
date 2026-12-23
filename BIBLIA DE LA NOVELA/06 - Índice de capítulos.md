@@ -113,13 +113,22 @@ a.m., cámaras activadas, reflejos anticipados).
 **Función:** introducir la mudanza y la confesión interrumpida de Aoi.
 
 **Resumen:** Takumi anuncia una oferta de trabajo fuera del país. Aoi se entera
-y camina con Ren por el barrio; le pide que no desaparezca sonriendo. Esa noche,
-Takumi le dice a Ren que la decisión no está tomada. Al día siguiente, Aoi
-prepara su confesión, pero Yui y la rutina familiar la interrumpen. Cuando por
-fin se queda a solas con Ren en la cocina, una alerta global corta la frase en
-mitad. El teléfono de Ren marca **SINCRONIZACIÓN: 1,1 %**.
+y camina con Ren por el barrio; le pide que no desaparezca sonriendo y él se lo
+promete. Esa noche, Takumi le dice a Ren que la decisión no está tomada y, con
+la ventana entreabierta, una luz geométrica se sostiene tres segundos sobre la
+Luna: Takumi ordena "Cierra la ventana." y Ren la cierra. Al día siguiente, Aoi
+prepara su confesión en una lista de pasos, pero las interrupciones de la casa
+(el té de Miyako, el celular con los resultados de la abuela y el grito de Yui,
+con su "Que no nos vayamos") la frenan. De noche, lavando platos, Aoi solo
+alcanza a decir "No quiero que te vayas": una alerta global de interferencias
+simultáneas en redes satelitales corta la frase en mitad y Yui anuncia tres
+nodos internacionales caídos. En la puerta, Aoi bromea con que su "gran
+discurso" fue derrotado y deja el paso tres para mañana. El teléfono de Ren
+marca **SINCRONIZACIÓN: 1,1 %**.
 
-**Siembra:** la promesa de avisar y la confesión que queda pendiente.
+**Siembra:** la promesa de avisar y la confesión que queda pendiente; la luz
+geométrica sobre la Luna (jueves) y la **ALERTA GLOBAL** del viernes
+(interferencias simultáneas en redes satelitales; tres nodos internacionales).
 
 ### 6. Señales Sobre la Luna
 

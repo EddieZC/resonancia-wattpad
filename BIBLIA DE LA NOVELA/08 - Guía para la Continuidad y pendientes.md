@@ -333,6 +333,21 @@ anticipados (reaccionar antes de ver caer un vaso); “no es una aplicación… 
 una prueba”.
 Resolver: Arco 6, capítulo 43 (100 %).
 
+Capítulo 5
+La promesa de avisar: Aoi le pide a Ren que no desaparezca sonriendo y él se
+lo promete. La confesión de Aoi queda pendiente: Ren solo sabe que iba a decir
+algo importante; el contenido sigue oculto. Resolver: el cap. 7 mantiene la
+duda; Arco 9, capítulo 76 (La Confesión de Aoi). La promesa enlaza con el
+cap. 7-8.
+La luz geométrica sobre la Luna (jueves noche): se sostiene tres segundos; la
+ventana de Ren está entreabierta y Takumi ordena "Cierra la ventana." Enlaza
+con los pulsos del cap. 6 y la luz geométrica del cap. 7.
+La ALERTA GLOBAL del viernes: "Interferencias simultáneas en redes
+satelitales. Mantengan la calma."; se caen tres nodos internacionales a la vez
+(la TV de Takumi se corta, vibra el celular de Aoi y la tablet de Yui se
+enciende sola). Encaja con el bucle de noticias del viernes (cap. 6), los
+cortes del cap. 8 y el anuncio del cap. 9.
+
 Capítulo 7
 En el festival, Aoi conserva el llavero de gato y Ren la estrella; promesa de
 una salida a solas antes de que termine el verano. El 1,7 % no aparece todavía.
@@ -673,6 +688,43 @@ Decisiones registradas:
 6. **Documentación.** "La tabla que parpadea" pertenece al cap. 6, no al cap. 4;
    se retiró de la siembra del cap. 4 en la ficha 04 y en `06` (queda solo en la
    entrada del cap. 6).
+
+### Corrección del capítulo 5 aprobada por el autor — 22/12/2026
+
+El autor aprobó la prosa corregida del capítulo 5 (1.858 palabras; QA: 0
+bloques duplicados, 0 problemas de formato; Arco 1: 15.397 palabras).
+Decisiones registradas (no son cambios de trama):
+
+1. **Confesión sin nombrar.** Aoi ya no dice "confesión" en voz alta: en la
+   puerta dice "mi gran discurso fue derrotado por infraestructura global". El
+   contenido de la confesión sigue oculto y Ren se queda sin confirmación.
+2. **Estructura de escenas.** Ocho escenas con siete separadores `***`; se
+   eliminó el separador entre la caminata y la cancha (misma escena continua).
+3. **Luz geométrica del jueves noche con reacción.** La luz se sostiene tres
+   segundos; la ventana está entreabierta, Takumi ordena "Cierra la ventana."
+   y Ren la cierra. Desaparece "ventana vacía".
+4. **Coherencias de continuidad.** "La fila de Ren seguía sin clasificación"
+   (antes "seguía vacía"), coherente con los caps. 4 y 6; Aoi entra a casa de
+   Ren por la ventana, sin tocar la puerta (canon de la ventana/repisa); Aoi
+   seca el vaso y Ren lava ("Aoi dejó el vaso que estaba secando."); la caja
+   de cartón queda pagada visualmente en la escena del comedor.
+5. **Tarde del viernes dramatizada.** Tres interrupciones concretas (el té de
+   Miyako, el celular con los resultados de la abuela y el lápiz con el grito
+   de Yui) y el beat de Yui ante la mudanza ("Que no nos vayamos").
+6. **Alerta global con puesta en escena propia.** Se corta la TV de Takumi,
+   vibra el celular de Aoi y la tablet de Yui se enciende sola; Miyako aparece
+   en la puerta de la cocina con el delantal. Se conserva el mensaje
+   "Interferencias simultáneas en redes satelitales. Mantengan la calma." y
+   los tres nodos internacionales; no calca la alerta del cap. 8.
+7. **Hilo de la abuela.** Las pruebas se adelantan el viernes y la madre "se
+   quedó con ella para más pruebas" (puente con el hospital del cap. 6); sin
+   la fórmula "siempre dice eso".
+8. **Prosa.** "Como si…" reducido a 2 usos; "Nadie se rió" sin repetir; cuatro
+   líneas explicativas eliminadas; sujeto aclarado en el cierre; eco
+   "—Mañana —dijo—. Paso tres."; "Se busca dignidad de Ren" con mayúscula
+   inicial (como en el cap. 9) e imagen concreta (letra torcida, cara dibujada
+   con rotulador); geografía comedor/sala/cocina unificada; "casa de los
+   Aizaki"; contexto mínimo para la tabla I.R.; "Cenaron los bentos".
 
 ### Cerradas en revisiones anteriores
 
