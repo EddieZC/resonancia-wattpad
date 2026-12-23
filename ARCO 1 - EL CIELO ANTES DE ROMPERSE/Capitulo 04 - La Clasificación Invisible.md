@@ -6,11 +6,7 @@
 
 ---
 
-No abrió con gritos ni peleas.
-
-Abrió con una notificación.
-
-**03:07 a.m.**
+**3:07 a.m.**
 
 **"Tu perfil ha sido actualizado."**
 
@@ -94,9 +90,7 @@ Tomó la taza con ambas manos.
 
 El calor empezó a devolverle algo de tranquilidad.
 
-—No tienes que contarme ahora.
-
-—Pero no te acostumbres a cargar las cosas tú solo.
+—No tienes que contarme ahora —añadió Miyako, sin prisa—. Pero no te acostumbres a hacerlo todo sin nadie cerca. Aquí siempre vas a encontrar una taza caliente.
 
 Ren asintió lentamente.
 
@@ -114,7 +108,7 @@ Ren miró la pantalla.
 
 Se vio a sí mismo, inmóvil, con la mano abierta. El chico de primer año temblaba detrás de él. Los tres agresores se alejaban sin mirar atrás.
 
-La cámara temblaba. En un momento se veía el suelo.
+La toma aguantaba fija y de frente; apenas se ladeó un instante hacia el suelo y volvió a su sitio.
 
 —No es tan grave —dijo Ren.
 
@@ -246,9 +240,7 @@ No le salió.
 
 Aoi negó con la cabeza.
 
-—Si tú dices que algo fue raro…
-
-—Entonces fue raro de verdad.
+—Si tú dices que algo fue raro… entonces fue raro de verdad.
 
 Aoi no le pidió pruebas. Ren bajó la vista, incómodo con la confianza que ella depositaba en él.
 
@@ -260,7 +252,7 @@ Ren agradeció que empezara la clase.
 
 ***
 
-Por la tarde, Yui había convertido el comedor en un auténtico centro de operaciones.
+Por la tarde, Yui había convertido la cocina-comedor en un auténtico centro de operaciones.
 
 Había cables.
 
@@ -294,13 +286,15 @@ Ren soltó una risa.
 
 —¿Otra vez?
 
-—Otra vez —respondió Yui—. Los registros suman cuarenta y siete, no tres.
+—Otra vez —respondió Yui—. Los registros suman cuarenta y siete pulsos, no tres señales sueltas.
 
 Miyako dejó una bandeja con té.
 
 —Eso sí me preocupa.
 
-—Reporte dos —continuó Yui—. Revisé capturas de usuarios: algunas aplicaciones piden biometría, ritmo cardíaco, micrófono, patrones de sueño y actividad física. No sé a cuántas personas les pasa.
+—Reporte dos —continuó Yui—. Revisé capturas de los últimos tres días: algunas aplicaciones piden biometría, ritmo cardíaco, micrófono, patrones de sueño y actividad física.
+
+—¿Patrones de sueño? —Ren miró a su hermana—. Eso no es un juego.
 
 —Reporte tres —dijo Yui—. En los foros de estrategia empezó a aparecer una palabra nueva: "Sincronización". La repiten junto a porcentajes, pero nadie explica qué mide.
 
@@ -392,25 +386,25 @@ Y entonces vio su propio video.
 
 Alguien lo había compartido en el hilo.
 
-Debajo, un usuario anónimo había escrito:
+Debajo, un usuario había escrito:
 
-> **Usuario anónimo:** _Este es el que no se movió._
+> **bruno_ds:** _Este es el que no se movió._
 
 Ren sintió que el estómago se le cerraba.
 
-Un usuario escribió:
+Más abajo, otro escribió:
 
-> **Usuario anónimo:** _No busquen una aplicación._
+> **lola_nocturna:** _No busquen una aplicación._
 
-Otro respondió:
+Y alguien respondió:
 
-> **Usuario anónimo:** _Entonces, ¿qué es?_
+> **kenji_88:** _Entonces, ¿qué es?_
 
 La respuesta apareció unos segundos después.
 
-> **Usuario anónimo:** _No es una aplicación._
+> **lola_nocturna:** _No es una aplicación._
 
-> **Usuario anónimo:** _Es una prueba._
+> **lola_nocturna:** _Es una prueba._
 
 Ren siguió leyendo.
 
@@ -418,7 +412,7 @@ El último comentario del hilo acababa de publicarse.
 
 El nombre del usuario era una combinación absurda de números y letras.
 
-> **Usuario anónimo:** _Si ya pasaste el 1 %, ya es demasiado tarde._
+> **X0R9Q4:** _Si ya pasaste el 1 %, ya es demasiado tarde._
 
 Ren frunció el ceño.
 
@@ -434,7 +428,7 @@ Había desaparecido.
 
 La cuenta del usuario ya no existía.
 
-Ren cerró lentamente la laptop.
+Ren apagó lentamente la pantalla y dejó la tapa abierta.
 
 En la pantalla negra quedó reflejado su rostro.
 
@@ -476,7 +470,7 @@ Llegó un último mensaje.
 
 **Aoi:** _No te lo guardes._
 
-Ren miró una vez más la laptop apagada.
+Ren miró una vez más la laptop.
 
 **Ren:** _Te lo diré._
 

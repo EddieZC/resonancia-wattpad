@@ -326,7 +326,11 @@ Resolver: el video viral en el capítulo 4 del Arco 1 ("El humano que no pelea")
 
 Capítulo 4
 La tabla I.R.; el registro preliminar 0,9 % aparece en la laptop de Ren sin que
-él lo vea; “si ya pasaste el 1 %...”.
+él lo vea; “si ya pasaste el 1 %...”. La versión viral del video es la toma de
+la ventana (estable y de frente). Pistas globales del foro: despertares a las
+3:07 a.m., teléfonos que activan la cámara sin que nadie los toque y reflejos
+anticipados (reaccionar antes de ver caer un vaso); “no es una aplicación… es
+una prueba”.
 Resolver: Arco 6, capítulo 43 (100 %).
 
 Capítulo 7
@@ -642,6 +646,33 @@ Decisiones registradas:
    gimnasio" / "el pasaje" en lugar de "callejón", para no confundir con el
    callejón del accidente (cap. 1). El cap. 4 sigue usando "el video del
    callejón" como denominación coloquial.
+
+### Corrección del capítulo 4 aprobada por el autor — 22/12/2026
+
+El autor aprobó la prosa corregida del capítulo 4 (1.595 palabras; QA: 0
+bloques duplicados, 0 problemas de formato; Arco 1: 15.017 palabras).
+Decisiones registradas:
+
+1. **El video viral es la toma de la ventana.** La descripción corresponde a la
+   toma de la ventana (estable, de frente, con una inclinación breve): "La toma
+   aguantaba fija y de frente; apenas se ladeó un instante hacia el suelo y
+   volvió a su sitio."
+2. **Laptop con la pantalla apagada y la tapa abierta.** "Ren apagó lentamente
+   la pantalla y dejó la tapa abierta.", para que el reflejo y el encendido
+   final sean coherentes.
+3. **Hora sin cero inicial.** Se escribe "3:07 a.m.", unificada con el Arco 1.
+4. **Foro.** Etiquetas distintas por usuario (`bruno_ds`, `lola_nocturna`,
+   `kenji_88`) y el último comentario con el identificador `X0R9Q4`.
+5. **Ajustes de prosa aprobados.** Apertura directa en "**3:07 a.m.**" más la
+   notificación (sin la fórmula "No abrió con gritos ni peleas…"); réplica de
+   Miyako variada (sin el eco literal "cargar las cosas tú solo"); réplicas de
+   Aoi unidas en un párrafo; "cocina-comedor"; reportes de Yui con "cuarenta y
+   siete pulsos, no tres señales sueltas", "capturas de los últimos tres días"
+   y la reacción de Ren ("—¿Patrones de sueño? —Ren miró a su hermana—. Eso no
+   es un juego.").
+6. **Documentación.** "La tabla que parpadea" pertenece al cap. 6, no al cap. 4;
+   se retiró de la siembra del cap. 4 en la ficha 04 y en `06` (queda solo en la
+   entrada del cap. 6).
 
 ### Cerradas en revisiones anteriores
 

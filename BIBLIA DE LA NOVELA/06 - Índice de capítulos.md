@@ -94,14 +94,19 @@ versión viral en el cap. 4 es la de la ventana).
 del sistema.
 
 **Resumen:** A las 3:07 a.m., el teléfono de Ren muestra “Tu perfil ha sido
-actualizado”. El video del callejón circula como “El humano que no pelea”. En la
-tabla I.R., todos tienen clasificación menos él: **AIZAKI, REN — SIN
-CLASIFICAR**. Yui investiga los pulsos lunares y Takumi advierte que no acepten
-permisos extraños. En un foro aparece la frase “Si ya pasaste el 1 %, ya es
-demasiado tarde”. Esa noche, la laptop muestra **PERFIL REGISTRADO —
+actualizado”. El video del callejón circula como “El humano que no pelea”; la
+versión viral es la toma de la ventana, estable y de frente. En la tabla I.R.,
+todos tienen clasificación menos él: **AIZAKI, REN — SIN CLASIFICAR**. Yui
+investiga los pulsos lunares y Takumi advierte que no acepten permisos extraños.
+En un foro aparecen testimonios globales de varios países: despertares a las
+3:07 a.m., teléfonos que activan la cámara solos y reflejos anticipados;
+`lola_nocturna` sostiene que “no es una aplicación… es una prueba”. El último
+comentario, de `X0R9Q4`, dice “Si ya pasaste el 1 %, ya es demasiado tarde” y
+desaparece con su cuenta. Esa noche, la laptop muestra **PERFIL REGISTRADO —
 SINCRONIZACIÓN: 0,9 %**.
 
-**Siembra:** el 1 %, la sincronización y la tabla que parpadea.
+**Siembra:** el 1 %, la sincronización y las pistas globales del foro (3:07
+a.m., cámaras activadas, reflejos anticipados).
 
 ### 5. Lo Que Nunca Pudimos Decir
 

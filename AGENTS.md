@@ -102,11 +102,16 @@ reabrir sin registrar el motivo.
 
 - Biblia completa (00–09). El índice `06` es la versión vigente y limpia de los
   arcos 1–3 (24 capítulos escritos).
-- Capítulos 1, 2 y 3 reescritos y ajustados. Cap. 1: 2.204 palabras (revisión
+- Capítulos 1, 2, 3 y 4 reescritos y ajustados. Cap. 1: 2.204 palabras (revisión
   aprobada el 15/12/2026; ver `08` §8); cap. 2: 2.194 (revisión aprobada el
   16/12/2026; ver ficha 02 y `08` §6); cap. 3: 1.756 (revisión de contenido
   aprobada el 22/12/2026; ver ficha 03 y `08` §8: pelea con lectura de patrones,
-  dos grabaciones del video, sin adelantar infancia ni accidente). Correcciones de
+  dos grabaciones del video, sin adelantar infancia ni accidente); cap. 4: 1.595
+  (revisión aprobada el 22/12/2026; ver ficha 04 y `08` §8: descripción del
+  video viral como toma de la ventana, laptop con pantalla apagada y tapa
+  abierta, hora 3:07 a.m. sin cero inicial, apertura directa, foro con etiquetas
+  distintas y `X0R9Q4`, y «la tabla que parpadea» retirada de la siembra del
+  cap. 4). Correcciones de
   continuidad: Aoi despierta a Ren y Mika se suma al
   trayecto, examen anunciado, 31 minutos, escena del profesor desde ambos POV,
   horas unificadas (clases hasta las 4:30 p.m., luna a las 7:40 p.m.), visita
