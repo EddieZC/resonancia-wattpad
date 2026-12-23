@@ -155,14 +155,20 @@ teléfono de Ren marca **SINCRONIZACIÓN: 1,4 %**, que él no ve.
 Ren y Aoi.
 
 **Resumen:** Miyako declara un domingo de “normalidad obligatoria”. La familia
-desayuna, juega y va al parque. Ren le dice a Aoi que no quiere irse. Por la
-noche van al festival de verano; entre fuegos artificiales, Aoi le pide una
-salida a solas antes de que termine el verano. Ren lo promete. Aoi conserva el
-llavero de gato y Ren la estrella. Una luz geométrica aparece sobre el cielo y
-desaparece entre el humo.
+desayuna, juega y va al parque; nadie menciona la tabla I.R. ni el video en toda
+la mañana. Ren le dice a Aoi que no quiere irse. El festival de verano reconoce
+la crisis (menos puestos que otros años, el barrio fingiendo una noche normal);
+Yui queda con compañeras del colegio y Miyako y Takumi se quedan en casa. En el
+puente, antes de los fuegos artificiales, Aoi le pide una salida de verdad a
+solas antes de que termine el verano y Ren lo promete; Aoi le exige que no
+vuelva a mentirle para tranquilizarla. Los llaveros se ganan en el puesto de los
+aros: Aoi conserva el de gato y Ren la estrella. Durante los fuegos aparece una
+luz geométrica, igual que la del jueves sobre la Luna (cap. 5); solo la ve Ren y
+el humo la oculta. Al cierre Ren ya no la ve, pero “no era lo mismo que no
+estuviera”: Aoi siente que algo seguía ahí arriba.
 
 **Siembra:** el llavero de estrella, la promesa y la luz que no es un fuego
-artificial.
+artificial (eco de la luz del jueves, cap. 5).
 
 ### 8. Algo Se Está Acercando
 

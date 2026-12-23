@@ -361,7 +361,12 @@ Enlaza con los caps. 7-8.
 
 Capítulo 7
 En el festival, Aoi conserva el llavero de gato y Ren la estrella; promesa de
-una salida a solas antes de que termine el verano. El 1,7 % no aparece todavía.
+una salida a solas antes de que termine el verano. Aoi exige "no vuelvas a
+mentirme para tranquilizarme." La luz geométrica solo la ve Ren; Aoi no llega a
+verla y depende de su palabra ("¿La viste de verdad?" / "Sí."). Ren vincula la
+luz con la del jueves sobre la Luna (cap. 5): "Esta no se apagó." Al cierre
+Ren ya no la ve, pero "no era lo mismo que no estuviera." El 1,7 % no aparece
+todavía.
 Resolver: Arco 9, capítulo 80; Arco 10, capítulo 88.
 
 Capítulo 8
@@ -770,6 +775,44 @@ la novela: 53.958). Decisiones registradas (no hay cambios de canon congelado):
    medianoche del sábado" (Día 6).
 8. **Apertura.** Se quitó el párrafo-resumen ("bucle de noticias repetidas…");
    la apertura ya no menciona el bucle del viernes.
+
+### Corrección del capítulo 7 aprobada por el autor — 23/12/2026
+
+El autor aprobó la prosa corregida del capítulo 7 (1.728 palabras; QA: 0
+bloques duplicados, 0 problemas de formato; Arco 1: 16.010 palabras; total de
+la novela: 54.268). Decisiones registradas (no hay cambios de canon congelado:
+llaveros Aoi/gato y Ren/estrella; sin porcentajes; el 1,7 % sigue siendo del
+cap. 8; sin revelaciones nuevas):
+
+1. **Frase duplicada eliminada.** El niño que agradece y se va corriendo ya no
+   repite la acción; en su lugar, gesto de Aoi: lo sigue con la vista y "No
+   dijo nada al principio."
+2. **Cierre reordenado.** "—No la pierdas." / "—No pensaba hacerlo." y el
+   chiste del borrador de literatura van antes del puente; el capítulo cierra
+   con la resaca de la luz: "—¿Sigue ahí?" / "—No la veo." / "No era lo mismo
+   que no estuviera.", el llavero de gato en el bolso sin cerrar del todo y
+   "algo seguía ahí arriba… todo el camino de vuelta".
+3. **Estructura de escenas.** La noche del festival queda en 5 escenas con 4
+   separadores `***` (antes 9 escenas con 8).
+4. **El festival reconoce la crisis.** Menos puestos que otros años, música
+   más alta de lo necesario y "el barrio entero parecía haber decidido fingir
+   una noche normal"; Aoi mira el cielo antes de hablar en el puente.
+5. **Puestos.** Solo dos duelos verbales (tiro al blanco y takoyaki); la
+   máscara queda en beat callado; los llaveros se ganan "en el puesto de al
+   lado, el de los aros".
+6. **Apertura y familia.** Apertura fusionada ("El domingo a las ocho de la
+   mañana…"); "Nadie mencionó la tabla I.R. en toda la mañana. Ni el video.";
+   "Tres héroes del juego…"; Yui queda con compañeras del colegio y Miyako y
+   Takumi se quedan en casa.
+7. **Eco de la luz del jueves (cap. 5).** "Ya había visto algo parecido una
+   vez. El jueves, sobre la Luna, tres segundos antes de que su padre le
+   dijera que cerrara la ventana. / Esta no se apagó."
+8. **Raccord puente/fuegos.** Suben al puente antes de que empiecen los
+   fuegos; la multitud queda atrás salvo unos cuantos; cohetes rezagados al
+   cierre.
+9. **Solo Ren ve la luz.** Confirmado en el texto: Aoi no llega a verla y
+   depende de la palabra de Ren ("¿La viste de verdad?" / "Sí."); Aoi le exige
+   "no vuelvas a mentirme para tranquilizarme."
 
 ### Cerradas en revisiones anteriores
 

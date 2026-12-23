@@ -6,9 +6,9 @@
 
 ---
 
-El domingo por la mañana, Miyako declaró "día de normalidad obligatoria" y nadie se atrevió a discutirle.
+El domingo a las ocho de la mañana, Miyako declaró "día de normalidad obligatoria" con delantal, espátula en mano y una autoridad que ni los gobiernos del mundo estaban teniendo esa semana.
 
-Lo anunció a las ocho de la mañana, con delantal, espátula en mano y una autoridad que ni los gobiernos del mundo estaban teniendo esa semana.
+Nadie se atrevió a discutirle.
 
 —Si el mundo insiste en ponerse raro, nosotros insistimos en desayunar bien.
 
@@ -54,8 +54,6 @@ Aoi se puso roja.
 
 Ren fingió no verlo, porque a veces su instinto de supervivencia sí funcionaba.
 
-***
-
 Terminaron en la sala jugando cooperativo.
 
 Yui gritaba órdenes como comandante de escuadrón.
@@ -78,7 +76,7 @@ Aoi se reía tanto que falló un salto sencillo y perdió una vida.
 
 Miyako narraba desde el sofá como si estuviera viendo un drama histórico.
 
-—Cinco personajes del juego contra el destino, pero uno no sabe distinguir izquierda de derecha.
+—Tres héroes del juego contra el destino, pero uno no sabe distinguir izquierda de derecha.
 
 —Soy tu hijo —protestó Ren.
 
@@ -104,7 +102,7 @@ Takumi lo pensó un segundo.
 
 La risa llenó la sala. Ren bajó la mirada al control, sonriendo todavía.
 
-Nadie mencionó la tabla I.R. en todo el día. Ni el video. Ni las noticias.
+Nadie mencionó la tabla I.R. en toda la mañana. Ni el video.
 
 ***
 
@@ -182,6 +180,10 @@ Porque esa noche era el festival.
 
 El domingo por la noche, el festival de verano empezó con faroles rojos, humo de parrillas y una canción vieja sonando en altavoces saturados.
 
+Había menos puestos que otros años. La música sonaba más alta de lo necesario. Aun así, el barrio entero parecía haber decidido fingir una noche normal.
+
+Yui había quedado con compañeras del colegio; Miyako y Takumi se habían quedado en casa.
+
 Ren llegó cinco minutos antes.
 
 Aoi ya lo esperaba.
@@ -218,8 +220,6 @@ Ren sonrió.
 
 —Anótalo. No se repetirá.
 
-***
-
 Recorrieron los puestos como cuando eran niños, pero ya no eran niños.
 
 Eso era lo raro.
@@ -234,7 +234,7 @@ Perdieron en tiro al blanco.
 
 —Arreglado emocionalmente.
 
-Ganaron un llavero de estrella y uno de gato furioso.
+En el puesto de al lado, el de los aros, ganaron un llavero de estrella y uno de gato furioso.
 
 Ren quiso darle el gato a Aoi.
 
@@ -244,9 +244,7 @@ Aoi se lo arrebató.
 
 —Perfecto. Entonces tú te quedas la estrella, para ver si aprendes a brillar un poco.
 
-—Eso fue cursi.
-
-—Fue agresión poética.
+Ren enganchó la estrella al cierre de la mochila. Una familia pasó a su lado con un niño dormido a hombros de su padre, y Aoi miró al niño y cerró los dedos alrededor del gato un segundo de más.
 
 Después discutieron por el último takoyaki.
 
@@ -258,11 +256,7 @@ Después discutieron por el último takoyaki.
 
 —Ya redacté el caso.
 
-Risas fáciles.
-
-Tensión difícil.
-
-***
+Aoi se rió. La risa le salió un poco tarde.
 
 Pasaron frente a un puesto de máscaras. Aoi tomó una de zorro y se la puso frente al rostro.
 
@@ -270,17 +264,13 @@ Pasaron frente a un puesto de máscaras. Aoi tomó una de zorro y se la puso fre
 
 —Menos aterradora que tu cara normal.
 
-Aoi le golpeó el brazo con el abanico.
+Aoi le golpeó el brazo con el abanico. Ren se frotó el sitio del golpe y no contestó.
 
-—Violencia injustificada —dijo Ren.
-
-—Justificadísima.
+Aoi dejó la máscara otra vez sobre el mostrador, sin mirar a Ren.
 
 Un niño pequeño tropezó cerca de ellos y Ren lo sostuvo antes de que cayera al suelo. El niño le dio las gracias y siguió corriendo.
 
-El niño se fue corriendo después de agradecer.
-
-Aoi no dijo nada al principio.
+Aoi lo siguió con la vista hasta que se perdió entre la gente. No dijo nada al principio.
 
 Luego murmuró:
 
@@ -296,13 +286,27 @@ Ren miró hacia los faroles.
 
 Aoi lo observó un instante y no insistió.
 
+Cuando dejaron atrás el puesto de máscaras, Aoi señaló la estrella colgada de la mochila de Ren.
+
+—No la pierdas.
+
+—No pensaba hacerlo.
+
+—Eso dijiste de mi borrador de literatura en tercero.
+
+—Fue una tragedia nacional.
+
+—Fue tu culpa.
+
+Volvieron a reír. Los faroles del festival fueron quedando atrás mientras caminaban hacia el puente.
+
 ***
 
-Subieron al puente del río cuando empezaron los fuegos artificiales.
+Subieron al puente del río antes de que empezaran los fuegos artificiales.
 
-La multitud quedó atrás. El agua llevaba reflejos de luz como fragmentos de vidrio de colores.
+La multitud del festival quedó atrás, salvo unos cuantos que también habían ido a ver el espectáculo. El agua llevaba reflejos de luz como fragmentos de vidrio de colores.
 
-Aoi apoyó las manos en la baranda.
+Aoi apoyó las manos en la baranda. Miró el cielo antes de hablar.
 
 —Ren.
 
@@ -336,8 +340,6 @@ Ren quiso preguntarle qué quería decirle realmente. Lo tuvo en la punta de la 
 
 Pero Aoi sonreía de una forma tan frágil que le dio miedo romper el momento.
 
-***
-
 El primer fuego artificial estalló sobre sus cabezas.
 
 La gente aplaudió.
@@ -347,6 +349,10 @@ Ren también levantó la vista.
 Y la vio.
 
 Una luz fría, inmóvil, muy por encima de los fuegos. Geométrica. Antinatural.
+
+Ya había visto algo parecido una vez. El jueves, sobre la Luna, tres segundos antes de que su padre le dijera que cerrara la ventana.
+
+Esta no se apagó.
 
 Aoi notó su cambio de expresión.
 
@@ -378,18 +384,28 @@ El último fuego artificial dibujó una línea blanca larga, casi como una griet
 
 Ambos se quedaron mirándola hasta que se deshizo en humo.
 
-Cuando bajaron del puente, Aoi guardó el llavero de gato en su bolso y señaló la estrella colgada de la mochila de Ren.
+El humo tardó en irse, arrastrado por el viento del río. Otro aplauso subió desde el puente, más flojo que el primero.
 
-—No la pierdas.
+Aoi seguía con el gato apretado en el puño. No aplaudía.
 
-—No pensaba hacerlo.
+—Ren.
 
-—Eso dijiste de mi borrador de literatura en tercero.
+—¿Sí?
 
-—Fue una tragedia nacional.
+—¿Sigue ahí? —preguntó ella, con la vista en el cielo.
 
-—Fue tu culpa.
+Ren levantó la vista. Algunos cohetes rezagados se abrían en racimos de chispas que se apagaban enseguida. En el hueco entre dos estallidos, el cielo se veía limpio. Demasiado limpio. Como si alguien hubiera borrado el punto exacto donde la luz había estado.
 
-Volvieron a reír. Los faroles del festival fueron quedando atrás mientras caminaban hacia la salida.
+—No la veo —dijo.
+
+No era lo mismo que no estuviera.
+
+Aoi asintió muy despacio.
+
+La gente empezó a bajar del puente. Ellos se quedaron un poco más, hasta que el aire se despejó del todo y la noche volvió a ser solo noche.
+
+Cuando por fin bajaron, Aoi guardó el llavero de gato en el bolso. No lo cerró del todo.
+
+Aun así, algo seguía ahí arriba. No sabía qué. Lo sintió todo el camino de vuelta.
 
 Continuará…

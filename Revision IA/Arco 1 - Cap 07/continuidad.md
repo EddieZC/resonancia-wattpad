@@ -1,0 +1,32 @@
+# Continuidad — Capítulo 07: El Día Más Normal del Mundo
+
+**Revisado:** `ARCO 1 - EL CIELO ANTES DE ROMPERSE/Capitulo 07 - El Día Más Normal del Mundo.md` (395 líneas)
+**Fuentes consultadas:** `BIBLIA DE LA NOVELA/08 - Guía para la Continuidad y pendientes.md` (§1, §2, §5, §6, §7, §8 D01–D08 y "Decisiones ya cerradas", §9.2), `04 - Mundo, Arena y Resonancia.md` (§Barrio, §EL PLANO DE LA ARENA, §NARRACIÓN Y FOCO, §PROTOCOLO DEL SISTEMA EN EL ARCO 1), `06 - Índice de capítulos.md` (entradas 5–9), `07 - Guía para generar capítulos con IA.md` (§FORMATO DEL TEXO, §DENSIDAD DE ESTILO), `09 - Lista de capítulos vigente.md` (Arco 1), fichas `05`, `06`, `07` y `08` de `Registro de Continuidad/`, y capítulos definitivos 5, 6 y 8 (con comprobaciones puntuales de llaveros en 15, 27, 31 y 32).
+
+## Veredicto
+- **Sin contradicciones de canon.** 0 bloqueantes, 0 graves, 0 medios, 1 menor (duplicado editorial, ajeno al canon). El capítulo respeta el canon congelado: llaveros, ausencia del 1,7 %, calendario (Día 7, domingo), conocimiento de los personajes, secretos y formato.
+
+## Hallazgos
+
+### 1. [MENOR] Frase duplicada por edición
+- **Fragmento del capítulo:** "Un niño pequeño tropezó cerca de ellos y Ren lo sostuvo antes de que cayera al suelo. El niño le dio las gracias y siguió corriendo." (línea 279) seguido de "El niño se fue corriendo después de agradecer." (línea 281).
+- **Hecho canónico / norma:** el proyecto exige QA sin duplicados (`08` §1 "Estado del formato": "0 problemas de formato y 0 bloques de diálogo duplicados según `Utilidades/auditar-duplicados.ps1`"; `07` §DENSIDAD DE ESTILO: "ningún capítulo puede repetir, literal, un intercambio…", y `AGENTS.md` "ejecutar el auditor antes de publicar").
+- **Fuente:** `BIBLIA DE LA NOVELA/08` §1 y `07` §DENSIDAD DE ESTILO.
+- **Por qué se señala:** no es una contradicción de canon, pero es un duplicado visible introducido al editar (la línea 281 repite el mismo contenido de 279 en otra redacción). No afecta a hechos ni a conocimiento de personajes.
+- **Corrección sugerida:** eliminar una de las dos frases (por ejemplo la 281, "El niño se fue corriendo después de agradecer."). No cambia el sentido de la escena. Verificar después el recuento de palabras con `Utilidades/contar-palabras.ps1`: `09` y la ficha 07 registran 1.418 palabras y el duplicado pudo añadirse después.
+
+## Observaciones de riesgo (no contradicciones)
+
+- **Luz geométrica del festival sin eco explícito del jueves (L349–369).** Ren ya vio una luz geométrica sobre la Luna el jueves (cap. 5, L201; `08` §6 "Capítulo 5") y es el personaje observador. En el cap. 7 dice "Hay algo arriba" y no la relaciona ni en pensamiento con lo del jueves. Es coherente con el canon (la luz del 7 enlaza con la del 5, `08` §6), pero quien recuerde el cap. 5 puede notar la ausencia de reconocimiento. Valorar, si el autor quiere, un eco mínimo (no obligatorio; no es contradicción).
+- **"Perdieron en tiro al blanco" → "Ganaron un llavero de estrella y uno de gato furioso" (L229–237).** No se indica en qué puesto ganaron los llaveros y la yuxtaposición puede leerse como que ganaron en el mismo puesto donde acababan de perder. No contradice el canon (los llaveros del festival, Aoi/gato y Ren/estrella, son los congelados en `08` §8 D07), pero conviene una mínima aclaración de lugar ("en el puesto de al lado…") si el autor lo considera.
+- **La familia desaparece de la noche del festival (L173–183 y 183–395).** La escena familiar de la cena y "Porque esa noche era el festival" preparan una salida de toda la casa, pero desde L183 solo aparecen Ren y Aoi, sin una línea que explique si Miyako, Takumi y Yui se quedaron en casa o iban por otro lado. No es contradicción; es un hueco de continuidad de escena que el lector puede preguntarse.
+- **"En el cielo no se veía ningún avión" (L115).** Funciona como detalle atmosférico de un mundo que se detiene, pero en el canon no hay cierre del espacio aéreo antes del lunes del cap. 8 ("emergencia nacional", L179). Si no se quiere sugerir una medida que no existe todavía, puede mantenerse como impresión; si se quiere sugerir, habría que sembrarlo en otro capítulo. No es contradicción.
+- **"Nadie mencionó la tabla I.R. en todo el día. Ni el video. Ni las noticias." (L107) frente a "Takumi seguía las noticias de reojo" (L177).** Ver las noticias no es mencionarlas; no hay contradicción, pero la proximidad de ambas frases puede hacer dudar al lector. Solo se anota.
+- **Ficha 07, "Información que conocen los personajes": "Ren y Aoi ven una luz que no identifican".** En el texto solo Ren la ve: Aoi mira tarde, cuando la luz ya no está (L361–369), y pregunta "¿La viste de verdad?". Aoi sabe de la luz porque Ren se lo cuenta. Prevalece el texto; si se actualiza la ficha, conviene precisar "Aoi no llega a verla; Ren se lo dice". No es contradicción de canon.
+
+## Verificaciones superadas
+- **Título, arco y encabezado:** `## ARCO 1 - EL CIELO ANTES DE ROMPERSE`, `## Capítulo 07 - El Día Más Normal del Mundo`, `---` tras el encabezado, 8 `***`, cierre `Continuará…`; coincide con `06`, `09` y la ficha 07; comillas rectas, formato de diálogo con raya y ausencia de porcentajes (correcto: no hay 1,7 % en el cap. 7; `08` §8 D08 y §9.2).
+- **Canon congelado de llaveros (D07):** Aoi toma el gato (L243–245, 367, 381) y Ren queda con la estrella colgada de la mochila (L245, 381); coherente con `08` §6/§8 y con los caps. 27, 31 y 32.
+- **Calendario y conocimiento:** Día 7 = domingo (`08` §9.2); Ren, Aoi, Yui, Takumi y Miyako no conocen ningún porcentaje; la duda de la confesión del cap. 5 se mantiene (L335–337), como pedía `08` §6 ("Capítulo 5"; "Capítulo 7"); se sostiene el hilo de la abuela mediante "Ningún mensaje" (L123); la mudanza sigue pendiente y la promesa de salida a solas coincide con `08` §4 y `06`.
+- **Secretos y nombres:** no se revela la naturaleza de la luz ni nada de la Arena, la Luna, Lyra, Daichi, el Vacío o el Observador; no se inventan nombres para la madre/abuela de Aoi, la civilización de Lyra ni el Último Observador; los títulos "Niebla Carmesí" y "Órbita de Sal" son productos ficticios del mundo y no colisionan con ningún nombre canónico.
+- **Mundo y estilo:** sin anillos/pisos ni "nivel" (no corresponde en este capítulo); narrador omnisciente con foco legible por escena; "Como si…" = 1 uso, dentro del techo de `07` §DENSIDAD DE ESTILO; no hay poder, Resonancia ni símbolo fuera de lugar (protocolo en registro pasivo, `04` §PROTOCOLO DEL SISTEMA EN EL ARCO 1).
