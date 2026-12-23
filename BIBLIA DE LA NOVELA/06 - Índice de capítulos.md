@@ -138,11 +138,14 @@ patrón.
 **Resumen:** El colegio ve la transmisión del Observatorio Internacional. Haru
 explica que los fenómenos pueden ser periódicos, pero estos pulsos no muestran
 deriva ni variación. Aoi teme por su abuela, que sigue en el hospital. Yui
-compara las coordenadas públicas de varios observatorios y calcula que el origen
-aparente queda detrás de la Luna. La tabla I.R. parpadea. El director suspende el
-resto de actividades del sábado; Takumi pide a Yui que no vaya al colegio esa
-semana. A medianoche, tres pulsos recorren la Luna y el teléfono de Ren marca
-**SINCRONIZACIÓN: 1,4 %**, que él no ve.
+cruza los pulsos confirmados por el Observatorio con los cuarenta y siete que
+contó el miércoles y, con las coordenadas que publicaron, calcula que el origen
+aparente queda detrás de la Luna; aclara que es una inferencia por coordenadas,
+no una foto. El campo de la clasificación de Ren en la tabla I.R. parpadea (su
+fila sigue "sin clasificación"). El director suspende el resto de actividades
+del sábado; Takumi ordena a Yui "La próxima semana no vayas al colegio." y
+repite "No vuelvas al colegio." A medianoche, tres pulsos recorren la Luna y el
+teléfono de Ren marca **SINCRONIZACIÓN: 1,4 %**, que él no ve.
 
 **Siembra:** la cuenta regresiva y “no quiero que llegue a cero”.
 

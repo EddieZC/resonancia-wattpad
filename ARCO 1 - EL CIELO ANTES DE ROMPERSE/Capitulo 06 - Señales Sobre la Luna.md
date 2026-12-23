@@ -8,15 +8,9 @@
 
 El sábado por la mañana, el laboratorio de ciencias olía a metal caliente y café recalentado.
 
-No era horario de clases, pero estaba lleno.
-
-El colegio había abierto el laboratorio para ver la transmisión en pantalla grande.
-
-La noche del viernes había sido un bucle de noticias repetidas. El video del callejón seguía circulando. La tabla I.R. seguía apareciendo en los teléfonos. Y la madre de Aoi seguía en el hospital con su abuela.
+No era horario de clases, pero el colegio había abierto el laboratorio para ver la transmisión en pantalla grande. Había profesores con la corbata suelta, alumnos con los celulares en alto, mochilas tiradas en el suelo y todos los ojos clavados en la imagen del Observatorio Internacional.
 
 Nadie había dormido bien.
-
-Profesores, alumnos, celulares en alto, mochilas tiradas en el suelo y ojos clavados en una transmisión en vivo del Observatorio Internacional.
 
 Ren y Aoi entraron juntos, empujados por la multitud.
 
@@ -40,17 +34,17 @@ Ren no apartó la mirada.
 
 —Ojalá.
 
-El profesor de ciencias, que siempre corregía a todos con entusiasmo cruel, no dijo nada.
+El profesor de ciencias, bolígrafo rojo en mano, abrió la boca para corregirle un dato a la astrofísica. Después la cerró.
 
 Eso asustó más que la transmisión.
 
-Haru estaba dos filas más adelante, con la libreta apretada contra el pecho y los ojos fijos en la pantalla.
+Haru estaba dos filas más adelante, con la libreta apretada entre las manos y los ojos fijos en la pantalla.
 
 —La repetición sola no los vuelve artificiales —murmuró.
 
 —¿Cómo lo sabes? —preguntó Aoi.
 
-—Los fenómenos naturales también pueden ser periódicos —murmuró—. Lo extraño es que estos no muestran deriva: la forma y el intervalo se repiten sin variación.
+—Los fenómenos naturales también pueden ser periódicos —dijo, pasando una página de la libreta—. Lo extraño es que estos no muestran deriva: la forma y el intervalo no varían.
 
 Ren miró la gráfica. Los picos tenían la misma forma, el mismo espacio entre sí.
 
@@ -58,17 +52,17 @@ Como una firma.
 
 —¿Y eso qué significa?
 
-Haru tardó en responder.
+Haru hojeó la libreta hasta una página llena de números y la cerró otra vez.
 
 —Mi hipótesis es que alguien está contando.
 
-Ren miró su teléfono. La tabla I.R. había vuelto a aparecer. En la última fila, su nombre seguía sin clasificación.
+Ren bajó la vista a su teléfono. La pestaña de la tabla I.R. seguía abierta desde la noche anterior. Su nombre aparecía al final, con el campo de la clasificación vacío. Mientras lo miraba, el borde de ese campo parpadeó. Se apagó. Volvió a encenderse.
 
 ***
 
 El director canceló el resto de las actividades por "razones de seguridad y calma institucional".
 
-Nadie se calmó.
+La medida no calmó a nadie.
 
 En el patio, grupos enteros debatían teorías.
 
@@ -86,9 +80,9 @@ Ren y Aoi se sentaron en la grada más alta, lejos del ruido.
 
 Abajo, alguien reproducía el video del callejón en un teléfono. Ren fingió no verlo.
 
-Aoi abrazó su mochila contra el pecho.
+Aoi abrazó su mochila contra las piernas.
 
-—¿Te das cuenta? Hace una semana me preocupaba por un examen.
+—¿Te das cuenta? El lunes me preocupaba por un examen.
 
 —Y ahora te preocupa el universo.
 
@@ -100,13 +94,13 @@ Aoi lo miró de lado.
 
 —¿Estás asustado?
 
-Ren tardó en responder.
+Ren apretó la mandíbula.
 
 —Sí.
 
 Ren rara vez admitía que tenía miedo.
 
-No intentó burlarse. No intentó hacerlo sentir mejor con una frase torpe.
+Aoi no se burló. No intentó hacerlo sentir mejor con una frase torpe.
 
 Solo apoyó su hombro contra el de él.
 
@@ -122,7 +116,7 @@ El patio seguía lleno de voces, pero entre ellos el silencio se volvió algo s�
 
 —Me lo dicen seguido.
 
-Aoi sonrió sin ganas y volvió la vista al cielo.
+Aoi apenas sonrió y volvió la vista al cielo.
 
 —Mi mamá no ha escrito —dijo de pronto.
 
@@ -134,23 +128,23 @@ Ren la miró.
 
 —¿Quieres ir?
 
-—No me dejan. —Aoi apretó la mochila—. Dicen que no es nada. Siempre dicen eso.
+—No me dejan. —Aoi apretó las correas entre los dedos—. Dicen que no es nada. Ya lo he oído otras veces.
 
 Ren no supo qué responder.
 
-Aoi volvió a apoyarse contra su hombro.
+Aoi tamborileó con los dedos sobre la rodilla, sin ritmo.
 
 —¿Crees que sea el fin? —preguntó.
 
-Ren miró el patio, los estudiantes, las mochilas tiradas, el mundo que seguía funcionando por inercia.
+Ren miró el patio, los estudiantes, las mochilas por el suelo, el mundo que funcionaba por inercia.
 
-—No lo sé.
+—Espero que no.
 
 —Eso no me ayuda.
 
-—Ya lo sé.
+—No era un consejo.
 
-Aoi soltó una risa sin ganas.
+Aoi soltó una risa corta, más aire que sonido.
 
 —Al menos eres honesto.
 
@@ -198,7 +192,7 @@ Yui miró a Ren.
 
 —Acepto mis victorias donde caigan.
 
-Miyako sonrió apenas, agradecida de que alguien todavía pudiera bromear.
+Miyako dejó escapar una sonrisa, agradecida de que alguien todavía pudiera bromear.
 
 Takumi, en cambio, no sonrió.
 
@@ -210,7 +204,7 @@ Se quedó mirando la ventana, con la taza inmóvil en la mano.
 
 —¿Tú crees que sea algo malo?
 
-Takumi tardó en responder.
+Takumi dejó la taza sobre la mesa, sin hacer ruido.
 
 —Creo que todavía no sabemos qué es.
 
@@ -226,17 +220,27 @@ Yui giró la tablet hacia ellos.
 
 Takumi la miró.
 
-—Las coordenadas públicas de varios observatorios sitúan el origen aparente detrás de la Luna. Las comparé en la tablet; no es una imagen directa.
+—Los pulsos que confirmó el Observatorio encajan con los cuarenta y siete que conté el miércoles —dijo Yui—. Mismo intervalo, misma forma.
 
-Nadie habló.
+Nadie la interrumpió. Yui se mordió una uña y continuó.
+
+—Si junto eso con las coordenadas que publicaron, el origen aparente queda detrás de la Luna.
+
+La cocina se quedó callada.
 
 —¿Detrás? —repitió Miyako.
 
-—Eso dice el cálculo —aclaró Yui—. No sabemos qué hay allí.
+—Es una inferencia por coordenadas, no una foto —aclaró Yui—. No sabemos qué hay allí.
 
-Yui bajó la voz.
+Miyako tenía las manos abiertas sobre el mantel. Las dejó ahí, hundidas contra la mesa.
 
-—Y hay otra cosa. La tabla I.R. cambió.
+—¿Y eso qué significa para nosotros? —preguntó.
+
+—Que no lo vemos —dijo Takumi.
+
+Ren miró a su padre. Takumi no le devolvió la mirada: tenía los ojos en la ventana de la cocina, donde el cielo gris empezaba a volverse morado.
+
+—Y hay otra cosa —dijo Yui, más baja—. La tabla I.R. cambió.
 
 Ren se tensó.
 
@@ -244,19 +248,39 @@ Ren se tensó.
 
 —Tu clasificación sigue sin asignarse. —Yui miró la pantalla—. Pero el campo ahora parpadea.
 
-Takumi cerró los ojos un segundo.
+Ren ya lo había visto en el laboratorio, en la pestaña que no había cerrado. No dijo nada.
 
-—Esta semana no vayas al colegio.
+Takumi cerró los ojos un instante.
 
-—Papá…
+—La próxima semana no vayas al colegio.
 
-—Esta semana no vayas.
+—Papá… —empezó Yui.
+
+—No vuelvas al colegio.
 
 Yui asintió sin discutir.
 
+—Genial —dijo—. Vacaciones anticipadas.
+
+La broma le salió sin filo. Ren la miró: Yui apretaba el borde de la tablet con los dedos y tenía la vista fija en un punto del mantel donde no había nada.
+
+—¿Yui?
+
+—Estoy bien.
+
+—No he preguntado.
+
+—Ya. —Apretó los labios, y la sonrisa le salió torcida—. Es solo que papá no repite las órdenes. Normalmente le basta con una.
+
+Lo dijo con la voz más quieta que Ren le había oído jamás.
+
+Ren volvió a mirar a su padre. Esta vez fue Takumi quien sostuvo la mirada, un segundo, y quien apartó los ojos primero.
+
+Miyako no dijo nada. Se levantó y apoyó la mano en la espalda de Yui. No la quitó.
+
 ***
 
-A medianoche, Ren recibió un mensaje de Aoi.
+A medianoche del sábado, Ren recibió un mensaje de Aoi.
 
 **Aoi:** _Mira la Luna._
 
@@ -282,13 +306,15 @@ Aoi escribió:
 
 Ren respondió:
 
-**Ren:** _No lo sé._
+**Ren:** _Probablemente._
 
 Pausa.
 
 **Ren:** _Pero alguien quería que lo viéramos._
 
-Aoi tardó en contestar.
+El aviso de que Aoi estaba escribiendo apareció, desapareció y volvió a aparecer.
+
+**Aoi:** _Prometiste no desaparecer sonriendo._
 
 **Aoi:** _No me sueltes esta vez._
 
@@ -306,7 +332,7 @@ Y otra vez.
 
 Uno. Dos. Tres.
 
-Ren contó los intervalos: se repetían sin desviación.
+Ren contó los intervalos. Idénticos. Sin desviación.
 
 **Aoi:** _No es un mensaje. Es una cuenta._
 
@@ -314,13 +340,13 @@ Ren contó los intervalos: se repetían sin desviación.
 
 Pasaron unos segundos.
 
-**Aoi:** _No lo sé. Pero no quiero que llegue a cero._
+**Aoi:** _Ni idea. Pero no quiero que llegue a cero._
 
-En su bolsillo, el teléfono volvió a iluminarse.
+Ren tenía el teléfono en la mano cuando la pantalla cambió, sin sonido: sobre la conversación con Aoi apareció una línea. El brillo le subió por los dedos y le iluminó media cara.
 
 **SINCRONIZACIÓN: 1,4 %**
 
-Ren no lo miró.
+Ren no lo vio.
 
 No podía apartar los ojos de la Luna.
 

@@ -37,7 +37,7 @@ A las 3:07 a.m., el teléfono de Ren muestra “Tu perfil ha sido actualizado”
 
 ## Pistas sembradas y pago previsto
 
-el 1 %, la sincronización y las pistas globales del foro (3:07 a.m., teléfonos que activan la cámara, reflejos anticipados). El parpadeo de la tabla I.R. pertenece al cap. 6.
+el 1 %, la sincronización y las pistas globales del foro (3:07 a.m., teléfonos que activan la cámara, reflejos anticipados). El parpadeo del campo de la clasificación de la tabla I.R. pertenece al cap. 6.
 
 ## Estado del mundo
 

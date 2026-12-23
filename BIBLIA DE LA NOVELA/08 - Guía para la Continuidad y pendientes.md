@@ -345,8 +345,19 @@ con los pulsos del cap. 6 y la luz geométrica del cap. 7.
 La ALERTA GLOBAL del viernes: "Interferencias simultáneas en redes
 satelitales. Mantengan la calma."; se caen tres nodos internacionales a la vez
 (la TV de Takumi se corta, vibra el celular de Aoi y la tablet de Yui se
-enciende sola). Encaja con el bucle de noticias del viernes (cap. 6), los
-cortes del cap. 8 y el anuncio del cap. 9.
+enciende sola). Encaja con la transmisión del Observatorio Internacional del
+sábado (cap. 6), los cortes del cap. 8 y el anuncio del cap. 9.
+
+Capítulo 6
+La cuenta de los pulsos: "No es un mensaje. Es una cuenta." y "no quiero que
+llegue a cero". Enlaza con la llegada de las naves (cap. 9) y con la verdadera
+naturaleza de la Luna (Arco 4, cap. 26).
+El parpadeo del campo de la clasificación de Ren en la tabla I.R.: Ren lo ve en
+el laboratorio (pestaña abierta) y Yui lo confirma en casa; la fila sigue "sin
+clasificación". Sin fecha de pago fijada.
+El eco de la promesa del cap. 5 en el chat de medianoche: "Prometiste no
+desaparecer sonriendo." / "No me sueltes esta vez." / "No pienso hacerlo."
+Enlaza con los caps. 7-8.
 
 Capítulo 7
 En el festival, Aoi conserva el llavero de gato y Ren la estrella; promesa de
@@ -726,6 +737,40 @@ Decisiones registradas (no son cambios de trama):
    con rotulador); geografía comedor/sala/cocina unificada; "casa de los
    Aizaki"; contexto mínimo para la tabla I.R.; "Cenaron los bentos".
 
+### Corrección del capítulo 6 aprobada por el autor — 22/12/2026
+
+El autor aprobó íntegramente la revisión del capítulo 6 (1.438 palabras; QA: 0
+bloques duplicados, 0 problemas de formato; Arco 1: 15.700 palabras; total de
+la novela: 53.958). Decisiones registradas (no hay cambios de canon congelado):
+
+1. **Orden de Takumi.** Ya no dice "esa semana": ahora es "La próxima semana no
+   vayas al colegio." y, al protestar Yui, "No vuelvas al colegio." (sigue
+   dicho en sábado; el lunes del cap. 8 ya no hay clases).
+2. **Dato de Yui.** Ya no compara registros/coordenadas de varios
+   observatorios: cruza los pulsos confirmados por el Observatorio con "los
+   cuarenta y siete que conté el miércoles" y "las coordenadas que
+   publicaron"; el origen aparente queda detrás de la Luna; aclara "Es una
+   inferencia por coordenadas, no una foto. No sabemos qué hay allí."
+3. **Parpadeo.** Es "el campo" de la clasificación de la tabla I.R. (Ren lo ve
+   en el laboratorio, en la pestaña abierta, y Yui lo confirma en casa); no es
+   la tabla entera. La fila de Ren sigue "sin clasificación".
+4. **Beat de reacción en la escena 3.** Miyako pregunta "¿Y eso qué significa
+   para nosotros?" y Takumi responde "—Que no lo vemos."; tras la orden, Yui
+   tiene un beat de miedo ("Vacaciones anticipadas", "Estoy bien." / "No he
+   preguntado.", "papá no repite las órdenes. Normalmente le basta con una.",
+   con la voz más quieta que Ren le había oído jamás); Takumi sostiene la
+   mirada de Ren y aparta los ojos primero; Miyako apoya la mano en la espalda
+   de Yui y no la quita.
+5. **Eco de la promesa del cap. 5.** En el chat de medianoche: "Prometiste no
+   desaparecer sonriendo." / "No me sueltes esta vez." / "No pienso hacerlo."
+6. **Cierre.** La pantalla del teléfono cambia sobre la conversación y el
+   brillo le ilumina la cara; se conservan **SINCRONIZACIÓN: 1,4 %** y "Ren no
+   lo vio." / "No podía apartar los ojos de la Luna."
+7. **Anclajes.** "El lunes me preocupaba por un examen." (Día 1, lunes) y "A
+   medianoche del sábado" (Día 6).
+8. **Apertura.** Se quitó el párrafo-resumen ("bucle de noticias repetidas…");
+   la apertura ya no menciona el bucle del viernes.
+
 ### Cerradas en revisiones anteriores
 
 - Ryo Tanaka sobrevive a la guerra, gravemente herido y con la mano izquierda perdida.
@@ -777,7 +822,7 @@ la única forma de que el lector siga el ritmo de las pruebas.
 | 5 | viernes | 5 (2.ª parte) | La confesión interrumpida, sincronización 1,1 % |
 | 6 | sábado | 6 | Los pulsos lunares, sincronización 1,4 % |
 | 7 | domingo | 7 | El día normal y el festival; todavía sin 1,7 % |
-| 8-9 | lunes-martes | 8 | Fallos de comunicación el lunes; el martes Ren ve el 1,7 % y lo comparte con Aoi. La empresa congela la mudanza |
+| 8-9 | lunes-martes | 8 | Lunes sin clases (orden de Takumi del cap. 6); fallos de comunicación el lunes; el martes Ren ve el 1,7 % y lo comparte con Aoi. La empresa congela la mudanza |
 | 10 | miércoles | 9 | Llegan las naves. "EVALUACIÓN APROBADA" |
 
 ## 9.3 Arco 2 — días de la Arena (semana 2)

@@ -102,7 +102,7 @@ reabrir sin registrar el motivo.
 
 - Biblia completa (00–09). El índice `06` es la versión vigente y limpia de los
   arcos 1–3 (24 capítulos escritos).
-- Capítulos 1 a 5 reescritos y ajustados. Cap. 1: 2.204 palabras (revisión
+- Capítulos 1 a 6 reescritos y ajustados. Cap. 1: 2.204 palabras (revisión
   aprobada el 15/12/2026; ver `08` §8); cap. 2: 2.194 (revisión aprobada el
   16/12/2026; ver ficha 02 y `08` §6); cap. 3: 1.756 (revisión de contenido
   aprobada el 22/12/2026; ver ficha 03 y `08` §8: pelea con lectura de patrones,
@@ -118,7 +118,17 @@ reabrir sin registrar el motivo.
   beat de Yui ante la mudanza; alerta global por TV, celular y tablet sin calcar
   la del cap. 8; hilo de la abuela como puente al cap. 6; «La fila de Ren seguía
   sin clasificación»; Aoi entra por la ventana sin tocar; Aoi seca el vaso; 8
-  escenas con 7 `***` y «Como si…» ≤ 2). Correcciones de
+  escenas con 7 `***` y «Como si…» ≤ 2); cap. 6: 1.438 (revisión aprobada el
+  22/12/2026; ver ficha 06, `08` §8 y `Revision IA/Arco 1 - Cap 06/`: beat de
+  reacción en la escena 3 — Miyako pregunta, Takumi «—Que no lo vemos», beat de
+  miedo de Yui, mano de Miyako en su espalda—; dato de Yui cruzado con «los
+  cuarenta y siete que conté el miércoles» e «inferencia por coordenadas, no
+  una foto»; el campo de la tabla I.R. parpadea; orden de Takumi «La próxima
+  semana no vayas al colegio» / «No vuelvas al colegio»; sujeto de Aoi
+  explicitado; cierre del 1,4 % con nueva puesta en escena —pantalla sobre la
+  conversación, brillo en la cara—; eco de la promesa del cap. 5 en el chat;
+  «El lunes me preocupaba por un examen», «A medianoche del sábado»; fuera el
+  párrafo-resumen de apertura y las fórmulas «No lo sé»). Correcciones de
   continuidad: Aoi despierta a Ren y Mika se suma al
   trayecto, examen anunciado, 31 minutos, escena del profesor desde ambos POV,
   horas unificadas (clases hasta las 4:30 p.m., luna a las 7:40 p.m.), visita
@@ -144,8 +154,8 @@ reabrir sin registrar el motivo.
   alerta global del viernes, deja la confesión de Aoi interrumpida y cierra con
   "SINCRONIZACIÓN: 1,1 %" en el teléfono de Ren, que no lo ve. El cap. 6 fija el
   sábado tras la
-  alerta del viernes: Aoi teme por su abuela, la fila de Ren parpadea en la
-  tabla I.R. y el teléfono sube a 1,4 %. El cap. 7 es domingo (festival); el 8,
+  alerta del viernes: Aoi teme por su abuela, el campo de la clasificación de Ren
+  parpadea en la tabla I.R. y el teléfono sube a 1,4 %. El cap. 7 es domingo (festival); el 8,
   lunes-martes, cierra con el teléfono en 1,7 %; el 9, miércoles, con
   "CONFIRMACIÓN ACEPTADA" y "EVALUACIÓN APROBADA". La mudanza se cierra en el
   8 (la empresa congela el traslado). El cap. 9 termina con "EVALUACIÓN
@@ -158,10 +168,10 @@ reabrir sin registrar el motivo.
   Lyra queda presentada como observadora. Revisión final del Arco 3: corregidos
   el "sin hablar" del cap. 23, el 91 % del 22, la conversación duplicada del
   21, el typo "species" del 19 y la transición Mika/Aoi del 20.
-- **Escritos con prosa real:** Arco 1 (9 capítulos, 1–9: 15.397 palabras), Arco 2 (7 capítulos,
+- **Escritos con prosa real:** Arco 1 (9 capítulos, 1–9: 15.700 palabras), Arco 2 (7 capítulos,
   10–16), Arco 3 (8 capítulos, 17–24) y Arco 4 (8 capítulos, 25–32: 1.954,
   1.989, 1.960, 1.897, 2.080, 1.954, 2.162 y 2.659 palabras). Total de los
-  arcos 1–4: 53.655 palabras. Los arcos 5–10
+  arcos 1–4: 53.958 palabras. Los arcos 5–10
   tienen prompts listos, pendientes de prosa: Arco 5 (33–40), Arco 6 (41–48),
   Arco 7 (49–56), Arco 8 (57–65), Arco 9 (66–81) y Arco 10 (82–88), cada uno
   en su carpeta `_prompts/`. La estructura completa queda en **88 capítulos**.

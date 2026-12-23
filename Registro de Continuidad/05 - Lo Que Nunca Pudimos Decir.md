@@ -43,7 +43,7 @@ El jueves, Takumi anuncia una oferta de trabajo fuera del país: Corea o Canadá
 
 - La promesa de avisar y la confesión que queda pendiente: el cap. 7 mantiene la duda; la promesa enlaza con los caps. 7-8 y la confesión se paga en el cap. 76 ("La Confesión de Aoi").
 - La luz geométrica sobre la Luna (jueves noche): enlaza con los pulsos del cap. 6 y la luz geométrica del cap. 7.
-- La **ALERTA GLOBAL** del viernes (interferencias simultáneas en redes satelitales; tres nodos internacionales): encaja con el bucle de noticias del viernes (cap. 6), los cortes del cap. 8 y el anuncio del cap. 9.
+- La **ALERTA GLOBAL** del viernes (interferencias simultáneas en redes satelitales; tres nodos internacionales): encaja con la transmisión del Observatorio Internacional del sábado (cap. 6), los cortes del cap. 8 y el anuncio del cap. 9.
 
 ## Estado del mundo
 
