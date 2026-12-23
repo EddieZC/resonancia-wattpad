@@ -175,36 +175,77 @@ artificial (eco de la luz del jueves, cap. 5).
 **Función:** escalar la crisis, cerrar la trama de la mudanza y preparar la
 llegada de las naves.
 
-**Resumen:** El lunes, los perros ladran, los pájaros se van y las comunicaciones
-caen por zonas. El martes, Ren comunica a su familia que no quiere mudarse y la
-empresa congela el traslado. Aoi se queda en casa Aizaki porque su madre sigue
-en el hospital con su abuela. La televisión muestra una sombra colosal cruzando
-las nubes: “No estamos solos”. Aoi le pide a Ren que no finja que nada cambió;
-él se compromete a decírselo si algo pasa.
+**Resumen:** El lunes a la 1:03 a.m., el teléfono de Ren muestra
+“SINCRONIZACIÓN EN OBSERVACIÓN.” (sin cifra) y se apaga. Por la noche fallan
+las comunicaciones por zonas (perros, pájaros, cortes de señal) y a las
+11:17 p.m. todas las pantallas muestran “MANTENGAN LA CALMA. INSTRUCCIONES EN
+CURSO.”; a la 1:12 a.m. del martes, un zumbido grave viene del cielo. El
+martes, el colegio cancela las clases y la televisión habla de trazas de
+objetos no identificados acercándose a la atmósfera; Ren dice a su familia que
+no quiere mudarse y la empresa congela el traslado, no lo cancela. Aoi se
+queda en casa Aizaki porque su madre sigue en el hospital con su abuela. A las
+4:22 p.m., una transmisión desde la costa muestra una sombra colosal: “No
+estamos solos”. Al anochecer, un estruendo sin nada a la vista deja la certeza
+de que algo ya está aquí. Aoi le pide a Ren que no finja que nada cambió; él
+responde “—No voy a fingir” y ella pareció creerle un poco.
 Al final, Ren ve **SINCRONIZACIÓN: 1,7 %** en su teléfono y se lo muestra a Aoi;
 acuerdan contárselo a Takumi por la mañana.
 
-**Siembra:** la presencia que ya está aquí.
+**Siembra:** la presencia que ya está aquí; la sincronización en observación
+(pago pendiente); el zumbido del cierre, que enlaza con el zumbido que abre el
+cap. 9.
 
 ### 9. El Cielo Se Rompió
 
-**Función:** cerrar el arco con la llegada de las naves y el anuncio de la
-evaluación.
+**Función:** cerrar el arco con la llegada de las naves, el anuncio de la
+evaluación y la primera respuesta del mundo (y de Ren) al cielo. Versión
+ampliada y aprobada por el autor (23/12/2026; 3.349 palabras).
 
-**Resumen:** Un zumbido grave despierta a Ren. Las naves aparecen sobre las
-ciudades, con superficies que absorben la luz y sin motores visibles. Todas las
-pantallas anuncian: **“CIVILIZACIÓN TERRESTRE”, “CONFIRMACIÓN ACEPTADA”,
-“EVALUACIÓN APROBADA”** y **“PREPÁRENSE PARA LA CLASIFICACIÓN”**. Aoi intenta
-llamar a su madre y a su abuela en el hospital; sin señal, decide quedarse
-temporalmente con los Aizaki hasta que puedan comunicarse o encontrar una ruta
-segura. Ren recuerda el 1,7 % y la advertencia del 1 %, pero no sabe qué mide el
-porcentaje; solo siente que algo lo encontró. Aoi percibe su reacción. La voz no
-pronuncia el nombre de Ren, aunque algo lo reconoce sin identificarlo. Aoi le
-toma la mano una sola vez y le pide que no la suelte; las estructuras se inclinan
-como si fueran a escuchar.
+**Resumen:** A las 6:02 a.m. del miércoles, antes de que aparezcan las naves,
+los equipos digitales fallan a la vez a nivel mundial: monitores en negro,
+teléfonos y cajeros que se reinician solos y relojes que marcan la misma hora
+equivocada en cada casa antes de regresar a su hora; Yui lo diagnostica ("No
+fue un apagón... Algo los reinició."). La familia sale al portón: Miyako
+prepara a Aoi (caja de emergencia, zapatos, chaqueta y el llavero de gato en
+el bolsillo), Takumi cierra con llave y dice "Juntos.", y Ren sale con la
+mochila, con la estrella del festival colgada del cierre. Las nubes se abren
+y aparecen estructuras negras colosales, sin ventanas ni motores visibles,
+que absorben la luz del amanecer; los pájaros desaparecen y un perro sin
+collar mira a Ren en vez del cielo. Las pantallas se encienden solas con las
+cuatro líneas: **“CIVILIZACIÓN TERRESTRE”**, **“CONFIRMACIÓN ACEPTADA”**,
+**“EVALUACIÓN APROBADA”** y **“PREPÁRENSE PARA LA CLASIFICACIÓN”**; antes de
+apagarse, unos signos que no pertenecen a ningún idioma aparecen un instante
+y solo Ren los ve. Una pantalla del escaparate queda como un rectángulo
+blanco y se apaga cuando un vecino se acerca; casi todos los teléfonos bajan
+solos y después vuelven a alzarse. En una panorámica mundial (una sala de
+monitores, una casa de ventanas grandes, un mercado nocturno), cada persona
+oye las líneas en su idioma y la misma pregunta queda sin respuesta. Aoi no
+logra llamar a su madre ni al hospital y su mensaje se queda sin enviar;
+recuerda la pregunta de su abuela ("¿Otra vez se sentó al final?" / "El
+chico. El de la ventana.") sin poder confirmar que esté bien. Takumi ordena
+"Nadie corre. Nadie grita. Nos quedamos juntos."; Miyako frena a Aoi y
+Takumi pide esperar una ruta segura; Aoi se ata los zapatos y se queda. La
+tablet de Yui conecta con la señal que encendió las pantallas: "Entra, pero
+no sale." / "Modo espectador." Junto al portón, Aoi saca el gato y la salida
+prometida sigue en pie ("sin llamadas", "sin escaparte", "sin 'luego'"); la
+mudanza está "congelada no es cancelada". Aoi pide "no me prometas que todo
+saldrá bien"; Ren promete no fingir; ella responde que prefiere "la verdad
+fea a una mentira bonita" y que "anoche no fingiste. Eso pesa." Aparece una
+grieta perfecta de luz blanca que baja del lado de la Luna y no se refleja
+en ninguna superficie; la estructura emite un pulso azul (otras, a miles de
+kilómetros, hacen lo mismo) y Ren siente una presión bajo la camiseta, sin
+marca. Al contar hasta cuatro, el zumbido se corta un instante y continúa
+más bajo. Ren dice "Sentí que algo me había encontrado"; Aoi responde
+"Estabas lejos" y "Vale. Te creo." Ren recuerda el 1,7 % y la advertencia
+del foro ("Si ya pasaste el 1 %, ya es demasiado tarde.") sin saber qué mide
+el porcentaje. La voz no pronuncia su nombre, aunque algo responde a su
+presencia sin identificarlo por completo. La conversación con Takumi queda
+pendiente, ahora con dos cosas: el 1,7 % y lo que sintió.
 
-**Cierre:** **FIN DEL ARCO 1.** La voz no pronuncia el nombre de Ren. Las
-estructuras se inclinan, como si fueran a escuchar.
+**Cierre:** **FIN DEL ARCO 1.** Aoi le toma la mano ("No me sueltes") y
+respiran al mismo ritmo; el pulso azul se apaga, la grieta sigue abierta y,
+en el cristal de la ventana de Ren, las estructuras ya se ven inclinadas
+antes de que las del cielo se inclinen, como si se prepararan para escuchar.
 
 ---
 

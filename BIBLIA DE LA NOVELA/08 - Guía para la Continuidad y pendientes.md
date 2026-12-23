@@ -256,9 +256,15 @@ Equipo. Confianza creciente. Mika lo molesta, pero lo respeta.
 
 ```
 ✔ Al cierre del Arco 1: el lector conoce 0,9 % (laptop), 1,1 %, 1,4 % y
-  1,7 % (teléfono), y la advertencia del 1 %.
-✔ Ren solo vio el 1,7 % y la advertencia del 1 %; se lo mostró a Aoi.
+  1,7 % (teléfono), la advertencia del 1 % y el aviso “SINCRONIZACIÓN EN
+  OBSERVACIÓN.” (sin cifra, lunes 1:03 a.m.).
+✔ Ren vio el aviso “SINCRONIZACIÓN EN OBSERVACIÓN.” (sin cifra) y el 1,7 %;
+  el 1,7 % se lo mostró a Aoi.
 ✔ Llegaron alienígenas. Existe la Resonancia y la Arena.
+✔ El lector vio el glitch digital del Día 10 antes de la llegada de las naves
+  (cap. 9): monitores, teléfonos y cajeros reiniciados a la vez y relojes con
+  la misma hora equivocada que después regresan a su hora; sin explicación de
+  causa.
 ✔ La Arena busca al Último Observador.
 ✔ Ren es el heredero.
 ✔ El símbolo apareció en su mano.
@@ -267,7 +273,11 @@ Equipo. Confianza creciente. Mika lo molesta, pero lo respeta.
 ## Información que conocen los protagonistas
 
 ```
-✔ Al cierre del Arco 1, Ren y Aoi conocen el 1,7 % y la advertencia del 1 %.
+✔ Al cierre del Arco 1, Ren y Aoi conocen el 1,7 %. Aoi conoce el umbral del
+  1 % que Ren verbaliza (“supera el uno por ciento”); no consta que conozca la
+  frase literal del foro.
+✔ Ren vio el aviso “SINCRONIZACIÓN EN OBSERVACIÓN.” (sin cifra) el lunes a la
+  1:03 a.m. y el 1,7 % el martes; todavía no sabe qué significa el aviso.
 ✔ Yui, Takumi y Miyako no conocen todavía ningún porcentaje concreto.
 ✔ La Arena mide personas.
 ✔ Hay diferentes civilizaciones.
@@ -370,15 +380,47 @@ todavía.
 Resolver: Arco 9, capítulo 80; Arco 10, capítulo 88.
 
 Capítulo 8
-Ren ve la sincronización 1,7 % en su teléfono y se la muestra a Aoi. La mudanza
-queda congelada el martes, no cancelada.
+El lunes a la 1:03 a.m., el teléfono de Ren muestra "SINCRONIZACIÓN EN
+OBSERVACIÓN." (sin cifra) y se apaga sin explicación; Ren no lo verbaliza.
+Resolver: pendiente.
+Los fallos escalan el lunes: perros 7:14–7:19 p.m., pájaros 7:26, corte de
+señal 7:31 y ciudad en silencio a las 8:00 p.m. Ren y Aoi se saludan sin
+hablar en el pasillo a las 10:40 p.m., ambos sin señal. A las 11:17 p.m.,
+todas las pantallas muestran "MANTENGAN LA CALMA. INSTRUCCIONES EN CURSO."
+en varios idiomas. A la 1:12 a.m. del martes, un zumbido grave de tres
+segundos viene del cielo.
+El martes: clases canceladas por emergencia nacional; televisión con "trazas
+de objetos no identificados acercándose a la atmósfera" desde las 6:00 a.m.;
+Ren dice a Takumi que no quiere mudarse y la empresa congela el traslado (no
+lo cancela); Aoi toca la puerta ("Aoi no tocaba") y se queda en casa Aizaki.
+A las 4:22 p.m., una transmisión desde la costa capta una sombra colosal y el
+reportero dice "No estamos solos". Al anochecer, un estruendo sin nada a la
+vista deja la certeza: "Algo ya estaba aquí". Aoi pide "no finjas que no
+cambió" y Ren responde "—No voy a fingir". Ren ve el 1,7 %, se lo muestra a
+Aoi y acuerdan contárselo a Takumi por la mañana.
 
 Capítulo 9
-El glitch de la partida compartida de Ren y Yui fue retirado del capítulo 1
-(decisión del autor, 15/12/2026): se ubicará antes de que aparezcan las naves,
-ese mismo día (el día de la llegada de las naves, Día 10 / cap. 9), pero a
-nivel mundial: fallos en equipos electrónicos digitales como monitores.
-Pendiente de escribir dentro del cap. 9.
+El glitch digital del Día 10 antes de las naves ya está escrito y pagado
+(decisión del 15/12/2026): a las 6:02 a.m. del miércoles, monitores,
+teléfonos y cajeros se reinician a la vez a nivel mundial y los relojes
+marcan la misma hora equivocada en cada casa; después cada uno regresa a su
+hora. Yui lo diagnostica: "No fue un apagón... Algo los reinició." Sin
+explicación de causa en el texto.
+Beats de misterio del amanecer, sin causa fijada (no adelantar): la misma
+hora equivocada en los relojes; el perro sin collar que mira a Ren; los
+signos que no pertenecen a ningún idioma (solo Ren los ve); la pantalla del
+escaparate (rectángulo blanco que se apaga al acercarse un vecino); la
+grieta de luz que baja del lado de la Luna; la luz de la grieta que no se
+refleja en ninguna superficie; el corte del zumbido cuando Ren cuenta hasta
+cuatro; el reflejo adelantado en el cristal de la ventana de Ren (las
+estructuras inclinadas antes de que las del cielo se inclinen).
+Semillas nuevas (cap. 9 ampliado): la tablet de Yui conectada a la señal que
+encendió las pantallas ("Entra, pero no sale." / "Modo espectador."); el
+mensaje sin enviar de Aoi a su madre; el eco de la abuela ("¿Otra vez se
+sentó al final?" / "El chico. El de la ventana.") sin conclusión; la salida
+prometida del cap. 7 sigue en pie ("sin llamadas", "sin escaparte", "sin
+'luego'"); la conversación con Takumi queda pendiente, ahora con dos cosas
+(el 1,7 % y la presión bajo la camiseta).
 “EVALUACIÓN APROBADA”; Aoi intenta contactar a su madre y abuela en el hospital
 y decide quedarse temporalmente con los Aizaki mientras esperan señal o una
 ruta segura. Ren recuerda el 1,7 % y la advertencia del 1 %, responde con
@@ -467,6 +509,9 @@ Resolver: Arco 6, capítulo 48; Arco 9, capítulo 79; Arco 10, capítulo 88 (cic
 ¿Qué relación hay entre el Primer y el Último Observador?
 ¿Qué le pasó a Takumi?
 ¿Quién resultó herido en el accidente del callejón? (Pendiente para la secuela; el cap. 35 solo revela que sobrevivió).
+¿Qué significa exactamente "EVALUACIÓN APROBADA" y qué hará la clasificación?
+¿Qué provocó el glitch digital del Día 10 y qué significan los signos que solo Ren ve?
+¿Qué es la grieta de luz abierta desde el lado de la Luna y por qué su luz no se refleja?
 ```
 
 Cuando se responda una, se elimina de esta lista.
@@ -611,14 +656,21 @@ decisiones ya cerradas.
    su familia que no desea mudarse antes de que la llamada de la empresa
    resuelva provisionalmente el conflicto.
 8. **Clímax y ritmo (D11–D12):** el capítulo 9 tendrá expansión selectiva con
-   un objetivo aproximado de 1.600–2.000 palabras, sin cuota ni relleno. Los
+   un techo de hasta 2.500 palabras con carácter general; si se considera
+   capítulo importante, hasta 3.500 palabras, sin cuota ni relleno. Los
    capítulos 3 y 6 pueden seguir siendo breves si contienen un episodio
    completo; se prioriza la claridad, no alargarlos por una cifra.
+   (Actualización por decisión del autor del 23/12/2026: techo anterior
+   1.600–2.000 palabras.)
 
 ### Estado de implementación de CORRECCIONES ARCO 1
 
-Las fases 0–7 están implementadas; la revisión y aprobación del autor siguen
-pendientes. El capítulo 9 tiene 1.604 palabras: Aoi decide quedarse
+Las fases 0–7 están implementadas. (Estado histórico de esa ronda; las
+aprobaciones posteriores están registradas en las entradas del 15/12/2026 al
+23/12/2026.) El capítulo 9 se aprobó primero con 1.603 palabras
+(1.604 en esta nota antigua); la versión final ampliada, aprobada y publicada
+el 23/12/2026, tiene 3.349 palabras (ver "Decisión del autor — 23/12/2026:
+ampliación del capítulo 9"): Aoi decide quedarse
 temporalmente con los Aizaki mientras intenta contactar a su familia; Ren
 expresa incertidumbre real y la presión no aparece como marca. Los capítulos 1–9
 están normalizados; `09` quedó actualizado con el contador real (Arco 1:
@@ -813,6 +865,55 @@ cap. 8; sin revelaciones nuevas):
 9. **Solo Ren ve la luz.** Confirmado en el texto: Aoi no llega a verla y
    depende de la palabra de Ren ("¿La viste de verdad?" / "Sí."); Aoi le exige
    "no vuelvas a mentirme para tranquilizarme."
+
+### Corrección de los capítulos 8 y 9 aprobada por el autor — 23/12/2026
+
+El autor aprobó la prosa corregida del capítulo 8 (1.750 palabras) y del
+capítulo 9 (1.603 palabras); QA: 0 bloques duplicados, 0 problemas de formato;
+Arco 1: 16.126 palabras; total de la novela: 54.384. Decisiones registradas
+(sin cambios de canon congelado: llaveros Aoi/gato y Ren/estrella; el 1,7 %
+sigue siendo del cap. 8; calendario §9.2 sin cambios; sin revelaciones nuevas):
+
+1. **Cronología del cap. 8 corregida.** "10:40 a.m." pasa a "10:40 p.m." y el
+   ancla del día es "El martes, antes de que amaneciera". La secuencia queda:
+   lunes 1:03 a.m. → fallos y aviso en pantallas del lunes → zumbido de la
+   1:12 a.m. → martes (colegio, televisión, mudanza congelada, Aoi en casa
+   Aizaki, transmisión de las 4:22 p.m., estruendo) → 1,7 % compartido de
+   noche con acuerdo de contárselo a Takumi por la mañana.
+2. **Aviso "SINCRONIZACIÓN EN OBSERVACIÓN." conservado como pista** (lunes
+   1:03 a.m., sin cifra; el teléfono lo muestra y se apaga; Ren no lo
+   verbaliza). Resolver: pendiente.
+3. **Apertura del cap. 8 sin explicaciones ni párrafo-resumen**, con cierre
+   sensorial (olor a humo del festival, la nevera, "La pantalla no se encendió
+   otra vez.").
+4. **Estructura.** 10 escenas con 9 separadores `***` (antes 12 con 11): se
+   fusionaron las pantallas de las 11:17 p.m. con "Un minuto después…" (añade
+   "y la señal volvió con ellas") y la mañana de televisión con la transmisión
+   de las 4:22 p.m.
+5. **Prosa.** Fórmulas reducidas ("Nadie…" de 8 a 3), gestos añadidos
+   (pasillo, chat, mano en la mesa) y coda final con el cielo "como una
+   pantalla encendida" y un zumbido muy alto que enlaza con el cap. 9 sin
+   adelantar naves ni anuncios.
+6. **Capítulo 9.** "Recordó la lucidez breve de su abuela el día anterior" →
+   "…días atrás": el martes del cap. 8 no contiene visita al hospital ni
+   lucidez ni pregunta sobre Ren; el episodio real es el del cap. 2 (Día 1,
+   "¿Otra vez se sentó al final?"). "Días atrás" remite al cap. 2 sin fijar
+   día concreto. El resto del capítulo no cambia.
+
+### Decisión del autor — 23/12/2026: ampliación del capítulo 9
+
+El autor aprueba ampliar el capítulo 9 "El Cielo Se Rompió" a un objetivo de
+3.300–3.500 palabras: se trata como capítulo importante / final de arco, sin
+cuota ni relleno (ver el punto 8 de las decisiones del 13/12/2026, actualizado
+hoy). **Aprobado y publicado el mismo 23/12/2026:** la versión final tiene
+3.349 palabras (QA: 0 bloques duplicados, 0 problemas de formato; Arco 1:
+17.872; total de la novela: 56.130). La ampliación añade el glitch digital
+del Día 10 antes de las naves, la crisis de Aoi con Takumi y Miyako, la
+conversación del portón con los llaveros y la promesa, los 8 beats de
+misterio del amanecer y la presión bajo la camiseta con el corte del zumbido;
+el cierre canónico (**FIN DEL ARCO 1.**) queda intacto y no hay cambios de
+canon adicionales. "SINCRONIZACIÓN EN OBSERVACIÓN." no se menciona (sigue
+pendiente; ver §5 y §6).
 
 ### Cerradas en revisiones anteriores
 

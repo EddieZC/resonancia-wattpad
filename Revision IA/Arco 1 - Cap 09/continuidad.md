@@ -1,0 +1,34 @@
+# Continuidad — Capítulo 09: El Cielo Se Rompió
+
+**Revisado:** `Revision IA/Arco 1 - Cap 09/borrador-correccion.md` (coincide con el definitivo `ARCO 1 - EL CIELO ANTES DE ROMPERSE/Capitulo 09 - El Cielo Se Rompió.md`)
+**Fuentes consultadas:** `BIBLIA DE LA NOVELA/04 - Mundo, Arena y Resonancia.md` (§PROTOCOLO DEL SISTEMA EN EL ARCO 1, §FASES DE LA ARENA, §EL SÍMBOLO), `06 - Índice de capítulos.md` (entrada 9), `07 - Guía para generar capítulos con IA.md` (§DENSIDAD DE ESTILO), `08 - Guía para la Continuidad y pendientes.md` (§1, §2, §4, §5, §6 (cap. 8, cap. 9), §8 (D06–D12 y decisiones de corrección de los caps. 8 y 9), §9.2), `09 - Lista de capítulos vigente.md` (fila 9), `Registro de Continuidad/07`, `08` y `09`; `ARCO 1 - EL CIELO ANTES DE ROMPERSE/Capitulo 02`, `Capitulo 05`, `Capitulo 07`, `Capitulo 08` y `ARCO 2 - LOS VISITANTES DEL CIELO/Capitulo 10` (cotejo de enlaces). Sin `plan.md` ni prompt (Modo B).
+
+## Veredicto
+- **Sin contradicciones de canon detectadas.** 0 bloqueantes, 0 graves, 2 hallazgos menores no bloqueantes (uno de techo de estilo y uno documental) y 3 observaciones de riesgo.
+
+## Hallazgos
+
+### 1. [MENOR] Techo de `Como si…` excedido
+- **Fragmento del capítulo:** "Como si nadie hubiera dormido." (L27); "…con los teléfonos en alto, como si la pantalla pudiera explicar lo que el cielo no." (L31); "Takumi iba delante, como si su cuerpo hubiera decidido protegerlos antes de que su mente pudiera pensar." (L37); "Como si alguien hubiera rajado la realidad." (L214); "Las estructuras negras se inclinaron ligeramente, como si se prepararan para escuchar." (L260).
+- **Hecho canónico:** techo medible de `Como si…` **≤ 2,5 por capítulo** en los arcos 1–4 ("No son sugerencias: son números que se comprueban").
+- **Fuente:** `07 - Guía para generar capítulos con IA.md` §DENSIDAD DE ESTILO (techos medibles); `08` §8, decisión 10 ("Densidad de tics").
+- **Por qué es hallazgo:** 5 usos frente al techo de 2,5. No es contradicción narrativa ni de canon de trama; es una regla medible de estilo y la versión corregida ya está aprobada (23/12/2026).
+- **Corrección sugerida:** sin tocar trama ni escenas, pasar al `line-editor` o sustituir dos o tres comparaciones por construcción directa (p. ej. L37 "Takumi iba delante; su cuerpo había decidido protegerlos antes que su mente."; L260 "Las estructuras negras se inclinaron ligeramente, atentas."), conservando L214 como motivo de la grieta.
+
+### 2. [MENOR] Pendiente documental: el glitch de la partida compartida no está en el cap. 9
+- **Fragmento del capítulo:** ausencia. Lo más cercano es "Las pantallas del barrio encendieron solas: televisores desconectados, teléfonos bloqueados, carteles publicitarios y relojes digitales." (L69), que es el anuncio del sistema, no un fallo previo a las naves.
+- **Hecho canónico/pendiente:** "El glitch de la partida compartida de Ren y Yui fue retirado del capítulo 1 … se ubicará antes de que aparezcan las naves, ese mismo día (el día de la llegada de las naves, Día 10 / cap. 9), pero a nivel mundial: fallos en equipos electrónicos digitales como monitores. Pendiente de escribir dentro del cap. 9."
+- **Fuente:** `08` §6, entrada "Capítulo 9"; `08` §8, corrección del capítulo 1 (15/12/2026), punto 2. No lo recogen la ficha 09, `06` (entrada 9) ni la entrada de aprobación de los caps. 8 y 9 (23/12/2026) de `08` §8.
+- **Por qué es hallazgo:** no contradice la prosa, pero deja un pendiente registrado en `08` §6 sin atender en el capítulo aprobado y una entrada de la biblia desalineada con el definitivo. Añadir el beat ahora sería escena nueva y excedería lo aprobado.
+- **Corrección sugerida:** no tocar el capítulo; que el autor confirme si el beat se retira o se reubica y que el Archivista sincronice `08` §6 y ficha 09 (y `06` si procede).
+
+## Observaciones de riesgo (no contradicciones)
+- **Conteo de llamadas (L133):** "Marcó una tercera vez" llega tras el intento al número de la madre (L107–109), "Lo intentó otra vez" (L111, madre) y la prueba del contacto del hospital (L111). Es legible como tercera llamada a la madre, pero un lector puede contar cuatro intentos en total. Si el `line-editor` toca la línea, "Volvió a marcar" o "Marcó otra vez" elimina la ambigüedad; no es contradicción.
+- **Imágenes no registradas en la ficha 09 / `08` §6 / `06`:** la "línea de luz blanca" que cruza el cielo como "grieta perfecta" (L210–214) y el "pulso azul" de la estructura (L218–220). No contradicen canon: la línea blanca ya aparece en la Luna (cap. 1, L399; cap. 3, L29) y el cap. 7 la evoca como "casi como una grieta fugaz" (L383); el cap. 10 reutiliza "pulso azul" (L137) y "grieta de luz" (L329). Si son pistas deliberadas, conviene registrarlas en ficha 09/`08` §6; si son ambientales, confirmarlo.
+- **Hilos abiertos que quedan pendientes (no contradicen):** la conversación para contarle el 1,7 % a Takumi sigue sin celebrarse (L240–248, "—Después —dijo—. Primero tenemos que saber qué está pasando."), coherente con el cierre del cap. 8 y con D09 (Ren no vuelve a ocultar como si nada; el aplazamiento se verbaliza); no aparece en las "Preguntas abiertas" de la ficha 09 ni lo retoma el cap. 10. El aviso "SINCRONIZACIÓN EN OBSERVACIÓN." (ficha 08) no se menciona, conforme a `08` §5; sigue pendiente de pago.
+
+## Verificaciones que pasaron
+- **Encabezado, título y cierre:** `## Capítulo 09 - El Cielo Se Rompió` coincide con `09`, `06`, la ficha 09 y el nombre de archivo; arco correcto; `---` tras encabezado; 4 `***` (5 escenas); comillas rectas; "1,7 %" y "1 %" con coma decimal y espacio; cierre `**FIN DEL ARCO 1.**` en línea propia, sin "Continuará…".
+- **Cronología (`08` §9.2):** Día 10, miércoles, "a las 6:02 a.m."; enlaza con el martes del cap. 8 (Aoi en el sofá de casa Aizaki, madre y abuela en el hospital, acuerdo de contárselo a Takumi "por la mañana"); "días atrás" (L113) remite a la lucidez de la abuela del cap. 2 (Día 1, "¿Otra vez se sentó al final?") sin fijar día, y Aoi "no había alcanzado a preguntarle qué significaba" (cap. 2, L401).
+- **Protocolo (`04` §PROTOCOLO DEL SISTEMA EN EL ARCO 1):** "CIVILIZACIÓN TERRESTRE.", "CONFIRMACIÓN ACEPTADA.", "EVALUACIÓN APROBADA.", "PREPÁRENSE PARA LA CLASIFICACIÓN." llegan tras registro y sincronización pasivos; la Fase 01 no empieza (la evaluación espera a la Arena completa); la voz no nombra a Ren.
+- **Conocimiento y canon congelado:** Ren y Aoi solo conocen el 1,7 % y el umbral del 1 %; la frase literal del foro ("Si ya pasaste el 1 %, ya es demasiado tarde.") se atribuye solo a la memoria de Ren (coincide con cap. 8, L417) y no a Aoi (D08, `08` §5); Takumi, Miyako y Yui no conocen ningún valor. D09 respetado; D10 (mudanza congelada) no se toca. La presión de Ren no deja marca (el símbolo sigue apareciendo por primera vez en el cap. 32). Sin nombres nuevos para la madre/abuela de Aoi. Extensión 1.603 palabras (ficha 09 y `09`), dentro del objetivo 1.600–2.000 de D11–D12, en el límite inferior.

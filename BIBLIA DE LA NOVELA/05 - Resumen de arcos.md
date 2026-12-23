@@ -45,6 +45,11 @@ La posible mudanza y los sentimientos no confesados de Aoi marcan los últimos d
 
 ### Clímax
 
+A las 6:02 a.m. del miércoles, antes de la llegada, los equipos digitales
+fallan a la vez a nivel mundial: monitores en negro, teléfonos y cajeros que
+se reinician solos y relojes que marcan la misma hora equivocada en cada casa
+antes de regresar a su hora ("Algo los reinició."), sin explicación.
+
 Las pantallas de todo el planeta se encienden y una voz neutra anuncia:
 
 **“CONFIRMACIÓN ACEPTADA.”**

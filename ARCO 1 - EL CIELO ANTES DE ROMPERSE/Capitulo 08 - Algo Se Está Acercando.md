@@ -16,11 +16,11 @@ Parpadeó.
 
 Desapareció.
 
-Ren se quedó inmóvil, con la certeza de que el mundo había tomado nota de él.
+Ren sostuvo el teléfono hasta que la pantalla se apagó del todo. La habitación volvió a estar oscura: su escritorio, la pila de ropa, la ventana a medio cerrar.
 
-El recuerdo cálido del festival no lo tranquilizó. Lo hizo sentir observado.
+Se metió en la cama con el olor a humo del festival todavía en la camiseta, el teléfono boca arriba a su lado, los ojos abiertos hacia el techo.
 
-El lunes pasó como una sala de espera. Nadie dijo nada importante. Nadie se atrevió a decirlo.
+Abajo, la nevera arrancó y volvió a callarse. La pantalla no se encendió otra vez.
 
 ***
 
@@ -30,7 +30,7 @@ A las 7:19 p.m., dejaron de ladrar.
 
 A las 7:26 p.m., los pájaros abandonaron los cables en bloque.
 
-A las 7:31 p.m., el primer corte breve de señal tumbó media red local.
+A las 7:31 p.m., el primer corte breve de señal tumbó media red de la zona.
 
 Y para las 8:00 p.m., la ciudad sonaba como una habitación vacía.
 
@@ -38,7 +38,7 @@ Ren estaba en su escritorio, con el cuaderno abierto y la misma línea escrita t
 
 "No perder la calma."
 
-La cuarta vez, cerró el cuaderno.
+Iba por la cuarta cuando cerró el cuaderno.
 
 ***
 
@@ -78,7 +78,7 @@ Ren apretó el teléfono.
 
 **Aoi:** _No me tientes. Tu mamá cocina mejor cuando hay crisis._
 
-Ren sonrió apenas.
+Ren casi sonrió.
 
 El alivio le duró poco.
 
@@ -90,11 +90,11 @@ Yui negó con la cabeza.
 
 —Eso es lo peor —murmuró Miyako.
 
-Nadie la contradijo.
+Takumi asintió, sin levantar la vista de la puerta.
 
 ***
 
-A las 10:40 a.m., Ren salió al pasillo exterior.
+A las 10:40 p.m., Ren salió al pasillo exterior, descalzo sobre un cemento que ya estaba frío.
 
 En la casa de al lado, Aoi hizo lo mismo.
 
@@ -106,7 +106,7 @@ La calle estaba vacía. Ni siquiera los postes interrumpían el silencio.
 
 Aoi señaló su teléfono y luego hizo una mueca: sin señal.
 
-Ren asintió.
+Ren asintió y le mostró el suyo: la misma pantalla sin señal.
 
 La distancia de un pasillo y una ventana parecía absurda cuando no podían hablar.
 
@@ -142,9 +142,7 @@ A Ren se le tensaron las manos. Había miedo, pero una parte de él parecía hab
 
 Esa idea lo asustó más que la pantalla.
 
-***
-
-Un minuto después, las pantallas volvieron a mostrar lo de antes. Nadie lo confundió con normalidad.
+Un minuto después, las pantallas volvieron a mostrar lo de antes y la señal volvió con ellas. Takumi no se movió de la puerta.
 
 Ren recibió un audio corto de Aoi. Solo respiración acelerada y una frase:
 
@@ -160,7 +158,7 @@ Ren soltó aire por la nariz. No era risa completa, pero era algo.
 
 A la 1:12 a.m., un zumbido grave cruzó el aire durante tres segundos. Venía del cielo, no de ningún aparato.
 
-Takumi abrió la puerta de la habitación de Ren sin tocar.
+Takumi abrió la puerta de la habitación de Ren despacio, sin encender la luz del pasillo.
 
 —¿Lo oíste?
 
@@ -170,17 +168,17 @@ Yui apareció en el pasillo con una manta sobre los hombros.
 
 —No sonó a un transformador.
 
-Miyako no dijo nada. Solo tomó la mano de su hija menor.
+Miyako le buscó la mano a su hija menor y se la apretó.
 
 La casa quedó en silencio. Nadie volvió a su rutina.
 
 ***
 
-Antes de que amaneciera, Ren leyó el mensaje del colegio sentado en el borde de la cama: las clases estaban canceladas por la emergencia nacional.
+El martes, antes de que amaneciera, Ren leyó el mensaje del colegio sentado en el borde de la cama: las clases estaban canceladas por la emergencia nacional.
 
 Desde la cocina llegaba el sonido de la televisión; no había música ni bromas de Miyako, solo noticias.
 
-En casa Aizaki, la televisión quedó encendida desde las 6:00 a.m.
+A las 6:00 a.m., la televisión de casa Aizaki seguía encendida.
 
 Todos los canales mostraban lo mismo: trazas de objetos no identificados acercándose a la atmósfera, desacelerando de maneras que la física escolar no explicaba.
 
@@ -218,15 +216,15 @@ Soltó el aire que no sabía que retenía.
 
 ***
 
-**Aoi:** _Mamá salió otra vez con mi abuela. Dice que no me preocupe, así que obviamente me preocupo._
+**Aoi:** _Mamá se fue otra vez al hospital con mi abuela. Dice que no me preocupe, así que obviamente me preocupo._
 
 **Ren:** _¿Quieres venir?_
 
-Aoi tardó en responder.
+Aoi tardó en responder. La pantalla quedó quieta un rato largo.
 
 **Aoi:** _Todavía no. Si voy, mi casa se siente más vacía. Eso sería admitirlo._
 
-Después llegó otro mensaje.
+Después, el teléfono le vibró otra vez en la mano.
 
 **Aoi:** _Tengo miedo._
 
@@ -306,11 +304,11 @@ Aoi miró la manta. Luego a él.
 
 —No tengo una respuesta mejor.
 
-Aoi soltó una risa corta.
+Aoi rio entre dientes.
 
 ***
 
-La mañana pasó pegada a la televisión.
+El día pasó pegado a la televisión.
 
 Los expertos hablaban con frases que intentaban sonar firmes y fallaban a mitad de camino.
 
@@ -338,8 +336,6 @@ Solo acercó su mano a la mesa, cerca de la de ella.
 
 Aoi la miró, entendió y dejó sus dedos rozando los de él.
 
-***
-
 A las 4:22 p.m., una transmisión desde la costa captó una sombra colosal cruzando nubes sin ruido.
 
 La señal se cortó.
@@ -348,11 +344,11 @@ Volvió veinte segundos después con el reportero llorando.
 
 —No estamos solos —dijo, voz rota.
 
-En la sala, nadie comentó nada.
+En la sala, la televisión fue lo único que siguió hablando.
 
-Y no por incredulidad.
+El silencio no era incredulidad.
 
-Por reconocimiento.
+Era reconocimiento.
 
 Takumi apagó el televisor un momento.
 
@@ -426,12 +422,12 @@ Ren le mostró la pantalla a Aoi.
 
 —Sí. No sé qué mide. Solo sé que supera el uno por ciento.
 
-Aoi volvió a mirar el teléfono.
+Aoi miró el teléfono otra vez.
 
 —Tenemos que contárselo a Takumi.
 
 —Mañana por la mañana —dijo Ren—. No quiero ocultárselo.
 
-Aoi asintió. Ren guardó el teléfono.
+Aoi asintió. Ren guardó el teléfono y los dos levantaron la vista: el cielo brillaba como una pantalla encendida, y muy alto, parecía haber un zumbido que no encontraba de dónde venir.
 
 Continuará…

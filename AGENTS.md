@@ -85,6 +85,9 @@ reabrir sin registrar el motivo.
 - Tercera persona limitada centrada en Ren; cambios de POV solo si aportan.
 - Capítulo normal 1800–2500 palabras; importante 2500–3500; final de arco
   3500–4500; prólogo 1000–1800; epílogo 1200–2200.
+- Excepción aprobada el 23/12/2026 (D11–D12, `08` §8): el cap. 9 puede llegar
+  a 2.500 palabras con carácter general y hasta 3.500 si se considera
+  importante; la versión publicada quedó en 3.349.
 - Diálogos rápidos y con voz propia; descripciones cinematográficas; frases
   cortas para impacto; humor natural; cierre con gancho (no solo "Continuará").
 - Cada capítulo debe cumplir al menos 3 objetivos: avanzar trama, desarrollar
@@ -102,7 +105,7 @@ reabrir sin registrar el motivo.
 
 - Biblia completa (00–09). El índice `06` es la versión vigente y limpia de los
   arcos 1–3 (24 capítulos escritos).
-- Capítulos 1 a 7 reescritos y ajustados. Cap. 1: 2.204 palabras (revisión
+- Capítulos 1 a 9 reescritos y ajustados. Cap. 1: 2.204 palabras (revisión
   aprobada el 15/12/2026; ver `08` §8); cap. 2: 2.194 (revisión aprobada el
   16/12/2026; ver ficha 02 y `08` §6); cap. 3: 1.756 (revisión de contenido
   aprobada el 22/12/2026; ver ficha 03 y `08` §8: pelea con lectura de patrones,
@@ -134,7 +137,29 @@ reabrir sin registrar el motivo.
   reordenado —llaveros y broma del borrador antes del puente— y final en la
   resaca de la luz; 5 escenas con 4 `***`; el festival reconoce la crisis y ubica
   a la familia; llaveros en el puesto de los aros; eco de la luz del jueves;
-  solo Ren ve la luz; «Tres héroes del juego»; apertura fusionada). Correcciones de
+  solo Ren ve la luz; «Tres héroes del juego»; apertura fusionada); cap. 8:
+  1.750 (revisión de corrección aprobada el 23/12/2026; ver ficha 08, `08` §8 y
+  `Revision IA/Arco 1 - Cap 08/`: «10:40 a.m.» → «10:40 p.m.» y ancla «El
+  martes, antes de que amaneciera»; apertura sin explicación ni resumen, con el
+  aviso «SINCRONIZACIÓN EN OBSERVACIÓN.» conservado como pista —pago
+  pendiente—; 10 escenas con 9 `***`; fórmulas reducidas y gestos añadidos;
+  «El silencio no era incredulidad. / Era reconocimiento.»; coda con el
+  zumbido; «sin tocar» queda reservado al motivo de Aoi); cap. 9: 3.349
+  palabras (revisión y ampliación aprobadas el 23/12/2026; ver ficha 09,
+  `08` §8 y `Revision IA/Arco 1 - Cap 09/`: «el día anterior» → «días atrás»
+  (l. 117); glitch digital del Día 10 antes de las naves; portón condensado con
+  la decisión propia de Aoi («Hasta que esos autos me dejen pasar»); tablet de
+  Yui anclada a la señal de las pantallas; `Como si…` 2 y `—Lo sé.` 1; 8 beats
+  de misterio —misma hora equivocada en los relojes, perro sin collar que mira a
+  Ren, signos ilegibles que solo ve Ren, pantalla del escaparate, grieta desde
+  el lado de la Luna, luz que no ilumina ni se refleja, corte del zumbido al
+  cuarto número y reflejo adelantado en el cristal—; ampliación a 7 escenas con
+  6 `***`: casa y calle con Yui («no fue apagón, fue reinicio») y Miyako,
+  panorama mundial anónimo, eco de la abuela («¿Otra vez se sentó al final?»),
+  mensaje sin enviar, tablet «modo espectador», llaveros Aoi/gato–Ren/estrella
+  y promesa pendiente del festival, «no me prometas», «Estabas lejos / Vale. Te
+  creo», «Era hoy», dos cosas que contarle a Takumi y cierre `**FIN DEL ARCO
+  1.**` intacto). Correcciones de
   continuidad: Aoi despierta a Ren y Mika se suma al
   trayecto, examen anunciado, 31 minutos, escena del profesor desde ambos POV,
   horas unificadas (clases hasta las 4:30 p.m., luna a las 7:40 p.m.), visita
@@ -144,9 +169,9 @@ reabrir sin registrar el motivo.
   sueña con un coliseo de gradas blancas y una figura negra que le habla sin
   que oiga sus palabras (la Arena antes de aparecer); Aoi ve el temblor y
   recuerda "la noche del accidente", teme que su abuela no la reconozca y Mika
-  la apoya. El glitch del juego de Yui fue retirado del cap. 1: se reserva para
-  antes de que aparezcan las naves, ese mismo día, a nivel mundial (fallos en
-  equipos electrónicos digitales como monitores), pendiente de escribir. La
+  la apoya. El glitch del juego de Yui fue retirado del cap. 1 y quedó escrito
+  en el cap. 9: antes de que aparezcan las naves, ese mismo día, a nivel mundial
+  (fallos en equipos electrónicos digitales como monitores). La
   cronología de los caps. 1–2 y el plan del cap. 2 se integraron
   en `05 - Resumen de arcos.md` y `06 - Índice de capítulos.md`. Mika queda
   definida como mejor amiga de Aoi.
@@ -174,10 +199,10 @@ reabrir sin registrar el motivo.
   Lyra queda presentada como observadora. Revisión final del Arco 3: corregidos
   el "sin hablar" del cap. 23, el 91 % del 22, la conversación duplicada del
   21, el typo "species" del 19 y la transición Mika/Aoi del 20.
-- **Escritos con prosa real:** Arco 1 (9 capítulos, 1–9: 16.010 palabras), Arco 2 (7 capítulos,
+- **Escritos con prosa real:** Arco 1 (9 capítulos, 1–9: 17.872 palabras), Arco 2 (7 capítulos,
   10–16), Arco 3 (8 capítulos, 17–24) y Arco 4 (8 capítulos, 25–32: 1.954,
   1.989, 1.960, 1.897, 2.080, 1.954, 2.162 y 2.659 palabras). Total de los
-  arcos 1–4: 54.268 palabras. Los arcos 5–10
+  arcos 1–4: 56.130 palabras. Los arcos 5–10
   tienen prompts listos, pendientes de prosa: Arco 5 (33–40), Arco 6 (41–48),
   Arco 7 (49–56), Arco 8 (57–65), Arco 9 (66–81) y Arco 10 (82–88), cada uno
   en su carpeta `_prompts/`. La estructura completa queda en **88 capítulos**.
