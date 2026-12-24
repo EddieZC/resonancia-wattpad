@@ -5,7 +5,7 @@
 ## Capítulo 52 — El Último Observador
 
 > **Estado:** pendiente de escritura.
-> **Extensión objetivo:** 2.000–2.700 palabras.
+> **Extensión objetivo:** 2.000–2.500 palabras.
 > **POV:** Ren, tercera persona limitada.
 
 ---
@@ -71,7 +71,7 @@ Ren sale de la cámara con el símbolo ardiendo. Aoi le pregunta qué le dijo la
 
 ### Checklist
 
-- [ ] 2.000–2.700 palabras.
+- [ ] 2.000–2.500 palabras.
 - [ ] Presenta al Último Observador.
 - [ ] Amplía el misterio sin resolverlo.
 - [ ] Conecta a Ren con el Vacío.

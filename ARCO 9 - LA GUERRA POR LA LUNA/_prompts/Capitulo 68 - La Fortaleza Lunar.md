@@ -5,7 +5,7 @@
 ## Capítulo 68 — La Fortaleza Lunar
 
 > **Estado:** pendiente de escritura.
-> **Extensión objetivo:** 2.000–2.700 palabras.
+> **Extensión objetivo:** 2.000–2.500 palabras.
 > **POV:** Ren, tercera persona limitada.
 
 ---
@@ -70,7 +70,7 @@ Ren mira la puerta. Aoi le pregunta si está listo. Ren: “No”. Aoi: “Bien.
 
 ### Checklist
 
-- [ ] 2.000–2.700 palabras.
+- [ ] 2.000–2.500 palabras.
 - [ ] Presenta la fortaleza lunar.
 - [ ] Desarrolla al grupo y la política de la guerra.
 - [ ] Muestra una regla del mundo (la Luna es artificial).

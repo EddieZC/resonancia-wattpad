@@ -5,7 +5,7 @@
 ## Capítulo 43 — Resonancia Despierta
 
 > **Estado:** pendiente de escritura.
-> **Extensión objetivo:** 2.000–2.700 palabras.
+> **Extensión objetivo:** 2.000–2.500 palabras.
 > **POV:** Ren, tercera persona limitada.
 
 ---
@@ -70,7 +70,7 @@ Ren despierta en la enfermería. Aoi está a su lado. Lyra, en la puerta, lo mir
 
 ### Checklist
 
-- [ ] 2.000–2.700 palabras.
+- [ ] 2.000–2.500 palabras.
 - [ ] Despierta la Resonancia de Ren.
 - [ ] Muestra el costo físico y emocional.
 - [ ] Abre los recuerdos del Último Observador sin explicarlos.

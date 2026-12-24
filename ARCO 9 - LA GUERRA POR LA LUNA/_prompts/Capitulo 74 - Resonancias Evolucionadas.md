@@ -5,7 +5,7 @@
 ## Capítulo 74 — Resonancias Evolucionadas
 
 > **Estado:** pendiente de escritura.
-> **Extensión objetivo:** 2.200–2.900 palabras.
+> **Extensión objetivo:** 2.500–3.200 palabras.
 > **POV:** Ren, tercera persona limitada.
 
 ---
@@ -69,7 +69,7 @@ Ren mira la ciudad destruida. Su familia está a salvo, pero miles no. Aoi le to
 
 ### Checklist
 
-- [ ] 2.200–2.900 palabras.
+- [ ] 2.500–3.200 palabras.
 - [ ] Evoluciona las Resonancias.
 - [ ] Muestra el ataque a la Tierra.
 - [ ] Desarrolla al grupo y su costo.

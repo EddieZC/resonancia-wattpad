@@ -5,7 +5,7 @@
 ## Capítulo 67 — El Camino Hacia la Luna
 
 > **Estado:** pendiente de escritura.
-> **Extensión objetivo:** 1.800–2.500 palabras.
+> **Extensión objetivo:** 2.000–2.500 palabras.
 > **POV:** Ren, tercera persona limitada.
 
 ---
@@ -70,7 +70,7 @@ La nave aterriza. La puerta de la fortaleza lunar se abre. Una voz dice: **“LA
 
 ### Checklist
 
-- [ ] 1.800–2.500 palabras.
+- [ ] 2.000–2.500 palabras.
 - [ ] Avanza la trama (viaje a la Luna).
 - [ ] Desarrolla a Ren, Aoi y Lyra.
 - [ ] Muestra una regla del mundo (la escala de la guerra).

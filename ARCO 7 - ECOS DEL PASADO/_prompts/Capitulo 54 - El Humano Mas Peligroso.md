@@ -5,7 +5,7 @@
 ## Capítulo 54 — El Humano Más Peligroso
 
 > **Estado:** pendiente de escritura.
-> **Extensión objetivo:** 2.000–2.700 palabras.
+> **Extensión objetivo:** 2.000–2.500 palabras.
 > **POV:** Ren, tercera persona limitada.
 
 ---
@@ -69,7 +69,7 @@ Ren mira la pantalla con su nueva clasificación. Aoi le toma la mano. Lyra apar
 
 ### Checklist
 
-- [ ] 2.000–2.700 palabras.
+- [ ] 2.000–2.500 palabras.
 - [ ] Avanza la trama (clasificación y orden de eliminación).
 - [ ] Desarrolla a Ren, Aoi y Lyra.
 - [ ] Muestra una regla del mundo (las civilizaciones votan).

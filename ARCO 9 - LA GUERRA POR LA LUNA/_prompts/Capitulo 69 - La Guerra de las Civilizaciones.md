@@ -5,7 +5,7 @@
 ## Capítulo 69 — La Guerra de las Civilizaciones
 
 > **Estado:** pendiente de escritura.
-> **Extensión objetivo:** 2.200–2.900 palabras.
+> **Extensión objetivo:** 2.500–3.200 palabras.
 > **POV:** Ren, tercera persona limitada.
 
 ---
@@ -68,7 +68,7 @@ Ren mira el campo de batalla. La humanidad retrocede. Un aliado le dice: “No p
 
 ### Checklist
 
-- [ ] 2.200–2.900 palabras.
+- [ ] 2.500–3.200 palabras.
 - [ ] Muestra la escala de la guerra.
 - [ ] Desarrolla a Ren y su liderazgo.
 - [ ] Muestra una regla del mundo (la humanidad es menor).

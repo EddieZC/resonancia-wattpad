@@ -20,9 +20,9 @@ Ayer le habían quitado el dinero del almuerzo. También los audífonos. Hoy tod
 
 ***
 
-Ren Aizaki no había dormido bien.
+Esa misma mañana, Ren Aizaki no había dormido bien.
 
-Eso tampoco era del todo cierto.
+Eso era quedarse corto.
 
 Había pasado buena parte de la noche despierto, observando el techo de su habitación.
 
@@ -90,7 +90,51 @@ Ren sonrió por fin.
 
 ***
 
-El camino al colegio transcurrió entre conversaciones absurdas sobre exámenes, videojuegos y la extraña capacidad de Yui para enfadarse por perder una partida clasificatoria.
+—¿Yui aún está enfadada por la partida? —preguntó Aoi.
+
+—No lo ha dicho en voz alta.
+
+—Eso no es un no.
+
+—Cuando se calla, es peor. —Ren se colgó la mochila del otro hombro—. Puede estar enfadada o tramando algo.
+
+—Con Yui, la segunda.
+
+—Peor.
+
+Aoi soltó una risa breve y le dio un empujón con el hombro. Ren dejó que lo moviera medio paso y no dijo nada.
+
+—Perdieron una partida clasificatoria, Ren. No una guerra.
+
+—Para ella es casi lo mismo.
+
+—¿Y tú? ¿No te enfadas cuando pierdes?
+
+—Dejo la consola. Es más rápido.
+
+—Eso es frío hasta para ti.
+
+—Las partidas se pierden igual de rápido.
+
+—No si te quedas dormido.
+
+—Eso acelera el proceso.
+
+—Qué considerado.
+
+—Sí.
+
+Aoi se rió otra vez, más bajo, y negó con la cabeza.
+
+—Vas a oírlo hasta que le ganes.
+
+—¿Y si no le gano?
+
+—Entonces me tocará oírlo a mí también.
+
+—Apoyo moral.
+
+—Apoyo incondicional —corrigió ella, y caminaron un trecho sin hablar.
 
 A mitad de camino, Aoi bajó la voz.
 
@@ -106,8 +150,6 @@ Ren no apartó la vista del cielo.
 
 El camino parecía normal, aunque Ren siguiera buscando la Luna.
 
-Cada cierto tiempo Ren levantaba la vista hacia el cielo.
-
 La Luna ya no podía verse.
 
 Aun así…
@@ -122,6 +164,8 @@ Las clases pasaron lentamente.
 
 Durante Historia, Ren salió unos minutos al baño.
 
+El tramo de aulas estaba vacío a esa hora. Los fluorescentes zumbaban sobre las baldosas y, detrás de una puerta cerrada, la voz de un profesor llegaba apagada, sin prisa. Olía a tiza y a suelo recién fregado.
+
 Al cruzar el pasillo sintió una presión en la nuca.
 
 Como si alguien observara desde muy arriba.
@@ -129,6 +173,8 @@ Como si alguien observara desde muy arriba.
 Levantó la vista por instinto.
 
 Solo había nubes.
+
+El patio quedó abajo, del otro lado de las ventanas, sin un solo alumno. El zumbido de los fluorescentes volvió a llenarle los oídos.
 
 Continuó caminando.
 
@@ -138,7 +184,7 @@ No dijo nada.
 
 En el comedor, Aoi hablaba más de lo habitual.
 
-Era una costumbre.
+Era una costumbre suya.
 
 Cuando Ren se encerraba en sí mismo, ella llenaba el silencio.
 
@@ -150,7 +196,7 @@ Cuando Ren se encerraba en sí mismo, ella llenaba el silencio.
 
 —Lo llamaste "una decepción evolutiva".
 
-—Seguía siendo constructiva.
+—No deja de ser constructiva.
 
 Ren soltó una risa corta.
 
@@ -162,9 +208,19 @@ Pero apenas duró un segundo.
 
 Él volvió a perderse en sus pensamientos.
 
-—¿Sigues pensando en anoche?
+Aoi movió la pajita y revolvió los hielos del vaso. Esperó. Ren tenía la mirada fija en la ventana del comedor, en un punto del patio donde no había nada que mirar.
 
-La pregunta escapó antes de que pudiera detenerla.
+—¿Te quedaste con hambre? —preguntó Aoi.
+
+—No.
+
+—Entonces come.
+
+Ren tomó los palillos y volvió a dejarlos sobre la bandeja. Aoi dejó la barbilla en la mano y no apartó los ojos de él.
+
+—¿Todavía piensas en anoche?
+
+La pregunta se le escapó a Aoi antes de que pudiera detenerla.
 
 Ren levantó la mirada.
 
@@ -218,13 +274,13 @@ Ren dejó escapar el aire lentamente.
 
 *Control antes que fuerza.*
 
-El más alto se movió primero. Adelantó el pie izquierdo antes que el hombro, y Ren salió de la trayectoria antes de que el puño naciera: paso corto hacia fuera, el antebrazo en alto para desviar la muñeca. No golpeó. Acompañó el brazo un instante y lo soltó. El más alto siguió de largo dos zancadas y apoyó una mano en la pared para no caer.
+El más alto se movió primero. Adelantó el pie izquierdo antes que el hombro, y Ren salió de la trayectoria antes de que el puño naciera: paso corto hacia fuera, el antebrazo en alto para desviar la muñeca. No golpeó. Acompañó el brazo un instante y lo soltó. El más alto se pasó de largo dos zancadas y apoyó una mano en la pared para no caer.
 
 Ren lo había previsto. El de los brazos cruzados no fue a por él: había estado mirando al chico todo el rato. Cuando se lanzó a por el chico, Ren ya había dado medio paso atrás; le cortó el antebrazo con el suyo y lo guió contra la pared. Lo soltó en cuanto el otro perdió el equilibrio.
 
 Junto al muro, Aoi contuvo la respiración y adelantó medio pie.
 
-El tercero, el que cerraba la salida, dudó. Cambió el peso de un pie a otro. Cuando se lanzó hacia delante, con más rabia que técnica, Ren ya tenía el pie plantado en el ángulo del pasaje, entre él y el chico, y la palma abierta delante.
+El tercero, el que cerraba la salida, dudó. Cambió el peso de un pie a otro. Cuando se lanzó hacia delante, con más rabia que técnica, Ren ya tenía el pie plantado en el ángulo del pasaje, entre el tercero y el chico, y la palma abierta delante.
 
 El tercero frenó en seco.
 
@@ -240,11 +296,13 @@ Luego se marcharon.
 
 Sin mirar atrás.
 
-Ren no los siguió. Se quedó quieto, con la mano abierta a media altura.
+Ren no fue tras ellos. Se quedó quieto, con la mano abierta a media altura.
 
 Aoi soltó el aire.
 
-Detrás de Ren, el chico seguía con el móvil levantado, temblando.
+Miró el móvil que no había desbloqueado, lo sostuvo un instante más en la palma y lo guardó.
+
+Detrás de Ren, el chico mantenía el móvil levantado, temblando.
 
 —¡Senpai…!
 
@@ -252,11 +310,11 @@ Ren recogió la mochila del suelo y se la tendió.
 
 —Toma. Vete a casa.
 
-El chico la aceptó con una mano. En la otra seguía el teléfono.
+El chico la aceptó con una mano. En la otra, el teléfono.
 
 —Pero… —Tragó saliva—. ¿Qué… qué fue eso?
 
-Ren miró el teléfono. La grabación seguía corriendo.
+Ren miró el teléfono. La grabación no se había detenido.
 
 Por un instante pensó en pedírselo. El chico temblaba tanto que la funda golpeaba contra su pecho. Ren habría podido quitárselo con dos dedos.
 
@@ -264,9 +322,11 @@ No lo hizo. Bajó la mano.
 
 —Vete a casa. Si vuelven, enséñaselo a un profesor.
 
-El chico asintió.
+El chico asintió. Se colgó la mochila de un hombro y apretó el móvil con las dos manos. Todavía le temblaban los dedos.
 
-Ren miró hacia arriba y vio la ventana: en la fachada que daba al pasaje, una cortina se movió y una silueta se apartó del cristal, pero el móvil que sostenía siguió en alto, grabando.
+—Gracias —murmuró, sin mirar a Ren.
+
+Ren miró hacia arriba y vio la ventana: en la fachada que daba al pasaje, una cortina se movió y una silueta se apartó del cristal, pero el móvil que sostenía permaneció en alto, grabando.
 
 Ren entornó los ojos.
 
@@ -276,9 +336,13 @@ No le gustaba que lo grabaran; no le gustaba destacar. Pero subir a averiguar qu
 
 Apartó la vista.
 
-Le dio una palmada breve en el hombro y se marchó sin esperar respuesta.
+Le dio una palmada breve en el hombro al chico y se marchó sin esperar respuesta.
 
-A sus espaldas, la pantalla del móvil siguió encendida.
+El chico echó a andar hacia el patio, despacio, con el móvil todavía levantado.
+
+Al pasar Ren junto al muro, Aoi ya no estaba.
+
+A sus espaldas, la pantalla del móvil del chico continuó encendida.
 
 Y detrás de aquel cristal, otra pantalla seguía encendida.
 
@@ -314,11 +378,11 @@ Era un silencio que Aoi conocía bien.
 
 —Porque, cuando el peligro termina, seguir golpeando no acaba la pelea; la convierte en castigo. —Habló despacio, sin apartar la vista del pasillo—. Si sigo atacando cuando ya no hace falta, dejo de defender a alguien. Empiezo a pelear por mí.
 
-Aoi seguía con los dedos cerrados alrededor del móvil.
+Aoi abrió la boca. No dijo nada.
 
 —Y ya vi lo que pasa cuando alguien no sabe cuándo detenerse —añadió Ren—. No quiero convertirme en esa persona.
 
-Aoi frunció el ceño, todavía inquieta. No insistió.
+Aoi frunció el ceño, todavía inquieta. Miró la mano de Ren sobre el marco, abierta y quieta, sin temblar, y se quedó mirándola un segundo de más. No insistió.
 
 Después apoyó también los brazos sobre su ventana.
 
@@ -333,6 +397,8 @@ Ella tenía razón.
 ***
 
 Esa noche, Takumi encontró a su hijo entrenando en el patio.
+
+La luz de la cocina se derramaba por la puerta entreabierta y recortaba la silueta de Ren sobre las baldosas. Ren repetía la misma secuencia despacio: un paso corto, la guardia alta, el aire que entraba y salía contado hasta cuatro. El frío le empañaba la respiración. No se detuvo al ver a su padre en el umbral. Takumi se quedó junto a la puerta, con las manos en los bolsillos, y esperó.
 
 A la hora de la cena había llamado el tutor de Ren: un chico de primero había denunciado un altercado junto al gimnasio; nadie resultó herido.
 
@@ -374,7 +440,7 @@ La habitación quedó completamente a oscuras.
 
 Caminó hasta la ventana.
 
-Frente a él, la luz del cuarto de Aoi seguía encendida.
+Frente a él, la luz del cuarto de Aoi continuaba encendida.
 
 Ella también estaba despierta.
 

@@ -5,7 +5,7 @@
 ## Capítulo 35 — ¿Por Qué No Peleas?
 
 > **Estado:** pendiente de escritura.
-> **Extensión objetivo:** 1.800–2.500 palabras.
+> **Extensión objetivo:** 2.000–2.500 palabras.
 > **POV:** Ren, tercera persona limitada.
 
 ---
@@ -67,7 +67,7 @@ Ren mira sus manos. Por primera vez en mucho tiempo, no las ve como un arma, sin
 
 ### Checklist
 
-- [ ] 1.800–2.500 palabras.
+- [ ] 2.000–2.500 palabras.
 - [ ] Revela el accidente y el miedo de Ren.
 - [ ] Desarrolla a Ren y Lyra.
 - [ ] Muestra la enseñanza de Takumi.

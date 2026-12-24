@@ -5,7 +5,7 @@
 ## Capítulo 61 — La Guerra Olvidada
 
 > **Estado:** pendiente de escritura.
-> **Extensión objetivo:** 2.000–2.700 palabras.
+> **Extensión objetivo:** 2.000–2.500 palabras.
 > **POV:** Ren, tercera persona limitada.
 
 ---
@@ -71,7 +71,7 @@ Ren mira la imagen de la Luna partida. La IA dice: “Tu mundo ya vivió esto un
 
 ### Checklist
 
-- [ ] 2.000–2.700 palabras.
+- [ ] 2.000–2.500 palabras.
 - [ ] Revela la guerra antigua y el origen de la Arena.
 - [ ] Mantiene la ambigüedad del Observador.
 - [ ] Conecta a Ren con el Vacío.

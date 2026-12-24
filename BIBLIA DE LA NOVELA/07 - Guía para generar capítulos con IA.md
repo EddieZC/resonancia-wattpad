@@ -143,15 +143,22 @@ la escena que hay que contar, no una cifra.
 **Regla:** un capítulo corto está bien si contiene un episodio completo. Un
 capítulo largo está mal si repite.
 
+> **Decisión del autor — 23/12/2026 (vigente):** todo capítulo nuevo (arcos
+> 5–10) o corregido en revisión debe quedar dentro de su rango: **normal
+> 2.000–2.500 palabras**; importante 2.500–3.200; final de arco 3.000–4.000;
+> prólogo 1.000–1.800; epílogo 1.200–2.200. No es retroactivo: los capítulos
+> 1–32 ya publicados conservan su conteo actual. Los 56 prompts pendientes de
+> los arcos 5–10 ya llevan la cifra nueva en su línea `Extensión objetivo`.
+
 Capítulo normal
 
-1.500–2.200 palabras.
+2.000–2.500 palabras.
 
 ---
 
 Capítulo importante
 
-2.200–3.000 palabras.
+2.500–3.200 palabras.
 
 ---
 
@@ -173,10 +180,11 @@ Epílogo
 
 ---
 
-> **Nota para los arcos 5–10:** los prompts amplían el rango normal a
-> 1.800–2.500 palabras y el importante hasta 2.200–3.200. Es una ampliación
-> deliberada por la escala de la saga; los capítulos 1–32 mantienen su promedio
-> de 1.600 palabras.
+> **Nota sobre los arcos 1–4:** los capítulos 1–32 mantienen su conteo
+> publicado y no se reescriben solo por longitud. Si alguno se corrige en el
+> futuro, la versión corregida sigue el rango vigente que le corresponda.
+> Los arcos 5–10 usan los mismos rangos que el resto de la novela (ya no hay
+> una ampliación propia).
 
 ---
 

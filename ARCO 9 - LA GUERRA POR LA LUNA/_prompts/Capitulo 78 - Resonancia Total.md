@@ -5,7 +5,7 @@
 ## Capítulo 78 — Resonancia Total
 
 > **Estado:** pendiente de escritura.
-> **Extensión objetivo:** 2.200–2.900 palabras.
+> **Extensión objetivo:** 2.500–3.200 palabras.
 > **POV:** Ren, tercera persona limitada.
 
 ---
@@ -71,7 +71,7 @@ Ren mira al administrador huir. El Corazón del Meteorito late frente a él. Aoi
 
 ### Checklist
 
-- [ ] 2.200–2.900 palabras.
+- [ ] 2.500–3.200 palabras.
 - [ ] Alcanza la Resonancia Total.
 - [ ] Muestra el costo de la transformación.
 - [ ] Desarrolla al grupo.

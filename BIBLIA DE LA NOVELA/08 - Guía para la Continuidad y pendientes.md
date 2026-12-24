@@ -1065,6 +1065,69 @@ Los comentarios de público o foro, los carteles y las citas siguen en comillas
 rectas sin negrita (los 8 comentarios de público/foro de los caps. 10–24 se
 quedaron como estaban). Sin cambios de canon.
 
+### Decisión del autor — 23/12/2026: longitud estándar de los capítulos
+
+El autor fija la longitud obligatoria para todo capítulo que se genere (arcos
+5–10) o se corrija en revisión: **capítulo normal 2.000–2.500 palabras**;
+capítulo importante 2.500–3.200; final de arco 3.000–4.000; prólogo
+1.000–1.800; epílogo 1.200–2.200. Sigue siendo referencia de ritmo, no cuota:
+no se rellena y no se alarga para llegar a una cifra.
+
+- **No es retroactivo:** los capítulos 1–32 ya publicados conservan su conteo
+  actual. Si alguno se corrige en el futuro, la versión corregida debe quedar
+  dentro del rango vigente que le corresponda.
+- **Prompts de los arcos 5–10:** se actualizaron los 56 prompts pendientes
+  (línea `Extensión objetivo` y checklist): 35 pasan a `2.000–2.500 palabras`
+  (normales), 15 a `2.500–3.200 palabras` (importantes) y 6 conservan
+  `3.000–4.000 palabras` (cierres de arco, de saga o de novela: caps. 40, 48,
+  56, 65, 81 y 88). Los 8 prompts ejecutados del Arco 4
+  (`_prompts/ejecutados/`) quedan como registro histórico y no se modifican.
+- **`07` (§LONGITUD)** y **`AGENTS.md`** quedan sincronizados con esta
+  decisión.
+- **D11–D12** (techo del cap. 9, 23/12/2026) queda como decisión histórica: el
+  cap. 9 publicado tiene 3.349 palabras y no se toca.
+
+### Corrección y ampliación del capítulo 3 aprobada por el autor — 23/12/2026
+
+El autor aprobó la prosa corregida y ampliada del capítulo 3 (2.189 palabras;
+QA: 0 bloques duplicados, 0 problemas de formato; techos: `Como si…` 2,
+`—Lo sé.` 1; 9 separadores `***`; familia de "seguir":
+5 formas). Arco 1: 18.305 palabras; total de los arcos 1–4: 57.771. Se aplicaron
+los 7 hallazgos de la ronda 2 (1 medio + 6 menores) y retoques de verificación
+r3/r4. **Sin cambios de canon:** se mantienen íntegras las decisiones del
+22/12/2026 (video de dos grabaciones con viral la de la ventana; Ren no va tras
+el vecino ni quita el teléfono al chico; sin adelantar infancia/accidente,
+reservado al cap. 35; "detrás del gimnasio"/"el pasaje"; "presión en la nuca"
+como intuición sin pista nueva).
+
+1. **Precisión del vecino.** El texto dice "Ren entornó los ojos." (sin gesto de
+   advertencia): `06` y la ficha 03 ajustan el resumen en consecuencia.
+2. **Geometría del cierre.** El chico permanece junto a Ren mientras Ren mira la
+   ventana; Ren le da la palmada y se marcha; el chico echa a andar hacia el
+   patio después ("A sus espaldas…" queda literal). Aoi guarda el móvil sin
+   desbloquear y se marcha antes de que Ren mire la ventana: no ve la toma (se
+   mantiene la suposición de Aoi en el cap. 4).
+3. **Ampliación (1.756 → 2.189, dentro del rango normal 2.000–2.500):** beat
+   dialogado en el camino sobre el enfado de Yui por la partida clasificatoria
+   (Yui solo mencionada, sin aparecer); textura sensorial en el pasillo (sin
+   pista nueva); beat de Aoi en el comedor antes de "¿Todavía piensas en
+   anoche?"; tras la pelea, cierre del móvil de Aoi en escena y beat del chico
+   ("Gracias" murmurado; conserva su grabación); beat de Aoi entre las dos
+   réplicas de Ren en la ventana; entrenamiento en el patio antes de la llamada
+   del tutor (presente, sin flashback ni técnica nombrada; el diálogo de Takumi
+   queda idéntico). Sin escenas, personajes ni separadores nuevos (siguen 9).
+4. **Nota aritmética.** El plan de ampliación había estimado ≤5 formas de
+   "seguir" contando mal el texto previo (había 17 formas, no 13–14); el texto
+   final queda en 5 formas (líneas 17, 151, 157, 347, 379) y 0 en lo añadido.
+   No es necesaria corrección de canon; queda anotado aquí.
+5. Otros retoques: apertura ("Eso era quedarse corto."), línea repetida de la
+   Luna suprimida, "…en el hombro al chico…" y "…la pantalla del móvil del chico
+   continuó encendida.", "entre el tercero y el chico", "Era una costumbre
+   suya.", "La pregunta se le escapó a Aoi…", "enséñaselo a un profesor"
+   restaurado, "Perdieron una partida clasificatoria, Ren. No una guerra.",
+   "Al pasar Ren junto al muro, Aoi ya no estaba." y "recortaba la silueta de
+   Ren sobre las baldosas."
+
 ### Cerradas en revisiones anteriores
 
 - Ryo Tanaka sobrevive a la guerra, gravemente herido y con la mano izquierda perdida.

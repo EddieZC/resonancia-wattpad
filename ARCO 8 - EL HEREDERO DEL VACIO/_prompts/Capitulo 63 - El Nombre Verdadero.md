@@ -5,7 +5,7 @@
 ## Capítulo 63 — El Nombre Verdadero
 
 > **Estado:** pendiente de escritura.
-> **Extensión objetivo:** 2.200–2.900 palabras.
+> **Extensión objetivo:** 2.500–3.200 palabras.
 > **POV:** Ren, tercera persona limitada.
 
 ---
@@ -67,7 +67,7 @@ Ren rechaza la oferta. La IA se apaga. Aoi lo abraza. Lyra lo mira con orgullo y
 
 ### Checklist
 
-- [ ] 2.200–2.900 palabras.
+- [ ] 2.500–3.200 palabras.
 - [ ] Revela el título del Observador y deja su nombre propio oculto.
 - [ ] Muestra la tentación y la negativa de Ren.
 - [ ] Desarrolla a Ren, Aoi y Lyra.

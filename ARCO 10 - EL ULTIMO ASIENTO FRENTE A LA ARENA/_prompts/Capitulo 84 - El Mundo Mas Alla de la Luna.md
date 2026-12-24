@@ -5,7 +5,7 @@
 ## Capítulo 84 — El Mundo Más Allá de la Luna
 
 > **Estado:** pendiente de escritura.
-> **Extensión objetivo:** 2.000–2.700 palabras.
+> **Extensión objetivo:** 2.000–2.500 palabras.
 > **POV:** Ren, tercera persona limitada.
 
 ---
@@ -68,7 +68,7 @@ Ren mira la plataforma circular. Los Observadores esperan. Una voz dice: **“El
 
 ### Checklist
 
-- [ ] 2.000–2.700 palabras.
+- [ ] 2.000–2.500 palabras.
 - [ ] Revela el significado del Último Asiento.
 - [ ] Presenta a los Observadores.
 - [ ] Muestra el costo del puesto.

@@ -99,7 +99,7 @@ Un **capítulo completo**, de la primera a la última línea, sin notas para el 
 
 ## Longitud
 
-- Sigue el rango del prompt del capítulo si lo hay (arcos 5–10: normalmente 1.800–2.500; importante 2.200–3.200; final de arco 3.000–4.000). Si no hay prompt: `07` (arcos 1–4: normal 1.500–2.200, importante 2.200–3.000; final 3.000–4.000; prólogo 1.000–1.800; epílogo 1.200–2.200).
+- **Longitud obligatoria (decisión del autor del 23/12/2026, `08` §8):** todo capítulo que generes o corrijas debe quedar en **2.000–2.500 palabras** si es normal; capítulo importante 2.500–3.200; final de arco 3.000–4.000; prólogo 1.000–1.800; epílogo 1.200–2.200. El prompt del capítulo trae la cifra en su línea `Extensión objetivo`; si el prompt y `07` difieren, prevalece `07`. No es retroactivo para los caps. 1–32.
 - La longitud es **referencia de ritmo, no cuota**: no rellenes para llegar a una cifra. Un capítulo corto está bien si contiene un episodio completo; uno largo está mal si repite. Si al expandir no añades conflicto, personaje, regla, vínculo o misterio nuevo, no lo hagas.
 - Antes de alargar, pregúntate si algo se está contando dos veces. No repitas un episodio, conflicto o intercambio de otro capítulo.
 

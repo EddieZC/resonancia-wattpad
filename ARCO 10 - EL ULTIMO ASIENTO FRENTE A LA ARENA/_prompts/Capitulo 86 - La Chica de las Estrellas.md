@@ -5,7 +5,7 @@
 ## Capítulo 86 — La Chica de las Estrellas
 
 > **Estado:** pendiente de escritura.
-> **Extensión objetivo:** 2.000–2.700 palabras.
+> **Extensión objetivo:** 2.000–2.500 palabras.
 > **POV:** Ren, tercera persona limitada (con escenas de Aoi).
 
 ---
@@ -71,7 +71,7 @@ Los Observadores aceptan el nuevo enfoque. Ren mira a Lyra. “Vamos a cambiar e
 
 ### Checklist
 
-- [ ] 2.000–2.700 palabras.
+- [ ] 2.000–2.500 palabras.
 - [ ] Reúne a Ren y Lyra; conecta con Aoi.
 - [ ] Ren rechaza el sistema antiguo.
 - [ ] El examen mide compasión.

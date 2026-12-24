@@ -51,7 +51,7 @@ Antes de editar, lee:
 1. **Fluidez y prosa**
    - Frases torpes, largas o repetitivas; transiciones flojas; redundancias; palabras comodín; adverbios innecesarios; tiempos verbales inconsistentes; concordancia; puntuación; tildes; mayúsculas.
    - Descripciones cinematográficas y sensoriales sin recargar; muestra emociones con gestos/silencios en vez de explicarlas cuando el sentido se conserve.
-   - Mantén la longitud dentro del rango del prompt/`07` sin recortar contenido necesario ni añadir relleno; si recortas, que sea aire/redundancia, no escenas, información o siembras.
+   - Mantén la longitud dentro del rango vigente (capítulo normal: 2.000–2.500 palabras; importante 2.500–3.200; final de arco 3.000–4.000) sin recortar contenido necesario ni añadir relleno; si recortas, que sea aire/redundancia, no escenas, información o siembras.
 
 2. **Diálogos y voces**
    - Naturalidad y ritmo; que cada personaje suene distinto según `personajes.md` y `07` (Ren reservado y humor seco; Aoi directa y cálida; Lyra torpe y directa; Takumi breve; Miyako cálida y perceptiva; Yui sarcástica; Mika bromista pero capaz de seriedad; Haru analítico y nervioso, etc.).

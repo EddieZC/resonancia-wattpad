@@ -77,13 +77,16 @@ que fuerza.
 **Resumen:** Un chico de primer año es acosado por tres estudiantes detrás del
 gimnasio comunitario. Ren interviene sin golpear: lee los patrones de los tres,
 esquiva, desvía y desequilibra hasta que los agresores se van. Aoi presencia la
-pelea desde el muro. Hay dos grabaciones: el chico graba con el móvil temblando,
-casi apuntando al suelo, y un vecino sin nombre graba desde una ventana que da
-al pasaje, de frente y estable. Ren ve la grabación del chico corriendo y
-considera quitárselo, pero no lo hace; advierte al vecino con la mirada y decide
-no subir a investigar. Aoi le pregunta por qué se detiene; Ren explica que
-seguir golpeando sería castigo, no defensa. Tras la llamada del tutor, Takumi
-le aconseja no confundir contención con represión.
+pelea desde el muro, con el móvil sin desbloquear, y se marcha antes de que Ren
+mire la ventana: no ve esa toma. Hay dos grabaciones: el chico graba con el
+móvil temblando, casi apuntando al suelo, y un vecino sin nombre graba desde una
+ventana que da al pasaje, de frente y estable. Ren considera pedirle el teléfono
+al chico, pero no lo hace; entorna los ojos ante la grabación de la ventana,
+calcula el ángulo y decide no subir a investigar; el chico se marcha con su
+grabación intacta. Aoi le pregunta por qué se detiene; Ren explica que seguir
+golpeando sería castigo, no defensa. Takumi encuentra a Ren entrenando en el
+patio; tras la llamada del tutor, le aconseja no confundir contención con
+represión.
 
 **Siembra:** el video del pasaje detrás del gimnasio (dos grabaciones; la
 versión viral en el cap. 4 es la de la ventana).

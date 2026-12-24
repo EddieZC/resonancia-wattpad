@@ -5,7 +5,7 @@
 ## Capítulo 55 — La Chica Que Se Quedó
 
 > **Estado:** pendiente de escritura.
-> **Extensión objetivo:** 1.800–2.500 palabras.
+> **Extensión objetivo:** 2.000–2.500 palabras.
 > **POV:** Ren, tercera persona limitada.
 
 ---
@@ -68,7 +68,7 @@ Aoi se queda. Ren la mira como si acabara de entender algo. La pantalla muestra:
 
 ### Checklist
 
-- [ ] 1.800–2.500 palabras.
+- [ ] 2.000–2.500 palabras.
 - [ ] Desarrolla la decisión de Aoi.
 - [ ] Muestra el costo familiar.
 - [ ] Recompone el grupo sin resolver el triángulo.

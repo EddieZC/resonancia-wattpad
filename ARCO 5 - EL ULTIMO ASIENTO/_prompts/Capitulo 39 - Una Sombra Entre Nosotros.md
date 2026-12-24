@@ -5,7 +5,7 @@
 ## Capítulo 39 — Una Sombra Entre Nosotros
 
 > **Estado:** pendiente de escritura.
-> **Extensión objetivo:** 2.000–2.700 palabras.
+> **Extensión objetivo:** 2.000–2.500 palabras.
 > **POV:** Ren, tercera persona limitada.
 
 ---
@@ -71,7 +71,7 @@ Ren mira la pantalla con la frase “DESPERTAR: INMINENTE”. Aoi le pregunta qu
 
 ### Checklist
 
-- [ ] 2.000–2.700 palabras.
+- [ ] 2.000–2.500 palabras.
 - [ ] Avanza la trama (traición, resultados alterados).
 - [ ] Desarrolla a Lyra, Aoi y Haru.
 - [ ] Muestra una regla del mundo (la Arena puede ser manipulada).

@@ -5,7 +5,7 @@
 ## Capítulo 36 — La Última Prueba
 
 > **Estado:** pendiente de escritura.
-> **Extensión objetivo:** 1.800–2.500 palabras.
+> **Extensión objetivo:** 2.000–2.500 palabras.
 > **POV:** Ren, tercera persona limitada.
 
 ---
@@ -67,7 +67,7 @@ Ren sale de la prueba con polvo en la ropa y sangre en las manos —no suya—. 
 
 ### Checklist
 
-- [ ] 1.800–2.500 palabras.
+- [ ] 2.000–2.500 palabras.
 - [ ] Avanza la trama (misión de rescate, liderazgo).
 - [ ] Desarrolla a Ren y al grupo.
 - [ ] Muestra una regla del mundo (la Arena mide prioridades).

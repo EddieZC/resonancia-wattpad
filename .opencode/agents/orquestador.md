@@ -131,7 +131,7 @@ Si un prompt contradice la biblia o el canon congelado, prevalece la biblia: **n
    - Ejecuta sobre ese staging:
      `pwsh -NoProfile -File "Utilidades/auditar-duplicados.ps1" -Raiz "$qa"`
      y `pwsh -NoProfile -File "Utilidades/contar-palabras.ps1" -Raiz "$qa"` (sin `-Actualizar09`).
-   - Exige: **0 problemas de formato**, **0 bloques de diálogo de 3+ líneas repetidos entre capítulos**, y conteo real de palabras dentro del rango objetivo del prompt/`07` (la longitud es referencia de ritmo, no cuota; no aceptes relleno).
+   - Exige: **0 problemas de formato**, **0 bloques de diálogo de 3+ líneas repetidos entre capítulos**, y conteo real de palabras dentro del rango objetivo (normal 2.000–2.500; importante 2.500–3.200; final de arco 3.000–4.000) del prompt/`07` (la longitud es referencia de ritmo, no cuota; no aceptes relleno).
    - Si el QA falla por formato o duplicados, pide corrección al `line-editor` o `novel-writer` según corresponda y repite el QA. No dejes el staging dentro del repo ni modifiques los capítulos existentes.
 10. **Resumen al autor y aprobación:**
     - Presenta: carpeta de trabajo, archivos generados, cambios principales, resumen de `desarrollo.md` / `continuidad.md` / `beta.md`, nota del beta-reader, resultado del QA (formato, duplicados, palabras), decisiones pendientes o avisos.
@@ -232,7 +232,7 @@ Si un prompt contradice la biblia o el canon congelado, prevalece la biblia: **n
 - `…en el pecho`: solo caps. 1, 9, 24, 27 y 32 (motivo, no tic).
 - `—Lo sé.` / `—¿Por qué?` / `—No lo sé.`: ≤ 8 en toda la saga 1.
 - **0 bloques de diálogo de 3+ líneas repetidos** entre capítulos distintos y 0 problemas de formato en `auditar-duplicados.ps1`.
-- Longitud: sigue el rango del prompt del capítulo; si no hay prompt, `07` (arcos 1–4: normal 1.500–2.200, importante 2.200–3.000, final de arco 3.000–4.000; arcos 5–10: normal 1.800–2.500, importante 2.200–3.200, final de arco 3.000–4.000; prólogo 1.000–1.800; epílogo 1.200–2.200). Es referencia de ritmo, no cuota: **un capítulo corto está bien si contiene un episodio completo; uno largo está mal si repite**.
+- Longitud: rango vigente de `07` §LONGITUD (decisión del autor del 23/12/2026): **capítulo normal 2.000–2.500**, importante 2.500–3.200, final de arco 3.000–4.000, prólogo 1.000–1.800, epílogo 1.200–2.200. El prompt del capítulo ya trae la cifra en `Extensión objetivo`; si difiere, prevalece `07`. Aplica a todo capítulo nuevo o corregido; los caps. 1–32 publicados no se reescriben solo por longitud. Es referencia de ritmo, no cuota: **un episodio completo puede ser corto; un capítulo largo está mal si repite**.
 
 ## Objetivos mínimos de un capítulo
 

@@ -5,7 +5,7 @@
 ## Capítulo 59 — La Decisión de Lyra
 
 > **Estado:** pendiente de escritura.
-> **Extensión objetivo:** 1.800–2.500 palabras.
+> **Extensión objetivo:** 2.000–2.500 palabras.
 > **POV:** Ren, tercera persona limitada (con escenas de Lyra).
 
 ---
@@ -68,7 +68,7 @@ Lyra se queda con el grupo. Aoi le dice: “Esto no significa que confíe en ti�
 
 ### Checklist
 
-- [ ] 1.800–2.500 palabras.
+- [ ] 2.000–2.500 palabras.
 - [ ] Desarrolla la decisión de Lyra.
 - [ ] Muestra el costo familiar.
 - [ ] Recompone el grupo sin resolver la confianza.

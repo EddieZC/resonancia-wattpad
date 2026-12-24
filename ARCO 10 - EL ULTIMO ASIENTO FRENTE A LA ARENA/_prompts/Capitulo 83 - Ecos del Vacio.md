@@ -5,7 +5,7 @@
 ## Capítulo 83 — Ecos del Vacío
 
 > **Estado:** pendiente de escritura.
-> **Extensión objetivo:** 1.500–2.200 palabras.
+> **Extensión objetivo:** 2.000–2.500 palabras.
 > **POV:** Aoi, tercera persona limitada.
 
 ---
@@ -71,7 +71,7 @@ La nave se prepara. Aoi mira la Luna inerte por la ventana. Lyra le dice: “Pue
 
 ### Checklist
 
-- [ ] 1.500–2.200 palabras.
+- [ ] 2.000–2.500 palabras.
 - [ ] Reúne al grupo y decide seguir la señal.
 - [ ] Desarrolla a Aoi y Lyra.
 - [ ] Muestra una regla del mundo (los Observadores tienen un lugar).

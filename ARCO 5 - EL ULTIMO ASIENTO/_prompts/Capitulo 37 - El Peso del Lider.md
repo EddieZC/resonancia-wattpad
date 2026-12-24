@@ -5,7 +5,7 @@
 ## Capítulo 37 — El Peso del Líder
 
 > **Estado:** pendiente de escritura.
-> **Extensión objetivo:** 1.800–2.500 palabras.
+> **Extensión objetivo:** 2.000–2.500 palabras.
 > **POV:** Ren, tercera persona limitada.
 
 ---
@@ -67,7 +67,7 @@ Ren mira a los participantes que lo siguen. Por primera vez, no ve un grupo de d
 
 ### Checklist
 
-- [ ] 1.800–2.500 palabras.
+- [ ] 2.000–2.500 palabras.
 - [ ] Avanza la trama (liderazgo, decisión difícil).
 - [ ] Desarrolla a Ren y al grupo.
 - [ ] Muestra una regla del mundo (la Arena mide liderazgo y recursos).

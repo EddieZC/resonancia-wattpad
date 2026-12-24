@@ -5,7 +5,7 @@
 ## Capítulo 51 — ¿Me Estabas Usando?
 
 > **Estado:** pendiente de escritura.
-> **Extensión objetivo:** 2.200–3.000 palabras.
+> **Extensión objetivo:** 2.500–3.200 palabras.
 > **POV:** Ren, tercera persona limitada.
 
 ---
@@ -73,7 +73,7 @@ Lyra se queda sola en la sala. Mira el mensaje de su familia. Luego mira la puer
 
 ### Checklist
 
-- [ ] 2.200–3.000 palabras.
+- [ ] 2.500–3.200 palabras.
 - [ ] Revela la segunda traición de Lyra, no la misión ya confesada.
 - [ ] Rompe la confianza del grupo.
 - [ ] Desarrolla a Lyra sin convertirla en villana.

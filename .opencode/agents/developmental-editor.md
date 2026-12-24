@@ -69,7 +69,7 @@ Incluye estos bloques, con citas breves o referencias a escena/línea para ubica
 3. **Ritmo**
    - Dónde se arrastra (escenas largas sin conflicto nuevo, repetición, explicación excesiva, relleno para llegar a palabras).
    - Dónde se apresura (transiciones bruscas, conflicto resuelto demasiado rápido, escena clave despachada en dos líneas).
-   - Extensión real frente al rango objetivo: recuerda que la longitud es referencia de ritmo, no cuota; señala si sobra texto que repite o si falta desarrollo de una escena necesaria.
+   - Extensión real frente al rango objetivo (`07` §LONGITUD: normal 2.000–2.500; importante 2.500–3.200; final de arco 3.000–4.000): si el capítulo no es importante ni cierre y queda fuera de 2.000–2.500, márcalo como hallazgo GRAVE (por debajo: falta desarrollo; por encima: recorte o relleno). Recuerda que la longitud es referencia de ritmo, no cuota; señala si sobra texto que repite o si falta desarrollo de una escena necesaria.
    - ¿Se está contando dos veces el mismo episodio o un intercambio equivalente a otro capítulo? (La repetición literal de bloques de 3+ líneas la detecta `auditar-duplicados.ps1`, pero tú debes detectar repetición de contenido/estructura).
 4. **Tensión y emoción**
    - Dónde sube, dónde cae sin motivo, si el conflicto se entiende y pesa.

@@ -5,7 +5,7 @@
 ## Capítulo 41 — El Elegido de Emergencia
 
 > **Estado:** pendiente de escritura.
-> **Extensión objetivo:** 1.800–2.500 palabras.
+> **Extensión objetivo:** 2.000–2.500 palabras.
 > **POV:** Ren, tercera persona limitada.
 
 ---
@@ -68,7 +68,7 @@ Ren sale del combate sostenido por Aoi. La pantalla muestra: **“RECALCULACIÓN
 
 ### Checklist
 
-- [ ] 1.800–2.500 palabras.
+- [ ] 2.000–2.500 palabras.
 - [ ] Avanza la trama (primer combate por equipos).
 - [ ] Desarrolla a Ren y al grupo.
 - [ ] Muestra una regla del mundo (la Arena mide niveles reales).

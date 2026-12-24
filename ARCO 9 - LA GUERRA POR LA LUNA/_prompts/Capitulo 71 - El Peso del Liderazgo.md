@@ -5,7 +5,7 @@
 ## Capítulo 71 — El Peso del Liderazgo
 
 > **Estado:** pendiente de escritura.
-> **Extensión objetivo:** 1.800–2.500 palabras.
+> **Extensión objetivo:** 2.000–2.500 palabras.
 > **POV:** Ren, tercera persona limitada.
 
 ---
@@ -68,7 +68,7 @@ Ren mira el mapa de la fortaleza. La ruta al núcleo está marcada. Aoi le pregu
 
 ### Checklist
 
-- [ ] 1.800–2.500 palabras.
+- [ ] 2.000–2.500 palabras.
 - [ ] Desarrolla el liderazgo de Ren.
 - [ ] Muestra el costo de decidir.
 - [ ] Prepara la ruta al núcleo.

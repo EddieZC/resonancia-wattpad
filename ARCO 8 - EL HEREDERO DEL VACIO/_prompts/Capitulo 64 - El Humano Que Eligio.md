@@ -5,7 +5,7 @@
 ## Capítulo 64 — El Humano Que Eligió
 
 > **Estado:** pendiente de escritura.
-> **Extensión objetivo:** 2.200–2.900 palabras.
+> **Extensión objetivo:** 2.500–3.200 palabras.
 > **POV:** Ren, tercera persona limitada.
 
 ---
@@ -68,7 +68,7 @@ Ren mira al enemigo retirarse. Aoi le pregunta si cree que puede ganar. Ren: “
 
 ### Checklist
 
-- [ ] 2.200–2.900 palabras.
+- [ ] 2.500–3.200 palabras.
 - [ ] Presenta la lógica del Vacío.
 - [ ] Desarrolla el debate moral.
 - [ ] Reafirma la humanidad de Ren.

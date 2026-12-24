@@ -5,7 +5,7 @@
 ## Capítulo 60 — El Mundo Contra Uno
 
 > **Estado:** pendiente de escritura.
-> **Extensión objetivo:** 2.000–2.700 palabras.
+> **Extensión objetivo:** 2.000–2.500 palabras.
 > **POV:** Ren, tercera persona limitada.
 
 ---
@@ -68,7 +68,7 @@ Ren mira la recompensa en la pantalla. Aoi le dice: “No vas a entregarte”. R
 
 ### Checklist
 
-- [ ] 2.000–2.700 palabras.
+- [ ] 2.000–2.500 palabras.
 - [ ] Avanza la trama (Ren como enemigo público).
 - [ ] Desarrolla al grupo y sus familias.
 - [ ] Muestra una regla del mundo (la política de las civilizaciones).

@@ -5,7 +5,7 @@
 ## Capítulo 72 — El Corazón del Meteorito
 
 > **Estado:** pendiente de escritura.
-> **Extensión objetivo:** 2.200–2.900 palabras.
+> **Extensión objetivo:** 2.500–3.200 palabras.
 > **POV:** Ren, tercera persona limitada.
 
 ---
@@ -68,7 +68,7 @@ Ren mira el Corazón. La voz repite: **“El heredero ha llegado.”** Aoi le pr
 
 ### Checklist
 
-- [ ] 2.200–2.900 palabras.
+- [ ] 2.500–3.200 palabras.
 - [ ] Revela el Corazón y el costo del sistema.
 - [ ] Desarrolla las reacciones del grupo.
 - [ ] Conecta a Ren con el sistema.

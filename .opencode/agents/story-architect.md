@@ -73,7 +73,7 @@ Estructura recomendada (puedes adaptar el formato, pero no omitir estos puntos):
 **Título:** Título vigente
 **Ubicación temporal:** Día absoluto / Arena Día / fase (según 08 §9 y el prompt)
 **Narrador:** omnisciente cinematográfico, foco predominante Ren (o el que corresponda), foco claro por escena
-**Extensión objetivo:** rango en palabras (según prompt y 07)
+**Extensión objetivo:** rango en palabras según el prompt y `07` (normal 2.000–2.500; importante 2.500–3.200; final de arco 3.000–4.000)
 
 ## 1. Objetivo y función
 - Objetivo del capítulo.
@@ -127,7 +127,7 @@ Para cada escena:
 
 - **Mínimo 3 objetivos** de los 7; si no se cumple, el capítulo es relleno. Prioriza el objetivo y la función que fija `06`/`09` y el prompt.
 - Estructura: apertura con imagen fuerte (nunca empezar explicando); desarrollo con mucho diálogo y acción; conflicto claro; avance del arco aunque sea pequeño; momento humano/cotidiano; gancho final. No escribir resúmenes: el plan debe describir escenas completas, no un resumen genérico.
-- La longitud es referencia de ritmo, no cuota: no planifiques relleno para llegar a una cifra. Si el capítulo puede contar un episodio completo en menos palabras, está bien; si se alarga, debe aportar algo nuevo en cada escena.
+- La longitud es referencia de ritmo, no cuota; el rango vigente está en `07` §LONGITUD (normal 2.000–2.500; importante 2.500–3.200; final de arco 3.000–4.000). No planifiques relleno para llegar a una cifra: si el capítulo puede contar un episodio completo en menos palabras, está bien; si se alarga, debe aportar algo nuevo en cada escena; nunca supere el máximo del rango sin motivo.
 - **No repetir** episodios, conflictos o intercambios de capítulos anteriores. Si el prompt o tu idea se parecen a algo ya contado, cambia el enfoque o el reparto de la escena y anótalo.
 
 ## Voz y tono

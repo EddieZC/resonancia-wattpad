@@ -5,7 +5,7 @@
 ## Capítulo 62 — La Mentira de la Arena
 
 > **Estado:** pendiente de escritura.
-> **Extensión objetivo:** 2.000–2.700 palabras.
+> **Extensión objetivo:** 2.000–2.500 palabras.
 > **POV:** Ren, tercera persona limitada.
 
 ---
@@ -68,7 +68,7 @@ Ren mira la pantalla con la elección. Aoi le pregunta qué dice. Ren: “Que pu
 
 ### Checklist
 
-- [ ] 2.000–2.700 palabras.
+- [ ] 2.000–2.500 palabras.
 - [ ] Revela la mentira personal de la Arena.
 - [ ] Desarrolla las reacciones del grupo.
 - [ ] Prepara la elección de Ren.

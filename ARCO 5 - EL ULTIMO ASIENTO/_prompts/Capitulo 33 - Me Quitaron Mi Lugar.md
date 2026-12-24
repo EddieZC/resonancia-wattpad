@@ -5,7 +5,7 @@
 ## Capítulo 33 — Me Quitaron Mi Lugar
 
 > **Estado:** pendiente de escritura.
-> **Extensión objetivo:** 1.800–2.500 palabras.
+> **Extensión objetivo:** 2.000–2.500 palabras.
 > **Foco:** narrador omnisciente cinematográfico, con Ren como foco predominante y foco claro por escena.
 
 ---
@@ -68,7 +68,7 @@ El sistema anuncia la Fase 03. Ren mira la plataforma central desde su nuevo asi
 
 ### Checklist
 
-- [ ] 1.800–2.500 palabras.
+- [ ] 2.000–2.500 palabras.
 - [ ] Avanza la trama (pérdida del escondite, nueva fase).
 - [ ] Desarrolla a Ren y su relación con el grupo.
 - [ ] Muestra una regla del mundo (la Arena reubica a los sujetos).

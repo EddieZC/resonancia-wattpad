@@ -5,7 +5,7 @@
 ## Capítulo 57 — El Despertar del Vacío
 
 > **Estado:** pendiente de escritura.
-> **Extensión objetivo:** 2.000–2.700 palabras.
+> **Extensión objetivo:** 2.000–2.500 palabras.
 > **POV:** Ren, tercera persona limitada.
 
 ---
@@ -69,7 +69,7 @@ Aoi sostiene a Ren entre los restos de la colonia. Él repite: “No quería”.
 
 ### Checklist
 
-- [ ] 2.000–2.700 palabras.
+- [ ] 2.000–2.500 palabras.
 - [ ] Muestra el poder del Vacío.
 - [ ] Mantiene la compasión por Ren.
 - [ ] Desarrolla a Ren y Aoi.

@@ -5,7 +5,7 @@
 ## Capítulo 73 — La Verdad de la Luna
 
 > **Estado:** pendiente de escritura.
-> **Extensión objetivo:** 2.000–2.700 palabras.
+> **Extensión objetivo:** 2.000–2.500 palabras.
 > **POV:** Ren, tercera persona limitada.
 
 ---
@@ -68,7 +68,7 @@ Ren mira el Corazón. La IA muestra el último juicio: una civilización entera 
 
 ### Checklist
 
-- [ ] 2.000–2.700 palabras.
+- [ ] 2.000–2.500 palabras.
 - [ ] Revela la verdad de la Luna.
 - [ ] Aumenta la escala del conflicto.
 - [ ] Prepara la elección de Ren.

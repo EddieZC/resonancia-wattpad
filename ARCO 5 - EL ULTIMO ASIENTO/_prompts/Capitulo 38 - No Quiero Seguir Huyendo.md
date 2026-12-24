@@ -5,7 +5,7 @@
 ## Capítulo 38 — No Quiero Seguir Huyendo
 
 > **Estado:** pendiente de escritura.
-> **Extensión objetivo:** 1.800–2.500 palabras.
+> **Extensión objetivo:** 2.000–2.500 palabras.
 > **POV:** Ren, tercera persona limitada.
 
 ---
@@ -67,7 +67,7 @@ Ren sale de la Arena con la inscripción aceptada. Aoi lo espera. No lo abraza. 
 
 ### Checklist
 
-- [ ] 1.800–2.500 palabras.
+- [ ] 2.000–2.500 palabras.
 - [ ] Avanza la trama (decisión de pelear, familia en riesgo).
 - [ ] Desarrolla a Ren, Aoi y Lyra.
 - [ ] Muestra una regla del mundo (la Arena evalúa familias).

@@ -5,7 +5,7 @@
 ## Capítulo 42 — El Humano Que Mintió
 
 > **Estado:** pendiente de escritura.
-> **Extensión objetivo:** 1.800–2.500 palabras.
+> **Extensión objetivo:** 2.000–2.500 palabras.
 > **POV:** Ren, tercera persona limitada.
 
 ---
@@ -68,7 +68,7 @@ Ren sale de la sala de medición con el símbolo ardiendo bajo la piel. Aoi le p
 
 ### Checklist
 
-- [ ] 1.800–2.500 palabras.
+- [ ] 2.000–2.500 palabras.
 - [ ] Avanza la trama (recalificación, división del consejo).
 - [ ] Desarrolla a Ren y al grupo.
 - [ ] Muestra una regla del mundo (la Arena no puede medir a Ren).

@@ -5,7 +5,7 @@
 ## Capítulo 47 — El Traidor Entre Nosotros
 
 > **Estado:** pendiente de escritura.
-> **Extensión objetivo:** 2.200–2.900 palabras.
+> **Extensión objetivo:** 2.500–3.200 palabras.
 > **POV:** Ren, tercera persona limitada.
 
 ---
@@ -74,7 +74,7 @@ Daichi desaparece por un pasillo restringido. Ren quiere seguirlo, pero Aoi lo d
 
 ### Checklist
 
-- [ ] 2.200–2.900 palabras.
+- [ ] 2.500–3.200 palabras.
 - [ ] Revela al traidor y su motivo.
 - [ ] Rompe la confianza del grupo.
 - [ ] Da un costo físico o emocional.

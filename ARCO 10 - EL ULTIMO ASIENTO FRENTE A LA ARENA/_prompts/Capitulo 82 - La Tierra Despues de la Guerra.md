@@ -5,7 +5,7 @@
 ## Capítulo 82 — La Tierra Después de la Guerra
 
 > **Estado:** pendiente de escritura.
-> **Extensión objetivo:** 1.500–2.200 palabras.
+> **Extensión objetivo:** 2.000–2.500 palabras.
 > **POV:** Aoi, tercera persona limitada.
 
 ---
@@ -68,7 +68,7 @@ Aoi llega al observatorio. Haru le muestra la señal. En la pantalla, un patrón
 
 ### Checklist
 
-- [ ] 1.500–2.200 palabras.
+- [ ] 2.000–2.500 palabras.
 - [ ] Muestra el mundo después de la guerra.
 - [ ] Desarrolla el duelo de Aoi.
 - [ ] Conecta con la familia de Ren.

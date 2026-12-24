@@ -5,7 +5,7 @@
 ## Capítulo 49 — El Archivo Prohibido
 
 > **Estado:** pendiente de escritura.
-> **Extensión objetivo:** 1.800–2.500 palabras.
+> **Extensión objetivo:** 2.000–2.500 palabras.
 > **POV:** Ren, tercera persona limitada.
 
 ---
@@ -69,7 +69,7 @@ Ren sale del archivo con el cristal en la mano. Aoi le pregunta qué significa �
 
 ### Checklist
 
-- [ ] 1.800–2.500 palabras.
+- [ ] 2.000–2.500 palabras.
 - [ ] Avanza la trama (archivo prohibido, Ren borrado de los registros públicos antes de nacer).
 - [ ] Desarrolla a Ren, Lyra y Aoi.
 - [ ] Muestra una regla del mundo (los registros pueden ser borrados).

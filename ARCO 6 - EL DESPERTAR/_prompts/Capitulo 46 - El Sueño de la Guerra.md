@@ -5,7 +5,7 @@
 ## Capítulo 46 — El Sueño de la Guerra
 
 > **Estado:** pendiente de escritura.
-> **Extensión objetivo:** 1.800–2.500 palabras.
+> **Extensión objetivo:** 2.000–2.500 palabras.
 > **POV:** Ren, tercera persona limitada.
 
 ---
@@ -68,7 +68,7 @@ Ren mira su mano. El símbolo sigue ahí. Aoi le pregunta qué vio. Ren: “Una 
 
 ### Checklist
 
-- [ ] 1.800–2.500 palabras.
+- [ ] 2.000–2.500 palabras.
 - [ ] Abre el misterio del Último Observador.
 - [ ] Muestra el costo emocional del sueño.
 - [ ] Desarrolla a Ren, Aoi y Lyra.

@@ -5,7 +5,7 @@
 ## Capítulo 77 — La Promesa de Lyra
 
 > **Estado:** pendiente de escritura.
-> **Extensión objetivo:** 2.200–2.900 palabras.
+> **Extensión objetivo:** 2.500–3.200 palabras.
 > **POV:** Ren, tercera persona limitada.
 
 ---
@@ -68,7 +68,7 @@ Ren mira la Tierra desde la nave. Lyra está a su lado. Aoi, al otro. La Luna ll
 
 ### Checklist
 
-- [ ] 2.200–2.900 palabras.
+- [ ] 2.500–3.200 palabras.
 - [ ] Cierra el arco emocional de Lyra.
 - [ ] Muestra la batalla final de la Tierra.
 - [ ] Prepara el enfrentamiento decisivo.

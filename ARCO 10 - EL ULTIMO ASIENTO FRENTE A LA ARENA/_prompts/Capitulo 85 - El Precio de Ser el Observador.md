@@ -5,7 +5,7 @@
 ## Capítulo 85 — El Precio de Ser el Observador
 
 > **Estado:** pendiente de escritura.
-> **Extensión objetivo:** 1.800–2.500 palabras.
+> **Extensión objetivo:** 2.000–2.500 palabras.
 > **POV:** Ren, tercera persona limitada.
 
 ---
@@ -67,7 +67,7 @@ Lyra le dice a Ren: “No vine a salvarte. Vine a recordarte que todavía puedes
 
 ### Checklist
 
-- [ ] 1.800–2.500 palabras.
+- [ ] 2.000–2.500 palabras.
 - [ ] Muestra el costo del puesto.
 - [ ] Desarrolla a Ren y Lyra.
 - [ ] Muestra las Arenas infinitas y las civilizaciones perdidas.

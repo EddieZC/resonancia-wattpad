@@ -5,7 +5,7 @@
 ## Capítulo 34 — Ver Perder a los Fuertes
 
 > **Estado:** pendiente de escritura.
-> **Extensión objetivo:** 1.800–2.500 palabras.
+> **Extensión objetivo:** 2.000–2.500 palabras.
 > **POV:** Ren, tercera persona limitada.
 
 ---
@@ -68,7 +68,7 @@ Ren mira la etiqueta en la pantalla. Aoi se va sin despedirse. Mika le dice: “
 
 ### Checklist
 
-- [ ] 1.800–2.500 palabras.
+- [ ] 2.000–2.500 palabras.
 - [ ] Avanza la trama (derrota de los fuertes, etiqueta de liderazgo).
 - [ ] Desarrolla a Ren y Aoi.
 - [ ] Muestra una regla del mundo (la Arena mide liderazgo).

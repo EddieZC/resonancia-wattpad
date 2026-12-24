@@ -5,7 +5,7 @@
 ## Capítulo 53 — El Fragmento Sellado
 
 > **Estado:** pendiente de escritura.
-> **Extensión objetivo:** 2.000–2.700 palabras.
+> **Extensión objetivo:** 2.000–2.500 palabras.
 > **POV:** Ren, tercera persona limitada.
 
 ---
@@ -69,7 +69,7 @@ Ren mira su mano. El símbolo ya no brilla: está opaco, sin luz, pero sigue ah�
 
 ### Checklist
 
-- [ ] 2.000–2.700 palabras.
+- [ ] 2.000–2.500 palabras.
 - [ ] Revela el fragmento del Observador.
 - [ ] Muestra el costo y el miedo.
 - [ ] Desarrolla a Ren y Aoi.

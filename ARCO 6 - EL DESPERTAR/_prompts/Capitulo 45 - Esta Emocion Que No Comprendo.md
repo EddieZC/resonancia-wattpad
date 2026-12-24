@@ -5,7 +5,7 @@
 ## Capítulo 45 — Esta Emoción Que No Comprendo
 
 > **Estado:** pendiente de escritura.
-> **Extensión objetivo:** 1.800–2.500 palabras.
+> **Extensión objetivo:** 2.000–2.500 palabras.
 > **POV:** Lyra, tercera persona limitada (capítulo de POV alterno, justificado).
 
 ---
@@ -68,7 +68,7 @@ Lyra guarda el mensaje de su familia. Mira a Ren y Aoi juntos. Por primera vez, 
 
 ### Checklist
 
-- [ ] 1.800–2.500 palabras.
+- [ ] 2.000–2.500 palabras.
 - [ ] POV de Lyra bien justificado.
 - [ ] Desarrolla el enamoramiento sin resolverlo.
 - [ ] Profundiza el triángulo sin melodrama.

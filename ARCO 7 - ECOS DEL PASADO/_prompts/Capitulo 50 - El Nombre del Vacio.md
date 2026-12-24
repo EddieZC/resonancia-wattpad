@@ -5,7 +5,7 @@
 ## Capítulo 50 — El Nombre del Vacío
 
 > **Estado:** pendiente de escritura.
-> **Extensión objetivo:** 1.800–2.500 palabras.
+> **Extensión objetivo:** 2.000–2.500 palabras.
 > **POV:** Ren, tercera persona limitada.
 
 ---
@@ -70,7 +70,7 @@ Ren mira el cristal. La voz del sueño sigue en su cabeza. Aoi le pregunta qué 
 
 ### Checklist
 
-- [ ] 1.800–2.500 palabras.
+- [ ] 2.000–2.500 palabras.
 - [ ] Avanza la trama (recuerdos, nombre del Observador).
 - [ ] Desarrolla a Ren, Aoi y Lyra.
 - [ ] Muestra una regla del mundo (los recuerdos tienen costo).

@@ -5,7 +5,7 @@
 ## Capítulo 70 — La Caída del Rival
 
 > **Estado:** pendiente de escritura.
-> **Extensión objetivo:** 2.200–3.000 palabras.
+> **Extensión objetivo:** 2.500–3.200 palabras.
 > **POV:** Ren, tercera persona limitada.
 
 ---
@@ -70,7 +70,7 @@ Ren mira la compuerta cerrada y la camilla que se llevan a Ryo. Aoi le toma la m
 
 ### Checklist
 
-- [ ] 2.200–3.000 palabras.
+- [ ] 2.500–3.200 palabras.
 - [ ] Cierra el arco del rival sin matarlo.
 - [ ] Muestra el costo humano de la guerra.
 - [ ] Desarrolla a Ren y Aoi.

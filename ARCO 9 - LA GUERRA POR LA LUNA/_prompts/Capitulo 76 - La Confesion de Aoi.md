@@ -5,7 +5,7 @@
 ## Capítulo 76 — La Confesión de Aoi
 
 > **Estado:** pendiente de escritura.
-> **Extensión objetivo:** 1.800–2.500 palabras.
+> **Extensión objetivo:** 2.000–2.500 palabras.
 > **POV:** Ren, tercera persona limitada.
 
 ---
@@ -67,7 +67,7 @@ Aoi le toma la mano. Ren la aprieta. Una alarma suena. Aoi: “Vuelve”. Ren: �
 
 ### Checklist
 
-- [ ] 1.800–2.500 palabras.
+- [ ] 2.000–2.500 palabras.
 - [ ] Resuelve la confesión de Aoi sin cerrar el triángulo.
 - [ ] Desarrolla a Ren, Aoi y Lyra.
 - [ ] Mantiene el tono de guerra.

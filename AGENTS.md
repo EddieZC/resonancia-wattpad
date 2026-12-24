@@ -86,11 +86,19 @@ reabrir sin registrar el motivo.
 ## Reglas de escritura
 
 - Tercera persona limitada centrada en Ren; cambios de POV solo si aportan.
-- Capítulo normal 1800–2500 palabras; importante 2500–3500; final de arco
-  3500–4500; prólogo 1000–1800; epílogo 1200–2200.
-- Excepción aprobada el 23/12/2026 (D11–D12, `08` §8): el cap. 9 puede llegar
-  a 2.500 palabras con carácter general y hasta 3.500 si se considera
-  importante; la versión publicada quedó en 3.349.
+- **Longitud (decisión del autor del 23/12/2026, `08` §8):** todo capítulo
+  nuevo (arcos 5–10) o corregido en revisión debe quedar dentro de su rango:
+  **capítulo normal 2000–2500 palabras**; importante 2500–3200; final de arco
+  3000–4000; prólogo 1000–1800; epílogo 1200–2200. Sigue siendo referencia de
+  ritmo, no cuota: no se rellena para llegar a una cifra.
+- No es retroactivo: los capítulos 1–32 ya publicados conservan su conteo
+  actual (incluidos los que están por debajo de 2000 o por encima de 2500).
+  Si alguno se corrige, la versión corregida debe quedar en el rango vigente
+  que le corresponda. La excepción D11–D12 del cap. 9 (`08` §8) queda como
+  decisión histórica.
+- Los 56 prompts pendientes de los arcos 5–10 llevan ya la cifra nueva en su
+  línea `Extensión objetivo` y en el checklist; los 8 prompts ejecutados del
+  Arco 4 (`_prompts/ejecutados/`) se conservan como registro histórico.
 - Diálogos rápidos y con voz propia; descripciones cinematográficas; frases
   cortas para impacto; humor natural; cierre con gancho (no solo "Continuará").
 - Cada capítulo debe cumplir al menos 3 objetivos: avanzar trama, desarrollar
@@ -110,9 +118,11 @@ reabrir sin registrar el motivo.
   arcos 1–3 (24 capítulos escritos).
 - Capítulos 1 a 9 reescritos y ajustados. Cap. 1: 2.204 palabras (revisión
   aprobada el 15/12/2026; ver `08` §8); cap. 2: 2.194 (revisión aprobada el
-  16/12/2026; ver ficha 02 y `08` §6); cap. 3: 1.756 (revisión de contenido
-  aprobada el 22/12/2026; ver ficha 03 y `08` §8: pelea con lectura de patrones,
-  dos grabaciones del video, sin adelantar infancia ni accidente); cap. 4: 1.595
+  16/12/2026; ver ficha 02 y `08` §6); cap. 3: 2.189 (revisión de contenido
+  aprobada el 22/12/2026 y revisión y ampliación aprobadas el 23/12/2026; ver
+  ficha 03 y `08` §8: pelea con lectura de patrones, dos grabaciones del video,
+  sin adelantar infancia ni accidente; beat del camino, cierre del móvil de Aoi
+  en escena, gesto de Aoi ante la mano de Ren y entrenamiento en el patio); cap. 4: 1.595
   (revisión aprobada el 22/12/2026; ver ficha 04 y `08` §8: descripción del
   video viral como toma de la ventana, laptop con pantalla apagada y tapa
   abierta, hora 3:07 a.m. sin cero inicial, apertura directa, foro con etiquetas
@@ -211,10 +221,10 @@ reabrir sin registrar el motivo.
   Lyra queda presentada como observadora. Revisión final del Arco 3: corregidos
   el "sin hablar" del cap. 23, el 91 % del 22, la conversación duplicada del
   21, el typo "species" del 19 y la transición Mika/Aoi del 20.
-- **Escritos con prosa real:** Arco 1 (9 capítulos, 1–9: 17.872 palabras), Arco 2 (7 capítulos,
+- **Escritos con prosa real:** Arco 1 (9 capítulos, 1–9: 18.305 palabras), Arco 2 (7 capítulos,
   10–16: 10.074 palabras), Arco 3 (8 capítulos, 17–24) y Arco 4 (8 capítulos, 25–32: 1.962,
   1.990, 1.962, 1.898, 2.115, 1.958, 2.353 y 2.668 palabras). Total de los
-  arcos 1–4: 57.338 palabras. Los arcos 5–10
+  arcos 1–4: 57.771 palabras. Los arcos 5–10
   tienen prompts listos, pendientes de prosa: Arco 5 (33–40), Arco 6 (41–48),
   Arco 7 (49–56), Arco 8 (57–65), Arco 9 (66–81) y Arco 10 (82–88), cada uno
   en su carpeta `_prompts/`. La estructura completa queda en **88 capítulos**.
@@ -256,9 +266,11 @@ reabrir sin registrar el motivo.
   Vacío como fuerza sin facción, el coste de memoria de la Resonancia y la
   compatibilidad 97–99 % como pista, no como romance. Se actualizaron 04, 05,
   06, 07, 08 y 09; los caps. 46 y 65 se renombraron a "El Sueño de la Guerra" y
-  "Comienza la Guerra". La longitud objetivo quedó en 1.500–2.200 (normal en
-  los arcos 1–4), 1.800–2.500 (normal en los arcos 5–10), 2.200–3.200
-  (importante) y 3.000–4.000 (final de arco). En la segunda pasada
+  "Comienza la Guerra". La longitud objetivo quedó entonces en 1.500–2.200
+  (normal en los arcos 1–4), 1.800–2.500 (normal en los arcos 5–10),
+  2.200–3.200 (importante) y 3.000–4.000 (final de arco); ese reparto quedó
+  sustituido por la regla de longitud del 23/12/2026 (normal 2.000–2.500;
+  importante 2.500–3.200; ver "Reglas de escritura" y `08` §8). En la segunda pasada
   se cerraron la compatibilidad 97–99 % como ancla (cap. 86), la sincronización
   al 100 % (cap. 43), el símbolo como cicatriz (cap. 88), el papel técnico de
   Yui (cap. 74) y el acceso de Daichi (cap. 47).
