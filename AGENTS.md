@@ -81,7 +81,17 @@ reabrir sin registrar el motivo.
   centro), "piso N" para la estructura bajo las gradas. Nunca usar "nivel"
   para las dos cosas. Ver `04` §EL PLANO DE LA ARENA.
 - **Densidad de estilo**: techos medibles en `07` (p. ej. "Como si…" ≤ 2,5
-  por capítulo; 0 bloques de diálogo de 3+ líneas repetidos).
+  por capítulo; 0 bloques de diálogo de 3+ líneas repetidos). Se corrigen
+  capítulo por capítulo al revisar o ampliar cada uno; no hay pasada global.
+- **Decisiones del 23/12/2026** (ver `08` §6 y §8): las 3:07 a.m. (cap. 4) y
+  las 3:47 a.m. (cap. 2) son la misma señal (el sondeo de evaluación de la
+  Arena; se paga en el cap. 15, «Aoi También Fue Seleccionada»); los tres
+  satélites del cap. 2 dejan de transmitir por la naturaleza de la Luna (se
+  aclara en el cap. 26). Nombres fijados: Chinatsu Kanzaki (madre de Aoi),
+  Sumire Kanzaki (abuela) y Casa Veyra (facción de Lyra). Aprobados también:
+  la historia del Primer Observador («El que contuvo el Vacío») y las reglas
+  de la Resonancia Total y costos del Vacío («La puerta y la cuenta»), con sus
+  opciones recomendadas; ver `04` §AMPLIACIÓN CANÓNICA y `08` §8.
 
 ## Reglas de escritura
 
@@ -122,13 +132,13 @@ reabrir sin registrar el motivo.
   aprobada el 22/12/2026 y revisión y ampliación aprobadas el 23/12/2026; ver
   ficha 03 y `08` §8: pelea con lectura de patrones, dos grabaciones del video,
   sin adelantar infancia ni accidente; beat del camino, cierre del móvil de Aoi
-  en escena, gesto de Aoi ante la mano de Ren y entrenamiento en el patio); cap. 4: 2.074
+  en escena, gesto de Aoi ante la mano de Ren y entrenamiento en el patio); cap. 4: 2.076
   (revisión aprobada el 22/12/2026 y ampliación aprobada el 23/12/2026; ver
   ficha 04 y `08` §8: descripción del video viral como toma de la ventana,
   laptop con pantalla apagada y tapa abierta, hora 3:07 a.m. sin cero inicial,
   apertura directa, foro con etiquetas distintas y `X0R9Q4`, y «la tabla que
   parpadea» retirada de la siembra del cap. 4; ampliación de 1.595 a 2.074
-  palabras: madrugada tras la pantalla blanca, beat del casi-decírselo a
+  palabras y pulido de frases repetidas hasta 2.076: madrugada tras la pantalla blanca, beat del casi-decírselo a
   Miyako, presión en el recreo y el pasillo, la tabla en otros pupitres,
   Miyako y Takumi ya en escena en la tarde, reconocimiento de las 3:07 en el
   foro sin conclusiones, réplica de Yui unida y «—¿Papá? —dijo Yui.»); cap. 5: 1.858
@@ -225,10 +235,10 @@ reabrir sin registrar el motivo.
   Lyra queda presentada como observadora. Revisión final del Arco 3: corregidos
   el "sin hablar" del cap. 23, el 91 % del 22, la conversación duplicada del
   21, el typo "species" del 19 y la transición Mika/Aoi del 20.
-- **Escritos con prosa real:** Arco 1 (9 capítulos, 1–9: 18.784 palabras), Arco 2 (7 capítulos,
+- **Escritos con prosa real:** Arco 1 (9 capítulos, 1–9: 18.786 palabras), Arco 2 (7 capítulos,
   10–16: 10.074 palabras), Arco 3 (8 capítulos, 17–24) y Arco 4 (8 capítulos, 25–32: 1.962,
   1.990, 1.962, 1.898, 2.115, 1.958, 2.353 y 2.668 palabras). Total de los
-  arcos 1–4: 58.250 palabras. Los arcos 5–10
+  arcos 1–4: 58.252 palabras. Los arcos 5–10
   tienen prompts listos, pendientes de prosa: Arco 5 (33–40), Arco 6 (41–48),
   Arco 7 (49–56), Arco 8 (57–65), Arco 9 (66–81) y Arco 10 (82–88), cada uno
   en su carpeta `_prompts/`. La estructura completa queda en **88 capítulos**.
@@ -291,10 +301,12 @@ reabrir sin registrar el motivo.
 
 ## Pendientes de canon
 
-- Nombre de la madre y de la abuela de Aoi.
-- Nombre de la civilización y facción de Lyra.
-- Reglas de la Resonancia Total y costos del Vacío.
-- Historia del Primer Observador.
+- Nombre de la civilización de Lyra (la facción ya es Casa Veyra; la madre y
+  la abuela de Aoi ya son Chinatsu y Sumire Kanzaki; ver `08` §8).
+- Límites del Corazón, reglas específicas de cada fase de la Arena, nombre
+  del consejo y de la facción del Administrador (ver `08` §8).
+- Nombre propio del Último Observador (solo se usará su título; candidatos
+  Sael / Nemos en `08` §8).
 - Detalles de la secuela (Universidad, nueva amenaza).
 
 ## Cómo trabajar aquí

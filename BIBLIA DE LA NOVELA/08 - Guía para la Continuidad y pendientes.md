@@ -346,11 +346,13 @@ Resolver: la abuela en el Arco 10.
 El eco de las 3:47 a.m.: Aoi despierta con la sensación de que alguien
 pronunció su nombre y, cuando la abuela dice su nombre, lo siente como "la
 misma nota de las 3:47 a.m. Solo que esta vez alguien decía su nombre desde
-mucho más cerca". Conexión posible con las 3:07 a.m. del cap. 4.
-Resolver: pendiente de decisión del autor.
+mucho más cerca". Es la misma señal que las 3:07 a.m. del cap. 4: el sondeo
+de evaluación de la Arena (decisión del autor, 23/12/2026).
+Resolver: el cap. 15 ("Aoi También Fue Seleccionada").
 Tres satélites dejan de transmitir en la misma zona del cielo: sobre la Luna
-(cap. 2). Resolver: pendiente de fijar (se conecta con la verdadera naturaleza
-de la Luna).
+(cap. 2). Dejan de transmitir por la naturaleza de la Luna (decisión del
+autor, 23/12/2026).
+Resolver: el cap. 26 del Arco 4 ("El Meteorito Fantasma").
 
 Capítulo 3
 El video del pasaje detrás del gimnasio. Hay dos grabaciones (la del chico,
@@ -366,8 +368,8 @@ la ventana (estable y de frente). Pistas globales del foro: despertares a las
 anticipados (reaccionar antes de ver caer un vaso); “no es una aplicación… es
 una prueba”. En la ampliación del 23/12/2026, Ren relee la hora del primer
 testimonio y advierte que coincide con la de su notificación; no concluye ni
-escribe nada (la conexión con las 3:47 a.m. del cap. 2 sigue pendiente de
-decisión del autor).
+escribe nada (la conexión con las 3:47 a.m. del cap. 2 quedó resuelta el
+23/12/2026: es la misma señal, el sondeo de evaluación de la Arena).
 Resolver: Arco 6, capítulo 43 (100 %).
 
 Capítulo 5
@@ -656,12 +658,13 @@ Cuando se responda una, se elimina de esta lista.
 
 ## Personajes
 
-- Nombre de la madre de Aoi.  Chinatsu Kanzaki
+- Nombre de la madre de Aoi — **resuelto (23/12/2026):** Chinatsu Kanzaki
 |**Chinatsu Kanzaki**|千夏|“mil veranos”|Cálida, luminosa; apodo “Natsu”|
-- Nombre de la abuela de Aoi 
+- Nombre de la abuela de Aoi — **resuelto (23/12/2026):** Sumire Kanzaki
 |**Sumire Kanzaki**|菫|“violeta”|Delicada, con un toque poético|
-- Nombre de la civilización y facción de Lyra. - **Facción: Casa Veyra** (se pronuncia _VEI-ra_). Significa **“los que sostienen el velo”**. Es una de las casas observadoras con peso en el consejo; la familia de Lyra pertenece a ella.
-- Nombre propio del Último Observador (solo se usará su título en la novela). |   |
+- Facción de Lyra — **resuelto (23/12/2026): Casa Veyra** (se pronuncia _VEI-ra_). Significa **“los que sostienen el velo”**. Es una de las casas observadoras con peso en el consejo; la familia de Lyra pertenece a ella.
+- Nombre de la civilización de Lyra — **pendiente** (solo se respondió la facción).
+- Nombre propio del Último Observador (solo se usará su título en la novela) — **pendiente.** Tabla de candidatos:
 |Nombre|Pronunciación|Significado|Uso|
 |---|---|---|---|
 |**Sael** (recomendado)|_Sa-el_|“el que queda al final / último testigo”|Sobrio, antiguo, fácil de borrar de la memoria|
@@ -669,9 +672,11 @@ Cuando se responda una, se elimina de esta lista.
  
 ## Mundo
 
-- Reglas avanzadas de la Resonancia Total (límites y combinación con otros).
-- Costos completos del Vacío a largo plazo.
-- Historia completa del Primer Observador.
+- Historia del Primer Observador; reglas avanzadas de la Resonancia Total
+  (límites y combinación con otros) y costos del Vacío a largo plazo —
+  **resuelto (23/12/2026):** canon aprobado por el autor con todas las
+  opciones recomendadas (ver `04` §AMPLIACIÓN CANÓNICA y el bloque
+  «Canon aprobado por el autor — 23/12/2026» de este §8).
 - Límites del Corazón.
 - Reglas específicas de cada fase de la Arena.
 - Nombre del consejo y de la facción del Administrador.
@@ -1133,10 +1138,11 @@ como intuición sin pista nueva).
 
 ### Ampliación del capítulo 4 aprobada por el autor — 23/12/2026
 
-El autor aprobó la ampliación editorial del capítulo 4 (de 1.595 a 2.074
-palabras, dentro del rango normal 2.000–2.500 fijado hoy; QA: 0 bloques
-duplicados, 0 problemas de formato; Arco 1: 18.784 palabras; total de los
-arcos 1–4: 58.250). Plan vinculante y acuerdos en
+El autor aprobó la ampliación editorial del capítulo 4 (de 1.595 a 2.076
+palabras finales tras la ampliación y el pulido del mismo día, dentro del
+rango normal 2.000–2.500 fijado hoy; QA: 0 bloques
+duplicados, 0 problemas de formato; Arco 1: 18.786 palabras; total de los
+arcos 1–4: 58.252). Plan vinculante y acuerdos en
 `Revision IA/Arco 1 - Cap 04/plan-ampliacion.md` y
 `acuerdos-ampliacion.md`. **Sin cambios de canon, trama, cronología, secretos
 ni personajes:** el texto amplía la versión corregida el 22/12/2026 y los
@@ -1154,8 +1160,8 @@ cierre del 0,9 % en la laptop, `Continuará…`). Decisiones registradas:
 3. **Reconocimiento de las 3:07 en el foro:** Ren relee la hora del primer
    testimonio (Brasil) y advierte que coincide con la de la notificación que
    lo despertó; no concluye, no comenta, no escribe nada. No se menciona
-   3:47 a.m. ni el cap. 2; la conexión con el cap. 2 sigue pendiente de
-   decisión del autor (ver §6, capítulo 2).
+   3:47 a.m. ni el cap. 2; la conexión con el cap. 2 quedó resuelta el
+   23/12/2026 (ver §6, capítulo 2, y §8).
 4. **Puesta en escena de la tarde:** Miyako y Takumi ya estaban en la
    cocina-comedor (Takumi en el fregadero, callado, sin réplicas nuevas).
 
@@ -1169,6 +1175,62 @@ laptop encendida, luz en la cara); Ren reconoce su video en el hilo antes del
 comentario; gesto tras el mensaje de Aoi (sin mensajes nuevos en el chat).
 Sin escenas ni personajes nuevos.
 
+**Pulido de frases repetidas aprobado por el autor — 23/12/2026.** El autor
+aprobó variar cuatro frases repetidas del cap. 4 (pulido de prosa; sin cambio
+de hechos, orden ni canon; no toca intocables ni techos): "Ren se quedó
+quieto." (l. 81) → "Ren se detuvo."; "Ren se quedó quieto." (l. 215) → "Ren no
+pestañeó."; "Ren frunció el ceño." (l. 203) → "Ren no encontró qué objetar.";
+"—¿Tú qué crees?" (l. 235) → "—¿Tú cómo lo ves?"; "Ren sonrió apenas." (l. 501)
+→ "Ren sonrió de medio lado." (la frase de la l. 465 queda intacta). Conteo
+final: 2.076 palabras (Arco 1: 18.786; total de los arcos 1–4: 58.252; QA:
+0 bloques duplicados, 0 problemas de formato). Sin cambio de canon.
+
+### Resoluciones de canon y política de techos — 23/12/2026
+
+1. **Conexión 3:07 a.m. ↔ 3:47 a.m.** Las 3:07 a.m. del cap. 4 (la hora que
+   despierta a Ren y la de los testimonios del foro) y las 3:47 a.m. del
+   cap. 2 (el eco que despierta a Aoi) son **la misma señal**: el **sondeo de
+   evaluación de la Arena**. Se paga en el cap. 15 ("Aoi También Fue
+   Seleccionada"). Resuelto en §6 (caps. 2 y 4) y anotado en `04`.
+2. **Tres satélites del cap. 2.** Dejan de transmitir **por la naturaleza de
+   la Luna**. Se aclara en el cap. 26 del Arco 4 ("El Meteorito Fantasma").
+3. **Política de techos de densidad.** No hay pasada global retroactiva: los
+   techos de `07` se corrigen capítulo por capítulo al revisar o ampliar
+   cada uno.
+4. **Nombres y facción fijados:** madre de Aoi, **Chinatsu Kanzaki** (千夏,
+   "mil veranos"; cálida, luminosa; apodo "Natsu"); abuela de Aoi,
+   **Sumire Kanzaki** (菫, "violeta"; delicada, con un toque poético);
+   facción de Lyra, **Casa Veyra** ("los que sostienen el velo"). Actualizado
+   en `02`, `03` y en §PENDIENTES de este archivo.
+
+### Canon aprobado por el autor — 23/12/2026: Primer Observador; Resonancia Total y costos del Vacío
+
+El autor aprobó la propuesta de canon
+(`Revision IA/Canon - Propuestas/plan.md`) con **todas las opciones
+recomendadas (A)**. El texto íntegro quedó aplicado en `04`
+§AMPLIACIÓN CANÓNICA (bloques «EL PRIMER OBSERVADOR», «RESONANCIA TOTAL —
+REGLAS AVANZADAS» y «COSTOS DEL VACÍO A LARGO PLAZO»).
+
+**Primer Observador (5 decisiones):** 1) es sobreviviente de una civilización
+borrada por el Vacío; 2) no ocupó el asiento: se quedó en la puerta; 3) "los
+primeros Observadores" son la orden de sobrevivientes que él fundó; 4) la
+guerra antigua fue guerra entre civilizaciones y, en la misma época, hambre
+del Vacío; 5) no tiene nombre en la novela: solo el título.
+
+**Resonancia Total y costos del Vacío (6 decisiones):** 1) lo cobrado es
+garantía recuperable al caer el sistema; lo que el Vacío borra al pasar es
+ausencia irrecuperable; 2) la humanidad no vuelve con los recuerdos: se
+reconstruye, y deja cicatriz; 3) la Total no se combina: solo se ancla (la
+Evolucionada es la combinable); 4) la custodia final del Vacío queda en Ren
+(sigue siendo el sello vivo); 5) la Total es repetible en teoría tras el
+cap. 88, con el mismo costo y las mismas tres condiciones; 6) se mantiene
+"no recupera lo que el Vacío borró para siempre" con el sentido de la regla 1.
+Cierra los pendientes de §8 «Mundo»: Historia del Primer Observador, reglas
+avanzadas de la Total y costos del Vacío. Quedan abiertos a propósito: cómo
+llegó el fragmento a Ren (prohibido revelarlo), qué fue del Primero tras
+poner su voluntad en el sello, la lista de civilizaciones borradas y el
+detalle de la guerra antigua, y los nombres de los herederos anteriores.
+
 ### Cerradas en revisiones anteriores
 
 - Ryo Tanaka sobrevive a la guerra, gravemente herido y con la mano izquierda perdida.
@@ -1181,7 +1243,7 @@ Sin escenas ni personajes nuevos.
 - El fragmento que vive en Ren pertenece al Primer Observador. El Último Observador desapareció y dejó el puesto vacante; Ren es su heredero, no su reencarnación.
 - El Administrador es derrotado en el capítulo 79, queda incapacitado y el sistema lo abandona; no reaparece.
 - La Fase 05 — Guerra se anuncia en el capítulo 66.
-- Ren recupera los recuerdos que la Resonancia le cobró al desmontar el sistema (cap. 88); los que nunca vivió quedan como huecos.
+- Ren recupera los recuerdos que la Resonancia le cobró al cruzar (cap. 88), tras el desmontaje de la red de Arenas (cap. 87); los que nunca vivió quedan como huecos.
 - Aoi, Mika y Haru viajan en nave en el Arco 10; no cruzan el portal de Lyra y llegan a la Tierra casi al mismo tiempo que Ren.
 
 ## Secuela

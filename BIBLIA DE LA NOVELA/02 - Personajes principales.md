@@ -79,7 +79,9 @@ LYRA
 Edad: Equivalente a 18-19 años humanos.
 Rol: Interés romántico y espejo del misterio. Alienigena clave. El triángulo no se resuelve hasta el final.
 Origen: Civilizacion alienigena vinculada a la Arena y al meteorito lunar.
-Vinculos importantes: Ren, Aoi, faccion alienigena, Corazon del Meteorito.
+Vinculos importantes: Ren, Aoi, Casa Veyra, Corazon del Meteorito.
+
+Faccion: Casa Veyra (se pronuncia "VEI-ra"; significa "los que sostienen el velo"). Es una de las casas observadoras con peso en el consejo; la familia de Lyra pertenece a ella.
 
 Personalidad:
 Lyra es curiosa, directa, intensa y emocionalmente torpe. No entiende del todo las costumbres humanas. Parece fria al principio, pero en realidad no sabe expresar vulnerabilidad. Se interesa por Ren porque su lectura esta bloqueada y porque el finge ser menos de lo que es.

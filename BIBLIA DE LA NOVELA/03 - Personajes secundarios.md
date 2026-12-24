@@ -81,17 +81,20 @@ Frase guía: "La guerra nunca es solo combate."
 
 MADRE DE AOI
 
+Nombre: Chinatsu Kanzaki (千夏, "mil veranos"). Apodo: Natsu.
 Edad: 40-45 anos.
 Rol: Madre de Aoi.
-Personalidad: Protectora, cansada, amorosa.
+Personalidad: Protectora, cansada, amorosa; cálida y luminosa.
 Función narrativa: Su ausencia por cuidar a la abuela de Aoi permite que Aoi busque refugio en la casa Aizaki.
 
 ---
 
 ABUELA DE AOI
 
+Nombre: Sumire Kanzaki (菫, "violeta").
 Edad: Anciana.
 Rol: Subtrama familiar de Aoi.
+Personalidad: Delicada, con un toque poético.
 Función narrativa: Justifica la preocupación de Aoi y la ausencia de su madre durante la crisis.
 
 ---

@@ -533,6 +533,24 @@ Estado extremadamente raro. Requiere tres condiciones:
 
 Coste: el usuario pierde recuerdos y parte de su humanidad. Ren la alcanza en el capítulo 78 y paga con memoria.
 
+## RESONANCIA TOTAL — REGLAS AVANZADAS
+
+1. **No es un nivel que se entrena.** Es un estado que ocurre cuando las tres condiciones se alinean a la vez: fragmento, ancla y decisión de proteger. Si falta una, no hay Total: sin decisión de proteger, el fragmento manda y el Vacío se filtra (cap. 57); sin ancla, la puerta no tiene a dónde volver y lo que se abre es el Vacío; sin fragmento, no hay puerta: la Resonancia más alta que se puede alcanzar es la Evolucionada. Los herederos anteriores a Ren despertaron su propia Resonancia y el Corazón los consumió; no tenían el fragmento y la Total no estuvo en juego. No se hereda, no se enseña, no se presta ni se combina como una técnica.
+
+2. **Duración y límite.** La Total no es permanente: se mide en respiraciones, no en escenas. Empieza cuando las tres condiciones se alinean y termina cuando el cuerpo no la sostiene (sangre en la boca, manos temblando, latido irregular) o cuando se rompe el ancla. Después de usarla, Ren no es más fuerte: está más vacío. El sistema deja de clasificarlo ("NO CLASIFICABLE"), pero eso no es un ascenso: es que ha dejado de ser un participante.
+
+3. **Qué puede hacer y qué no.** En Total, Ren no combate como un dios: contiene y redirige una fracción del Vacío que se filtra por el fragmento (lo mismo del 74, a otra escala); sostiene el sello con el Corazón (cap. 80), que no es lo mismo que controlarlo (controlarlo convierte al heredero en prisionero); y resiste el juicio de los Observadores sin que el fragmento lo consuma cuando el ancla es compatible (86). No puede destruir el Vacío (no se destruye: solo se contiene o redirige); no puede resucitar, devolver lo borrado ni reescribir el pasado; no abre por sí solo las puertas de la Luna ni el lugar de los Observadores; no lo convierte en juez ni le da derecho sobre la vida de civilizaciones. Si busca destruir en vez de proteger, la Total no ocurre: la puerta se abre del lado que no debe.
+
+4. **El ancla y la combinación.** El ancla es el hilo de vuelta: la persona o el vínculo que Ren recuerda para regresar a ser él. No es la fuente del poder ni una batería; no se recarga con ella. Aoi y el grupo en el 78; Lyra en el 86, por la compatibilidad 97–99 % (que no es romance: es una puerta que se reconoce). El ancla no se usa: se sostiene. Si se fuerza, se usa como rehén o no consiente, no funciona y puede quebrarse; y si el ancla empuja su Resonancia al límite para sostenerlo, paga su propio costo (Aoi agotada; Lyra sangrando). La Total no se "combina" con la Resonancia de otros: se enlaza con un ancla y se sostiene entre varios. Lo que los demás hacen es lo que ya hacen en el 78: cubrirlo, evacuar, abrir camino, llamarlo por su nombre. Dos personas en Total no se combinan: no hay dos fragmentos. La Evolucionada sí se combina (§NIVELES DE RESONANCIA); la Total no se suma: se ancla.
+
+5. **El precio: la cuenta de los recuerdos.** El Vacío no cobra al instante ni borra de un tajo: se lleva un recuerdo como garantía. Por eso la pérdida deja un hueco (el recuerdo está, pero no se alcanza) y no una herida limpia, y por eso puede volver si se cierra la cuenta que lo retenía. La cuenta la lleva el sistema de la Arena con el Corazón; cuando la red de Arenas se desmonta (87) y el fragmento queda libre, la cuenta se cierra y el fragmento devuelve lo cobrado al cruzar (88). Lo que el Vacío borra cuando pasa (la colonia del 57, las civilizaciones borradas) no es garantía: es ausencia; eso no vuelve. Y los ecos del Observador que Ren lleva dentro no son suyos: cuando recupera los suyos, lo que nunca vivió no vuelve como recuerdo; queda como hueco.
+
+6. **El precio: la humanidad.** Lo que no vuelve con los recuerdos es el borde. Cada uso de la Total desgasta la línea entre Ren y el fragmento: el cálculo frío del Vacío ("esta civilización ya no avanza") se vuelve más fácil de pensar, y la persona que está delante (Aoi, un desconocido, un enemigo) más fácil de convertir en número. La humanidad no es un porcentaje: es la capacidad de mirar a esa persona y elegir protegerla sin calcular. Eso no se recupera como se recupera un recuerdo: se reconstruye, y deja cicatriz. Por eso, al final, Ren tiene sus recuerdos, está en su casa y no es exactamente el chico del capítulo 1: es el mismo que decidió volver.
+
+## COSTOS DEL VACÍO A LARGO PLAZO
+
+7. **A corto plazo**, cada filtración cuesta silencio, luz que se apaga, materia que deja de existir y un recuerdo en la cuenta; a Ren le deja sangre, temblor y latido irregular. **A largo plazo**: (a) la cuenta de recuerdos, que solo se cierra si cae el sistema que la retiene; (b) el desgaste de humanidad, que no se cierra con nada; (c) la puerta abierta: el fragmento se agita y el símbolo brilla sin permiso, y cuanto más se usa, menos hace falta la decisión para abrirla; (d) el sello tiene dueño: el Vacío no queda destruido, queda contenido. Cuando Ren se conecta al Corazón (80), la cerradura deja de ser el Corazón y pasa a ser él: la red de Arenas puede caer (81, 87) sin que el Vacío se libre, pero el fragmento sigue en su mano. El precio a largo plazo es ese: mientras Ren viva, la puerta tiene un lado humano; la cicatriz lo recuerda. No es una maldición ni un conflicto nuevo: es una deuda silenciosa.
+
 ## EL CORAZÓN DEL METEORITO
 
 No es solo una fuente de energía. Es una prisión y un motor.
@@ -562,6 +580,20 @@ No son la misma persona.
 - El **Primer Observador** contuvo el Vacío y creó el sello. Su fragmento vive en Ren.
 - El **Último Observador** fue el último de la orden; desapareció y dejó el puesto vacante. Ren es su heredero.
 - Del Último solo se conserva el título: “El Observador del Vacío”. Su nombre propio fue borrado.
+
+## EL PRIMER OBSERVADOR
+
+1. **La guerra antigua.** Antes de los Observadores no había orden entre las civilizaciones: cada una pretendía gobernar sobre las demás. La guerra antigua fue larga y tuvo dos caras: las flotas que se disputaban el gobierno y el Vacío que devoraba a las civilizaciones que se estancaban, que se volvían crueles o que ya no podían avanzar. No hubo un vencedor: hubo sobrevivientes.
+
+2. **El que contuvo.** El Primer Observador fue el primero de esos sobrevivientes que comprendió lo que era el Vacío: no un dios, ni un ejército, sino un final que no se puede defender. No lo venció: no se puede. Le hizo una puerta y se puso delante.
+
+3. **El sello y el Corazón.** Con los primeros Observadores —los sobrevivientes que lo siguieron— levantó la Luna alrededor del punto por donde el Vacío había pasado y construyó el Corazón como motor: una cerradura que respira, alimentada por Resonancia y vidas. El sello no es una pared: es una puerta con alguien del otro lado. Por eso no se sostiene solo, y por eso la Luna es, a la vez, prisión, fortaleza y tribunal: nació como cerradura, no como trono. Las salas de juicio vinieron después, cuando los sobrevivientes tuvieron que decidir cómo repartir lo que quedaba del universo.
+
+4. **El primer juez.** El Primer Observador no quiso reinar. Para que los conflictos se dirimieran sin guerra fundó el primer tribunal: el que ganaba tenía derecho a decidir sobre su política y su territorio; el que perdía aceptaba las condiciones del vencedor. Con los siglos, aquel tribunal creció hasta convertirse en la red de Arenas. Y le dejó un secreto: el asiento no sería de sangre ni de fuerza; sería de quien fuera elegido.
+
+5. **El legado dividido.** Su herencia quedó en tres manos: el Corazón (la cerradura que reconoce al heredero), la orden de los Observadores (los que sostuvieron el juicio) y el diseño de la Arena (la promesa que con los siglos se volvió obligación). Él no se sentó en el asiento que había diseñado: se quedó en la puerta. Cuando su tiempo terminó, una parte de él quedó en el sello y la otra, más pequeña, en el fragmento que esperaría a quien pudiera llevarlo sin convertirse en el Vacío.
+
+6. **El final de la orden.** Los que ocuparon el asiento después fueron elegidos entre las generaciones de observadores. El último fue el Último Observador: el que sostuvo el juicio durante millones de años, salvó a muchas civilizaciones y borró a otras, y nunca supo si era salvador o verdugo. Cuando desapareció, el puesto quedó vacante y la Arena activó su protocolo secreto. El Primero pertenece al origen; el Último, al final de la orden. No se conocieron. El fragmento del Primero ya había elegido a Ren antes de que naciera; el protocolo del Último lo encontró después. En Ren se encuentran las dos mitades: es el heredero del Último y la obra del Primero.
 
 ## FASES DE LA ARENA
 
@@ -623,3 +655,7 @@ Fase 01 de Clasificación no comienza antes de que la Arena esté construida:
    completa.
 5. **Evaluación y Fase 01 — Clasificación:** empiezan cuando la prosa posterior
    lo anuncie formalmente, una vez completada la Arena.
+
+Nota (decisión del autor, 23/12/2026): la señal que despierta a Ren a las
+3:07 a.m. (cap. 4) es la misma que el eco de las 3:47 a.m. de Aoi (cap. 2): el
+sondeo de evaluación de la Arena. Se paga en el cap. 15.

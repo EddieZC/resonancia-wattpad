@@ -78,7 +78,7 @@ La cocina estaba a oscuras salvo por la luz de la encimera. El vapor subía desp
 
 —¿Pesadillas? —preguntó sin darse vuelta.
 
-Ren se quedó quieto.
+Ren se detuvo.
 
 —¿Cómo sabes?
 
@@ -200,7 +200,7 @@ Aoi asintió.
 
 —En varios países.
 
-Ren frunció el ceño.
+Ren no encontró qué objetar.
 
 —Eso es justamente lo raro.
 
@@ -212,7 +212,7 @@ Aoi bajó el dedo por la pantalla. Nombres. Números. Niveles. Una fila detrás 
 
 —Que tú no.
 
-Ren se quedó quieto.
+Ren no pestañeó.
 
 —¿Qué?
 
@@ -232,7 +232,7 @@ Aoi deslizó la pantalla hacia arriba y volvió a bajar. La fila de Ren permanec
 
 Aoi lo miró.
 
-—¿Tú qué crees?
+—¿Tú cómo lo ves?
 
 Ren no respondió.
 
@@ -498,7 +498,7 @@ La respuesta llegó casi al instante.
 
 **Aoi:** _Obvio. El universo decidió ponerse raro en horario nocturno._
 
-Ren sonrió apenas.
+Ren sonrió de medio lado.
 
 Se dejó caer contra el respaldo y soltó los hombros.
 

@@ -1,6 +1,6 @@
 # CAPÍTULO 4 — La Clasificación Invisible
 
-**Arco:** 1 · **Momento:** Día 3 (miércoles) · **Narración:** omnisciente cinematográfica · **Foco predominante:** Ren · **Extensión:** 2.074 palabras
+**Arco:** 1 · **Momento:** Día 3 (miércoles) · **Narración:** omnisciente cinematográfica · **Foco predominante:** Ren · **Extensión:** 2.076 palabras
 
 ## Función
 
@@ -25,7 +25,7 @@ A las 3:07 a.m., el teléfono de Ren muestra “Tu perfil ha sido actualizado”
 - Miyako intuye que algo preocupa a Ren, pero no se entera de la notificación ni de la tabla.
 - Aoi conoce la fila “SIN CLASIFICAR”, pero ninguno de los dos ve el 0,9 %.
 - Ren no ve el registro preliminar de la laptop; el lector sí.
-- La familia conoce las alertas y los consejos de Takumi, pero no los porcentajes.
+- La familia conoce los reportes y los consejos de Takumi, pero no los porcentajes.
 
 ## Secretos que siguen ocultos
 
