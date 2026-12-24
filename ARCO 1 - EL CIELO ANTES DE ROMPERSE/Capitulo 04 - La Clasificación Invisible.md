@@ -40,15 +40,21 @@ Un segundo después, todo volvió a la normalidad.
 
 Ren permaneció inmóvil.
 
-Sintió un escalofrío recorrerle la espalda.
+Se le erizó la nuca.
 
 Apagó el teléfono por completo.
+
+Lo dejó en el escritorio, boca abajo, con la pantalla negra contra la madera y lo más lejos posible de la cama.
 
 No quiso seguir mirándolo.
 
 Intentó volver a dormir.
 
 No pudo.
+
+Ren miró el techo, cambió de postura, apartó la sábana de las piernas.
+
+La madera crujió en el silencio. El teléfono, boca abajo y apagado, quedó negro sobre el escritorio.
 
 La luz junto a la Luna.
 
@@ -67,6 +73,8 @@ A las **5:40 a.m.**, se rindió.
 Bajó a la cocina.
 
 Miyako ya estaba preparando café.
+
+La cocina estaba a oscuras salvo por la luz de la encimera. El vapor subía despacio. Miyako, de espaldas, con el pelo recogido.
 
 —¿Pesadillas? —preguntó sin darse vuelta.
 
@@ -92,6 +100,10 @@ El calor empezó a devolverle algo de tranquilidad.
 
 —No tienes que contarme ahora —añadió Miyako, sin prisa—. Pero no te acostumbres a hacerlo todo sin nadie cerca. Aquí siempre vas a encontrar una taza caliente.
 
+Ren abrió la boca para decir algo. Miró la taza, miró hacia las escaleras y volvió a cerrar la boca.
+
+Miyako no preguntó. Le sirvió más leche sin pedir permiso, le puso los palillos delante y le acercó un plato de arroz que él no había pedido. Luego se quedó cerca, con los codos sobre la mesa, mirándolo con una paciencia que no exigía nada.
+
 Ren asintió lentamente.
 
 *Demasiado tarde para eso.*
@@ -101,6 +113,10 @@ Ren asintió lentamente.
 En el colegio, el video ya tenía nombre: "El humano que no pelea".
 
 Aoi se lo mostró a la hora del recreo, con el teléfono apretado entre las manos y la cara de quien no sabía si reír o esconderse.
+
+A su alrededor, otras cabezas se inclinaron hacia la pantalla. Ren se encogió de hombros. Aoi la bajó en seco y espantó a los curiosos con un manotazo.
+
+—No pagaron entrada. Y ni se asomen —dijo Aoi.
 
 —Cuarenta mil visitas —dijo—. Y subiendo.
 
@@ -132,6 +148,12 @@ Ren apartó la vista de la pantalla.
 
 En el pasillo, dos alumnos lo miraban de reojo. Cuando él los miró, fingieron hablar de otra cosa.
 
+El murmullo continuó a sus espaldas. Más adelante, alguien levantó un móvil a medias y lo bajó en cuanto Aoi le sostuvo la mirada.
+
+—¿Es él? —se oyó apenas.
+
+Ren no apuró el paso. Aoi acortó la distancia hasta caminar a su lado, hombro con hombro.
+
 —¿Y tú qué crees? —preguntó Aoi.
 
 —Que alguien lo subió anoche.
@@ -156,7 +178,13 @@ Cuando volvieron al aula, Aoi abrió otra cosa.
 
 Una tabla llena de colores, niveles y símbolos, como el ranking de un videojuego competitivo.
 
-—Esto apareció anoche —dijo—. En todos lados.
+—Esto apareció anoche —dijo Aoi—. En todos lados.
+
+En otros pupitres también había teléfonos encendidos con la misma tabla. Un murmullo corría entre las filas.
+
+—¿A ti te aparece? —se oyó en la fila de al lado.
+
+—Sí.
 
 Ren leyó la sigla.
 
@@ -194,6 +222,8 @@ En la última fila, su nombre aparecía sin nivel ni categoría asignados.
 
 **AIZAKI, REN — SIN CLASIFICAR**
 
+Aoi deslizó la pantalla hacia arriba y volvió a bajar. La fila de Ren permanecía allí, en el mismo sitio.
+
 —Eso puede ser un error —dijo Ren.
 
 —Puede.
@@ -227,6 +257,8 @@ Ella levantó la vista.
 —"Tu perfil ha sido actualizado."
 
 Aoi dejó de respirar un instante.
+
+Miró de reojo las mesas de al lado y bajó todavía más la voz.
 
 —¿Y recién me lo dices?
 
@@ -264,6 +296,14 @@ Una libreta llena de flechas.
 
 Y una enorme bolsa de snacks oficialmente declarada como "combustible científico".
 
+Miyako ya estaba allí, moviéndose alrededor de la mesa con la bandeja. Apartó un cable con dos dedos y lo empujó hasta un extremo libre.
+
+—Nadie toca mis cables —avisó Yui.
+
+—Nadie quiere tocar tus cables, cariño —dijo Miyako.
+
+En el fregadero, Takumi estaba de espaldas, con las mangas remangadas, enjuagando algo bajo el grifo. No dijo nada.
+
 —Reporte cero —dijo Yui, levantando el dedo—. El video del callejón ya tiene más visitas que la final del torneo regional.
 
 Ren se tensó.
@@ -274,9 +314,7 @@ Ren se tensó.
 
 —Tienes trece años.
 
-—Trece…
-
-—Y criterio superior.
+—Trece… y criterio superior.
 
 Ren soltó una risa.
 
@@ -296,11 +334,15 @@ Miyako dejó una bandeja con té.
 
 —¿Patrones de sueño? —Ren miró a su hermana—. Eso no es un juego.
 
+Yui abrió la boca para otra broma. Vio la cara de Ren y la broma quedó a medias.
+
 —Reporte tres —dijo Yui—. En los foros de estrategia empezó a aparecer una palabra nueva: "Sincronización". La repiten junto a porcentajes, pero nadie explica qué mide.
+
+Ren dejó la taza en el mantel y no volvió a tocarla.
 
 Takumi cerró el grifo con un movimiento deliberado. Todos voltearon hacia él.
 
-—¿Papá?
+—¿Papá? —dijo Yui.
 
 Takumi secó sus manos con calma.
 
@@ -340,6 +382,8 @@ Pero sus dedos se cerraron alrededor del borde de la mesa.
 
 Cerca de medianoche, Ren abrió su foro privado de jugadores tácticos.
 
+En la casa no se oía nada. La mochila había quedado tirada junto a la silla, y la habitación estaba en penumbra, con la laptop abierta y encendida. La luz de la pantalla le daba en la cara.
+
 Aquella noche no había estrategias.
 
 Ni torneos.
@@ -356,7 +400,7 @@ Memes.
 
 Teorías.
 
-Mientras seguía bajando apareció un enlace repetido una y otra vez.
+Mientras seguía bajando, apareció un enlace repetido una y otra vez.
 
 **"Ya están midiendo a la gente."**
 
@@ -376,6 +420,8 @@ Después empezó a leer.
 
 > **Argentina:** _Esto parece una campaña para vender una aplicación. Mañana nadie se va a acordar._
 
+Ren volvió a subir hasta el primer mensaje. Leyó la hora. La leyó otra vez, más despacio. Era la misma hora. La de la notificación que lo había despertado. Miró el teléfono, boca abajo y apagado, sobre el escritorio. No escribió nada.
+
 Ren siguió bajando.
 
 Cuanto más leía, menos parecían teorías de internet.
@@ -385,6 +431,8 @@ Parecían testimonios.
 Y entonces vio su propio video.
 
 Alguien lo había compartido en el hilo.
+
+Ren reconoció el título y el encuadre antes de leer el comentario.
 
 Debajo, un usuario había escrito:
 
@@ -451,6 +499,8 @@ La respuesta llegó casi al instante.
 **Aoi:** _Obvio. El universo decidió ponerse raro en horario nocturno._
 
 Ren sonrió apenas.
+
+Se dejó caer contra el respaldo y soltó los hombros.
 
 **Ren:** _No descargues nada raro._
 

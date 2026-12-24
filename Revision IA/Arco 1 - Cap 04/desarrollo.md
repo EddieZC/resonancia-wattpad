@@ -1,186 +1,225 @@
-# Revisión de desarrollo — Arco 1, Capítulo 04: "La Clasificación Invisible"
+# Revisión de desarrollo (r3 — ampliación) — Arco 1, Capítulo 04: "La Clasificación Invisible"
 
-- **Archivo revisado:** `ARCO 1 - EL CIELO ANTES DE ROMPERSE/Capitulo 04 - La Clasificación Invisible.md` (515 líneas; no modificado).
-- **Fecha de revisión:** 22/12/2026.
-- **Referencias:** `01` (tono, narrador, No hacer), `05` (Arco 1), `06` (entrada 4: función, resumen y siembra; entradas 3 y 6), `07` (objetivos, estructura, estilo, formato, techos de densidad), `08` §1, §5, §6, §8 y §9 (calendario, decisiones cerradas, pistas), `09` (función y 1.572 palabras), `Registro de Continuidad/04 - La Clasificación Invisible.md`, ficha 03, y capítulos definitivos 1, 2, 3, 5 y 6 del Arco 1.
-- **Plan / prompt del capítulo:** no existe `plan.md` ni prompt; la comparación se hace contra la función de `06`/`09`, las fichas de continuidad, `08` y `07`.
-- **Extensión:** 1.572 palabras (según `09` y ficha 04). Dentro de la referencia de capítulo normal (1.500–2.200, `07`). No hay relleno que justifique recortar ni escena que falte desarrollar; no procede alargarlo por cuota.
+- **Archivo revisado (NO modificado):** `Revision IA/Arco 1 - Cap 04/borrador.md` — 561 líneas, **2.096 palabras**. Borrador candidato de ampliación.
+- **Referencia (NO modificada):** `ARCO 1 - EL CIELO ANTES DE ROMPERSE/Capitulo 04 - La Clasificación Invisible.md` — 509 líneas, 1.595 palabras.
+- **Fecha:** 23/12/2026 · **Modo:** B (candidato sobre capítulo ya publicado; el definitivo no se sustituye hasta la aprobación explícita del autor).
+- **Plan y acuerdos (vinculantes):** `Revision IA/Arco 1 - Cap 04/plan-ampliacion.md` (tramos A–F, §7 criterios de aceptación, §8 checklist) y `Revision IA/Arco 1 - Cap 04/acuerdos-ampliacion.md` (decisiones del autor del 23/12/2026).
+- **Fuentes:** `01` (tono, narrador, "No hacer"), `02` y `03` (personajes), `05` (Arco 1), `06` (entradas 3, 4, 5 y 6), `07` (objetivos, estructura, estilo, formato y techos de densidad), `08` (§1, §2, §5, §6, §8 y §9), `09`, `Registro de Continuidad/04 - La Clasificación Invisible.md`, notas r2 (`desarrollo-r2.md`, `continuidad-r2.md`) y capítulos definitivos 1, 3, 5, 6 y 8 del Arco 1.
+- **Numeración:** todas las líneas citadas son del **borrador candidato** (561 líneas). Cuando hace falta, se indica la línea equivalente del definitivo (509 líneas).
+- **Alcance:** revisión de desarrollo. No sustituye al `continuity-editor` ni al `line-editor`. No he ejecutado `Utilidades/auditar-duplicados.ps1` (QA pendiente para el Orquestador).
 
 ---
 
 ## 1. Veredicto general
 
-Funciona como capítulo de siembra y escalada: el video del capítulo 3 se vuelve viral, aparece la tabla I.R. con Ren como **SIN CLASIFICAR**, llega la primera notificación del sistema y el capítulo cierra con el registro preliminar del **0,9 %** que Ren no ve. La función de `06`/`09` se cumple; el foco permanece claro, la voz de la familia y de Aoi está bien y el gancho final es real, no un simple "Continuará…".
+**Sin BLOQUEANTES ni GRAVES. 3 hallazgos MEDIOS y 4 MENORES, todos de pulido (atribución, coherencia de luz, ecos de frase, precisión).**
 
-**Sin bloqueantes ni graves.** Los puntos a corregir son puntuales: **2 medios y 4 menores**. El capítulo es publicable; las correcciones no exigen cambiar escenas, solo detalles de coherencia visual, ritmo de un intercambio y atribución.
+El borrador candidato cumple la ampliación de forma solvente: **2.096 palabras** dentro de la banda 2.050–2.150 del plan; los **seis tramos A–F** insertados dentro de secuencias ya existentes; **5 `***`** (ninguno nuevo); intocables preservados; las dos correcciones de la ronda 2 aplicadas (319 y 347); y ningún dato, hora, lugar, personaje ni revelación nuevos. La apertura y el gancho final están intactos y la ampliación no los afloja. Las inserciones sirven a los objetivos 1, 2, 4, 5 y 6 de `07` y no se leen como relleno. Nada exige reescribir una escena ni tocar canon; los tres MEDIOS se resuelven con reordenar/acotar una línea, cambiar una palabra y variar dos frases.
 
 ---
 
-## 2. Cumplimiento de la función y del canon
+## 2. Cumplimiento del plan y de los acuerdos de ampliación
 
-### 2.1 Función de `06` / `09`
-"Tabla I.R., video viral y 'SIN CLASIFICAR'" (09); "introducir la tabla I.R., el video viral y la primera notificación del sistema" (06).
+### 2.1 Longitud (criterio 1 del §7 del plan)
 
-- **Video viral:** 107–157. "El humano que no pelea", "Cuarenta mil visitas", comentarios que lo llaman androide, la suposición de Aoi de que lo subió "El chico de primer año" y la respuesta evasiva de Ren ("Probablemente", 147). **Cumple.** La suposición de Aoi queda como suposición, como fija `08` §8; única objeción en el hallazgo 1 (descripción de la toma).
-- **Tabla I.R.:** 161–213. "I.R.", "Todos tienen una clasificación… Que tú no", "**AIZAKI, REN — SIN CLASIFICAR**". **Cumple.**
-- **Primera notificación del sistema:** 13–49 ("Tu perfil ha sido actualizado", pantalla blanca) y 229–239 (Ren se lo cuenta a Aoi). **Cumple.**
-- **Registro preliminar en laptop:** 495–513. "**PERFIL REGISTRADO / SINCRONIZACIÓN: 0,9 % / REGISTRO PRELIMINAR INICIADO**", "Ren no despertó. Nunca llegó a verlo." **Cumple** y respeta la decisión D08 (`08` §8): el 0,9 % está en la laptop, no en el teléfono; Ren no lo ve.
-- **Cronología:** miércoles, Día 3 (`08` §9.2). El video del martes lleva un día circulando; las 3:07 a.m. enlazan con el eco de las 3:47 a.m. del cap. 2 (`08` §6). Coherente.
+- **Longitud real: 2.096 palabras** (561 líneas), **+501** sobre las 1.595 del definitivo. Dentro de la banda **2.050–2.150** (objetivo 2.100 ±50) y del rango vigente de capítulo normal **2.000–2.500** (`07` §LONGITUD; `08` §8, decisión del 23/12/2026). Por debajo del techo interno 2.250.
+- Mi suma por tramos (A ≈ +64, B ≈ +94, C ≈ +79, D ≈ +58, E ≈ +91, F ≈ +106, más +2 de la acotación de 347) da ≈ +496/+500: cuadra con el recuento declarado. **No he reejecutado el contador**; conviene que el Orquestador lo relea tras la pasada de corrección.
 
-### 2.2 Objetivos de `07` (mínimo 3 de 7): cumple 6 claros y 1 parcial
+### 2.2 Tramos A–F insertados
 
-| # | Objetivo | Estado | Evidencia |
+| Tramo | Líneas nuevas | Palabras (aprox.) | Comprobación |
+|---|---|---:|---|
+| **A · Madrugada** | 47; 55–57 | +64 | Inserta los dos beats (47: teléfono boca abajo y lejos; 55–57: casa en silencio, techo, postura, teléfono negro) sin tocar la lista 59–67 ni 69 ("A las **5:40 a.m.**, se rindió."). Teléfono apagado y sin encenderse solo. |
+| **B · Cocina con Miyako** | 77; 103–105 | +94 | Textura de amanecer (77). Beat del casi-decírselo (103–105): Ren abre la boca, no cuenta nada, **sin réplica nueva de Ren ni de Miyako**; 101 ("Aquí siempre vas a encontrar una taza caliente.") sigue siendo la última palabra de Miyako en la escena y 107–109 quedan intactos. **Decisión del autor n.º 2: cumplida.** |
+| **C · Recreo y pasillo** | 117–121; 153–157 | +79 | Patio (curiosos, Aoi baja el móvil, "—No pagaron entrada. Y ni se asomen") y expansión del pasillo (murmullo, móvil a medias, "—¿Es él? —se oyó apenas.", Ren no apura el paso, Aoi se arrima). Contenido correcto; roce de colocación en 121–123 (hallazgo 1). |
+| **D · Aula: tabla I.R.** | 185–189; 227; 263 | +58 | Aula con la misma tabla en otros pupitres (185); Aoi re·comprueba la fila con "permanecía" (227); mirada de reojo y voz baja antes de preguntar (263). Fila 225 intacta, sin parpadeo, sin explicar la I.R. |
+| **E · Tarde con la familia** | 301–307; 339; 343 (más correcciones 319 y 347) | +93 | Puesta en escena: Miyako ya en la cocina-comedor y Takumi ya en el fregadero, de espaldas y sin hablar, **sin réplica nueva de Takumi** (301–307); micro-réplica Yui/Miyako sobre los cables; beat de Yui tras el reporte dos (339); pausa antes del grifo (343). **Decisión del autor n.º 4: cumplida.** |
+| **F · Noche: foro, chat y cierre** | 387; 425; 437; 505 | +106 | Entrada a la habitación (387); reconocimiento de las 3:07 al subir al primer testimonio, sin conclusión y sin escribir nada (425); remate del reconocimiento del propio video (437); gesto tras el mensaje de Aoi, sin mensajes nuevos en el chat (505). **Decisión del autor n.º 3: cumplida.** |
+
+- **Tramo descartado correctamente:** no hay escenas nuevas, ni `***` nuevos, ni personajes con nombre nuevos, ni usuarios de foro nuevos, ni cifras, horas, países ni lugares nuevos, ni cuarto reporte de Yui, ni Luna nueva, ni "3:47 a.m." ni referencia al cap. 2 en el reconocimiento de las 3:07.
+
+### 2.3 Intocables y correcciones
+
+- **Apertura/notificación/pantalla blanca (9–45, 49–53):** idénticas al definitivo; sin segunda notificación ni mensaje. El teléfono sigue apagado tras 45–47: no se enciende solo en ningún momento nuevo (en 495 lo toma Ren para el chat, igual que en el definitivo).
+- **Lista 59–67 y 69:** intactas. **"No quiso seguir mirándolo." (49):** intacto.
+- **Fila AIZAKI, REN — SIN CLASIFICAR (225):** intacta; 227 la rodea sin tocar su texto.
+- **"Aoi no le pidió pruebas" (279):** intacto.
+- **Advertencia de Takumi (353–359), "Eso sonó demasiado específico" (363), "Hay cosas… / …que nunca deberían saber quiénes somos." (369–371), dedos en el borde de la mesa (381):** idénticos al definitivo. Cero réplicas nuevas para Takumi.
+- **Bloque del 1 % con `X0R9Q4` y desaparición (463–479):** intacto.
+- **Reflejo en la pantalla negra (481–493):** intacto.
+- **Chat y no-promesa (495–531):** sin mensajes nuevos; solo se añade una línea de narración (505); "No escribió: _"Te lo prometo."_" (529–531) intacto.
+- **Cierre del 0,9 % (535–561):** intacto (**PERFIL REGISTRADO / SINCRONIZACIÓN: 0,9 % / REGISTRO PRELIMINAR INICIADO** en 551–555; "Ren no despertó. Nunca llegó a verlo." en 559; `Continuará…` en 561).
+- **Corrección del hallazgo MENOR de la ronda 2 (decisión d.1):** aplicada. **"Trece…" / "Y criterio superior."** unidos en **"—Trece… y criterio superior." (319)**, sin acotación añadida, y **"—¿Papá? —dijo Yui." (347)**, con 349–351 intactos. No se usaron las dos soluciones a la vez.
+- **Separadores:** **5 `***`** en 71, 111, 177, 287 y 383 (posiciones desplazadas por las inserciones; ninguno añadido; ningún `---` en el cuerpo; `---` solo en 7).
+- **"Lo que NO debe revelarse todavía":** se respeta. Sin Arena, Observadores, símbolo, Lyra, Mika, Haru, llaveros, mudanza, abuela, accidente, glitch global ni Fases. "callejón" sigue apareciendo solo en 61 y 309 (no aumenta); "símbolos" en 181 es la decoración de la tabla; "niveles" solo para la tabla. La conexión 3:07 / 3:47 del cap. 2 no se resuelve ni se nombra.
+
+---
+
+## 3. Función de `06`/`09` y objetivos de `07`
+
+**Confirmo: el borrador cumple la función de `06`/`09` y 6 objetivos completos + 1 parcial de `07` (mínimo exigido: 3).** La ampliación no cambia el saldo de la ronda 2; lo refuerza.
+
+**Función de `06`/`09`:** "Tabla I.R., video viral y 'SIN CLASIFICAR'" (l. 15 de `09`); "introducir la tabla I.R., el video viral y la primera notificación del sistema" (l. 96–97 de `06`). Las tres piezas siguen completas (video: 113–175; tabla y fila: 179–285; notificación: 9–45 y 253–279) y las inserciones no diluyen ninguna.
+
+| # | Objetivo (`07`) | Estado | Evidencia en el borrador (con lo añadido) |
 |---|---|---|---|
-| 1 | Avanzar la historia | **Sí** | El video se vuelve viral, la tabla I.R. expone a Ren, llega la notificación y el sistema registra 0,9 %. |
-| 2 | Desarrollar personaje | **Sí** | Ren esquiva con humor seco (23), cuida de no exponerse (119–157), comparte la notificación con Aoi (229–239) y no promete lo que no sabe si podrá cumplir (483–487). Yui y Takumi ganan matiz. |
-| 3 | Mostrar una nueva regla del mundo | **Sí** | La tabla I.R. clasifica a todos menos a Ren; el sistema "actualiza" perfiles; la palabra "Sincronización" circula como rumor (305). |
-| 4 | Fortalecer relaciones | **Sí** | Ren–Aoi: "Si tú dices que algo fue raro… Entonces fue raro de verdad" (249–253); Ren–Miyako: la cocina (75–103); Ren–Yui: el "centro de operaciones" (263–305); Takumi cierra la escena con su advertencia (307–343). |
-| 5 | Generar misterio | **Sí** | Notificación sin remitente, pantalla blanca, "SIN CLASIFICAR", "Si ya pasaste el 1 %, ya es demasiado tarde" (421), el 0,9 % final. |
-| 6 | Preparar conflicto futuro | **Sí** | La exposición pública de Ren; "Hay cosas… que nunca deberían saber quiénes somos" (331–333); el 1 % como umbral. |
-| 7 | Resolver parcialmente un conflicto anterior | **Parcial** | El video del cap. 3 sale del anonimato y se vuelve público; no se resuelve quién lo subió ni qué quiere el sistema. |
+| 1 | Avanzar la historia | **Sí** | El video se vuelve presión cara a cara (117–157), la tabla está en todos los pupitres (185) y expone su nombre (225), el sistema registra el perfil al 0,9 % (551–555). |
+| 2 | Desarrollar personaje | **Sí** | Ren controla lo que puede —apaga, aparta el teléfono, no despierta a nadie— (45–57), no cuenta nada a Miyako (103), no apura el paso (157), comparte la notificación con Aoi (253–279), no escribe "Te lo prometo." (529–531); Aoi protege con humor (119); Yui se calla cuando toca (339); Miyako percibe sin invadir (101–105). |
+| 3 | Mostrar una regla del mundo | **Sí** | La tabla I.R. clasifica a todos menos a él (211–227); "Tu perfil ha sido actualizado." (11); "Sincronización" como rumor de foros (341). Sin reglas nuevas explicadas. |
+| 4 | Fortalecer relaciones | **Sí** | Ren–Miyako: la taza y el casi-decírselo (77–109); Ren–Aoi: la confianza sin pruebas (277–279), el pasillo (153–157) y el chat (497–531); la mesa de la familia junta (301–375). |
+| 5 | Generar misterio | **Sí** | Notificación sin remitente (11), pantalla blanca (23–39), **SIN CLASIFICAR** (225), la hora 3:07 que reaparece en el foro y Ren reconoce sin explicar (415–425), el 1 % (465) y su desaparición (473–479), el 0,9 % final (553). |
+| 6 | Preparar conflicto futuro | **Sí** | La exposición pública de Ren (117–157), la advertencia de Takumi (353–371), el 1 % como umbral (465). |
+| 7 | Resolver parcialmente un conflicto anterior | **Parcial** | El video del cap. 3 sale del anonimato local y se vuelve viral; no se resuelve quién lo subió ni qué quiere el sistema. |
 
-### 2.3 ¿Qué cambia al final?
-- **Trama:** Ren pasa de ser un rumor escolar a tener 40.000 visitas y una fila propia —vacía— en la tabla I.R.; el sistema registra su perfil al 0,9 %.
-- **Personaje:** Ren elige contarle a Aoi la notificación; sostiene su norma de no prometer de más ("No escribió: *'Te lo prometo.'*", 483–487).
-- **Relaciones:** Aoi no le pide pruebas y eso lo incomoda (253); Miyako y Yui son el ancla doméstica; Takumi deja ver que sabe más de lo que dice (331–343).
-- **Misterio:** quién envía las notificaciones, qué mide la sincronización y por qué todos están clasificados menos Ren.
-
-### 2.4 "Lo que NO debe revelarse todavía"
-Se respeta. No se nombra la Arena, ni a los Observadores, ni la naturaleza de la Luna, ni se explica qué es la sincronización. La tabla I.R. no tiene autor visible; la notificación no tiene remitente. No hay adelanto que marcar como bloqueante.
+**Qué cambia al final (respecto del definitivo):** nada estructural. La **trama** suma presión social y el reconocimiento de las 3:07 (sin conclusión); el **personaje** suma decisiones pequeñas de Ren (baja el teléfono y no habla; no apura el paso; frente a Miyako abre la boca y no cuenta nada, contraste que luego paga con Aoi); las **relaciones** ganan textura doméstica (Miyako ya está en la escena, Takumi ya está en el fregadero) y en el pasillo Aoi se pone a su lado; el **misterio** suma un eco más (3:07 en Brasil) sin rebajarlo.
 
 ---
 
-## 3. Ritmo
+## 4. Ritmo
 
-- **3:07–5:40 (9–68, ~60 líneas):** buen arranque de frío; la notificación, la pantalla blanca y la lista de pensamientos (57–65) funcionan. No se arrastra.
-- **Cocina (71–103, ~33 líneas):** respiro humano bien colocado; la taza con planetas, el flequillo y "Todavía bajas igual cuando algo te preocupa" ganan al personaje. Corto y preciso.
-- **Recreo / video (107–157, ~50 líneas):** ágil; "Eso es peor" (123) es el mejor golpe de humor del capítulo. Informa y avanza.
-- **Aula / tabla I.R. (161–259, ~100 líneas):** el núcleo de la función; el intercambio de réplicas cortas mantiene la tensión. El momento "Aoi no le pidió pruebas" (253) es el mejor latido emocional de la escena. No sobra.
-- **Tarde / Yui y Takumi (263–343, ~80 líneas):** el "centro de operaciones" da comedia y luego la advertencia de Takumi gira la escena. Flojo leve en 303–305: "Reporte dos" y "Reporte tres" se encadenan como volcado de datos sin reacción entre ambos (ver hallazgo 3).
-- **Foro (347–449, ~100 líneas):** la escalada más eficaz del capítulo; el mensaje del 1 % y su desaparición (421–435) son un buen golpe. La imagen de la laptop negra con el reflejo (437–449) está bien concebida, pero choca con el estado físico de la laptop (hallazgo 2).
-- **Chat con Aoi (453–487, ~35 líneas):** pausa necesaria; "Eres imposible." / "Lo sé." y "No te lo guardes." mantienen el vínculo sin resolver nada.
-- **Cierre (489–515, ~27 líneas):** gancho limpio y con información nueva; no depende de "Continuará…".
-
-**Dónde se apresura:** en ningún sitio de forma grave. La revelación de la tabla y la notificación se entienden. **Dónde se arrastra:** solo el par de reportes de Yui (303–305). **Extensión:** 1.572 palabras, dentro de rango; no añadir palabras sin recortar otra cosa. **Repetición con otros capítulos:** no hay un episodio contado dos veces; sí un eco de frase ("cargar las cosas tú solo", cap. 3 → cap. 4; hallazgo 5) y una fórmula de apertura compartida con el cap. 5 (hallazgo 4). La investigación de Yui sobre los observatorios vuelve en el cap. 6, pero allí añade la confirmación oficial y la explicación de Haru; aquí queda como dato de foro/rumor y es coherente con la función de ambos capítulos.
+- **Apertura (9–69):** intacta en su golpe (hora, notificación, pantalla blanca, lista) y **47 + 55–57** le dan un cuerpo físico bien calibrado (el teléfono apartado, el techo, la sábana). No afloja; el tramo A no arrastra porque son tres frases y desemboca en la lista y en "A las **5:40 a.m.**, se rindió.".
+- **Cocina (77–109):** el beat de 103–105 es el mejor añadido emocional del capítulo: no hay réplica que explique, el silencio hace el trabajo y "Aquí siempre vas a encontrar una taza caliente." (101) sigue siendo el techo. 105 es algo largo (46 palabras) para una sola frase, pero todo es acción de Miyako; no sobra.
+- **Recreo/pasillo (113–175):** 117–121 da el "cara a cara" que faltaba; 153–157 alarga el pasillo sin convertirlo en acoso. **Único roce de ritmo/legibilidad: la colocación de 121** (hallazgo 1) y los tres gestos de mirada (121, 125, 149) seguidos.
+- **Aula (179–285):** 185–189 concreta "en todos lados"; 227 añade el re·chequeo de Aoi sin explicar; 263 protege el secreto. No ralentiza; las réplicas cortas mantienen la tensión.
+- **Tarde (289–381):** 301–307 arregla la aparición "de la nada" de Miyako y Takumi y da un intercambio doméstico bien calibrado ("—Nadie toca mis cables —avisó Yui. / —Nadie quiere tocar tus cables, cariño —dijo Miyako.", 303–305). 339 humaniza a Yui (su broma tapa ansiedad y sabe callarse: `02`/`07`). 343 prepara el grifo, pero roza el calco del cap. 6 y anticipa el silencio que la escena repite en 373–375 (hallazgo 3). No es volcado de datos: no se añadió cifra ni reporte.
+- **Noche (385–561):** 387 sitúa la habitación (y choca con 535, hallazgo 2); 425 suma el mejor latido de misterio nuevo; 437 es una línea útil que evita redescubrir el video; 505 no toca el chat ni añade mensajes. El chat **no pierde economía**: los mismos mensajes (497–527) con una sola línea narrativa nueva.
+- **Extensión frente al rango:** 2.096 ↔ 2.000–2.500 (normal). Correcto; no queda fuera de rango y no hay párrafos-resumen ni relleno que recortar.
+- **¿Repite episodio de otro capítulo?** No. El añadido de la tarde no repite el desayuno del cap. 1, la cocina del cap. 5, la tarde familiar del cap. 6 ni el chat del cap. 8; 105 no repite la tostada/gag de cap. 1; 117–119 no repite a Mika ni al chico de primer año. Solo hay **ecos de frase** con cap. 2 y cap. 6 (hallazgo 3), no repetición de episodio ni bloque de diálogo de 3+ líneas.
 
 ---
 
-## 4. Tensión y emoción
+## 5. Tensión y emoción
 
-- **Sube:** la notificación y la pantalla blanca (13–49); "**AIZAKI, REN — SIN CLASIFICAR**" (201); los dedos de Takumi en el borde de la mesa (343); "Si ya pasaste el 1 %, ya es demasiado tarde" (421); la pantalla que se enciende al final (495–513).
-- **Baja por diseño:** la cocina (71–103) y la comedia de Yui (275–293) aflojan la tensión en el momento correcto. El humor no corta una escena tensa: la comedia de Yui está antes de la advertencia de Takumi, y su "Eso sonó demasiado específico" (325) prepara el giro.
-- **Momentos ganados:** la confianza de Aoi ("Si tú dices que algo fue raro…", 249–251); "No escribió: *'Te lo prometo.'*" (483–487); "La habitación. La oscuridad. Nada más." (445–449).
-- **Romance:** mínimo y bien administrado. No hay declaración ni triángulo; el vínculo se sostiene por complicidad y por el chat final. No se resuelve nada antes de tiempo.
-- **Acción:** no hay pelea, y no hace falta; la tensión es de exposición y misterio. El capítulo no promete acción que luego no dé.
-
----
-
-## 5. Voz y personajes
-
-- **Ren:** en voz. Reservado, observador, esconde su preocupación con humor seco ("Ahora también alucino tecnología", 23; "—Eso es peor", 123; "—Es mi modo eficiente", 465). No presume ni reclama protagonismo; le incomoda la confianza de Aoi (253). Su "—Probablemente" (147) debe leerse como evasiva, no como confirmación (ver hallazgo 1).
-- **Aoi:** frontal, perceptiva y cariñosa sin volverse sumisa. Pregunta directo ("¿Te llegó algo anoche?", 219), insiste con cariño ("¿Y recién me lo dices?", 237) y cierra con "No te lo guardes" (477). No es la celosa de manual; aquí no hay celos, solo confianza y algo de miedo.
-- **Yui:** muy en personaje. El "Reporte cero" y "criterio superior" (275–291), la libreta de flechas y el "combustible científico" (273) la definen sin explicarla. Su "Eso sonó demasiado específico" (325) es una buena intervención de niña lista.
-- **Miyako:** el ancla. "¿Pesadillas?" sin darse vuelta (75), la taza de planetas, el flequillo, "No tienes que contarme ahora" (97). Su única réplica dudosa es la atribución partida (hallazgo 6) y el eco verbal de Aoi (hallazgo 5).
-- **Takumi:** cumple `07`: habla poco, cada frase pesa. Las cuatro órdenes (315–321) se leen como un padre que ya vio algo antes; "Hay cosas… que nunca deberían saber quiénes somos" (331–333) deja la pista sin explicar. Correcto.
+- **Sube:** el reconocimiento de las 3:07 (425) ata la apertura con el foro sin decir qué significa; la presión del recreo y del pasillo (117–157) pasa la viralidad de cifra a miradas; la pausa de 343–345 carga el gesto de Takumi.
+- **Baja por diseño:** B (Miyako), D (Aoi cuida el secreto), E (la broma de los cables y de Yui). El humor de 303–305 alivia antes de la advertencia de Takumi y no corta ninguna escena tensa; el beat de 339 (Yui se queda sin broma) prepara el giro sin explicarlo.
+- **Momentos ganados:** 103–105 (el casi-decírselo), 153–157 (Aoi acortando distancia), 119 (Aoi protegiendo con humor), 339 (Yui midiendo la cara de su hermano). Ninguno forzado. El contraste Miyako/Aoi (no contarle a una, sí a la otra) no se subraya en el texto: queda para el lector.
+- **Romance:** mínimo y bien administrado; no avanza de más ni se convierte en centro; 505 es solo un gesto de alivio tras un mensaje de Aoi. Sin declaración ni promesa.
+- **Acción:** no hay pelea y no hace falta; la tensión es de exposición y misterio. Ningún añadido promete acción que luego no se da.
+- **Voces (control):**
+  - **Ren:** reservado y seco, sin presumir; aparta el móvil y no cuenta nada (47, 103); no apura el paso (157); "No escribió nada." (425). No hay línea fuera de voz.
+  - **Aoi:** frontal, perceptiva, no sumisa; "—No pagaron entrada. Y ni se asomen" (119); se arrima a Ren (157); mira las mesas antes de hablar (263). Correcta.
+  - **Miyako:** cálida y perceptiva, no despistada; sirve más leche y arroz sin preguntar (105); bromea con los cables (305). Correcta (ver "menciones de paso" sobre "cariño").
+  - **Yui:** sarcástica y competente; "—Nadie toca mis cables" (303); se le borra la sonrisa (339). Correcta.
+  - **Takumi:** brevísimo, sin réplica nueva, con peso; su "cerró el grifo" (345) gana porque ahora **estaba** en el fregadero (307). Correcto.
+  - **Sin nombres nuevos:** los curiosos del patio, el que levanta el móvil y el murmullo del aula quedan anónimos.
 
 ---
 
-## 6. Estructura y escenas
+## 6. Estructura, escenas y POV
 
-- **Apertura:** la notificación es una imagen fuerte y visual; las dos primeras frases ("No abrió con gritos ni peleas. / Abrió con una notificación.") son una sentencia que dice cómo abre el capítulo, sin sujeto explícito. No arruina el arranque (la imagen llega en 13–17), pero se puede afinar (hallazgo 4).
-- **Escenas y separadores:** 6 escenas separadas por `***` en 69, 105, 159, 261 y 345. Todos marcan cambio de lugar, tiempo o foco. `---` solo tras el encabezado (7). Correcto.
-- **Foco / POV:** omnisciente cinematográfico con foco predominante en Ren; claro por escena. La cámara se abre al final para mostrar la laptop encendida cuando Ren ya duerme; es un uso válido de la omnisciencia (`07`, `01`). No hay saltos de conciencia dentro de una frase.
-- **Escenas necesarias:** todas cumplen una función (video, tabla, notificación, Yui/Takumi, foro, chat, registro). No hay escena decorativa.
-- **Gancho final:** "**PERFIL REGISTRADO / SINCRONIZACIÓN: 0,9 % / REGISTRO PRELIMINAR INICIADO**" (505–509) con "Ren no despertó. Nunca llegó a verlo." (513) abre el cap. 5 con la pregunta de qué mide ese porcentaje. Es un gancho real y de información, no solo de suspenso. La confusión de la laptop cerrada (hallazgo 2) no lo invalida, pero conviene aclararla.
+- **Apertura con imagen fuerte:** intacta (9–17: hora y notificación en bloque, reacción seca).
+- **6 escenas y 5 `***`** (71, 111, 177, 287, 383): todos marcan cambio de lugar, tiempo o foco; ninguno nuevo. El `---` solo está tras el encabezado (7).
+- **Transiciones:** 71 (madrugada → cocina), 111 (casa → colegio), 177 (recreo/pasillo → aula), 287 (aula → tarde en casa), 383 (tarde → noche). Ningún cambio de foco confuso ni heads dentro de una misma frase.
+- **Foco/POV:** omnisciente cinematográfico con Ren como foco; los añadidos de A, B, C, D, E y F se quedan en lo que Ren ve y oye ("Miyako no preguntó", "se le borró la sonrisa", "Ella miró de reojo las mesas"). No se cuela pensamiento de Miyako, Aoi, Yui ni Takumi. El único desplazamiento de foco sigue siendo el del cierre (laptop encendida con Ren dormido, 539–559), permitido y intacto.
+- **Pronombres:** sin ambigüedades graves; únicas salvedades: "volvió a cerrarla" (103, hallazgo 3) y la ausencia de acotación en 187–189 (hallazgo 4).
+- **Gancho final:** intacto (**0,9 %** en 553, "Ren no despertó. Nunca llegó a verlo." en 559, `Continuará…` en 561). No es "Continuará…" a secas. No es final de arco: correcto.
 
 ---
 
 ## 7. Misterio y arco
 
-- **Arco principal:** avanza. El sistema pasa de una notificación fantasma a un registro preliminar visible para el lector; la pregunta "¿por qué Ren no tiene clasificación?" queda abierta y conecta con su anomalía.
-- **Cada respuesta abre otra:** la tabla responde "todos están clasificados" y abre "¿por qué él no?"; el 1 % del foro plantea un umbral y el 0,9 % final lo deja justo debajo, sin explicar qué se mide.
-- **Siembras de `08` §6 / `06`:** tabla I.R. (163–213), registro preliminar 0,9 % en laptop (507), "si ya pasaste el 1 %" (421), la palabra "Sincronización" (305). Todo presente y en el lugar previsto.
-- **Lo que no se contesta todavía:** quién envía las notificaciones, quién administra la I.R., qué es la sincronización. Correcto.
+- **Avanza el arco:** el video genera presión social y la tabla ya está en cada pupitre; la fila vacía de Ren sigue siendo el cartel del capítulo.
+- **Cada respuesta abre otra:** "todos están clasificados" → "¿por qué él no?" (211–227); el 3:07 del foro → "¿por qué esa hora?" sin respuesta (425); el 1 % del foro (465) deja el 0,9 % final (553) justo por debajo sin explicar qué mide.
+- **Siembras del plan / `08` §6:** las 3:07 ahora unen la notificación de Ren con los despertares globales (425), sin nombrar 3:47 a.m., sin mencionar el cap. 2 y sin deducir; `X0R9Q4` y `lola_nocturna` intactos; "Ya están midiendo a la gente." (407) intacto. Los reportes de Yui y la palabra "Sincronización" se mantienen como rumor (325–341).
+- **Lo que no se contesta todavía:** quién administra la I.R., quién envía la notificación y qué mide la sincronización. Correcto.
 
 ---
 
-## 8. Formato y densidad (detección rápida)
+## 8. Formato y densidad (verificación rápida)
 
-| Patrón | Recuento en este capítulo | Techo / regla (`07`) | Estado |
+| Patrón | Borrador | Techo / regla (`07`) | Estado |
 |---|---:|---|---|
-| `Como si…` | 1 (379) | ≤ 2,5 por capítulo | OK |
-| `Demasiado + adjetivo` | 1 ("demasiado específico", 325) | ≤ 1,2 por capítulo | OK. Hay además dos "demasiado tarde" (103, 421), que son demasiado + adverbio, fuera del patrón; el primero va en cursiva como pensamiento y el segundo en boca de un anónimo |
-| `por primera vez` | 0 | ≤ 12 en toda la saga 1 | OK |
-| `…en el pecho` | 0 | Solo caps. 1, 9, 24, 27 y 32 | OK |
-| `—Lo sé.` / `—¿Por qué?` / `—No lo sé.` (con raya) | 0 | ≤ 8 en toda la saga 1 | OK. Sí aparece una variante en chat: `**Ren:** _Lo sé._` (469), que conviene contar en el presupuesto global del tic |
-| Bloques de diálogo de 3+ líneas repetidos con otro capítulo | 0 (revisión manual) | 0 | OK; recomendar pasar `Utilidades/auditar-duplicados.ps1` para confirmarlo |
+| `Como si…` | **1** ("Fue como si mi cuerpo ya supiera…", 419) | ≤ 2,5 | OK (0 nuevos) |
+| `Demasiado + adjetivo` | **1** ("demasiado específico", 363) | ≤ 1,2 | OK (0 nuevos). "Demasiado tarde" (109, 465) es adverbial y ambos preexistentes |
+| `por primera vez` | **0** | ≤ 12 saga 1 | OK |
+| `…en el pecho` | **0** | solo caps. 1, 9, 24, 27, 32 | OK |
+| `—Lo sé.` / `—¿Por qué?` / `—No lo sé.` | **0** en raya; 1 en chat (`**Ren:** _Lo sé._`, 515) | ≤ 8 saga 1 | OK (sin cambios) |
+| Bloques de diálogo de 3+ líneas repetidos | **0** (comprobación manual frente a caps. 1, 2, 3, 5, 6 y 8) | 0 | OK; queda pendiente pasar `auditar-duplicados.ps1` |
+| Familia `seguir` / `sigu-` | **8** (49, 323, 377, 405, 427, 459, 473, 497) | 0 nuevas | OK (0 nuevas; las 8 son las preexistentes desplazadas) |
 
-- **Encabezado:** `# RESONANCIA...` / `## ARCO 1 - EL CIELO ANTES DE ROMPERSE` / `## Capítulo 04 - La Clasificación Invisible` + `---` (1–7). Correcto.
-- **Separadores:** `***` entre escenas; ningún `---` dentro del cuerpo. Correcto.
-- **Comillas:** rectas `"` en todo (`"Tu perfil ha sido actualizado."`, `"El humano que no pelea"`, `"combustible científico"`, `"Sincronización"`, `"Te lo prometo."`). No hay comillas tipográficas.
-- **Diálogo:** raya correcta, sin comillas alrededor; no hay diálogo sin raya. La línea "—…" (227) es un silencio deliberado de Ren y funciona.
-- **Chat:** `**Ren:** _..._` y `**Aoi:** _..._` (453–481), formato canónico. Los mensajes de foro (375–421) van en cita de bloque `>` con el mismo patrón de negrita/cursiva; es legible y no rompe el formato del chat.
-- **Números y porcentajes:** `0,9 %`, `1 %`, coma decimal y espacio antes de `%`. Correcto.
-- **Cierre:** `Continuará…` en línea propia, sin negrita (515). Correcto.
-- **Nombres y tildes:** correctos.
-
----
-
-## 9. Hallazgos (por gravedad)
-
-### 1. [MEDIO] La descripción de la grabación viral mezcla rasgos de las dos tomas del cap. 3 y sugiere la toma equivocada
-- **Dónde:** 115–117: "Se vio a sí mismo, inmóvil, con la mano abierta. El chico de primer año temblaba detrás de él. Los tres agresores se alejaban sin mirar atrás. / La cámara temblaba. En un momento se veía el suelo." Justo después: "—El chico de primer año. / —Probablemente." (143–147).
-- **Qué falla:** según el cap. 3, la toma del chico es temblorosa y apunta más al suelo, pero por definición no puede mostrar al propio chico dentro del cuadro; la toma de la ventana es la frontal, con Ren en medio, el chico detrás y los tres de espaldas, y solo se inclina un segundo hacia el asfalto (cap. 3, 273). El texto de 4 mezcla el "temblor" y el "suelo" de la toma del chico con el encuadre de la ventana. La decisión congelada de `08` §8 dice que la versión viral es la de la ventana y que la suposición de Aoi queda como suposición; tal como está, la descripción empuja al lector a creer que la grabó el chico y vuelve confusa la respuesta "Probablemente" de Ren. Es una incoherencia fina de continuidad; no rompe la función del capítulo.
-- **Sugerencia:** dejar en la descripción solo los rasgos de la toma de la ventana (encuadre frontal de Ren, chico detrás, tres de espaldas; si se conserva el instante del suelo, como una inclinación breve y no como cámara temblorosa). Mantener la suposición de Aoi y la evasiva de Ren sin confirmarlas. Consultar con `continuity-editor`/Archivista antes de tocar la ficha.
-
-### 2. [MEDIO] La laptop se cierra y después "su pantalla" se enciende y refleja el rostro de Ren
-- **Dónde:** 437–443: "Ren cerró lentamente la laptop. / En la pantalla negra quedó reflejado su rostro. / Y detrás de él… / la ventana. / La habitación. / La oscuridad. / Nada más." Y 493–505: "…dejó los ojos abiertos, fijos en la laptop. … la pantalla de la laptop volvió a encenderse. / No apareció ningún sistema operativo. … Solo letras blancas sobre un fondo negro."
-- **Qué falla:** si la laptop está cerrada, no se le puede ver la pantalla ni su brillo puede reflejar el rostro; el lector no sabe si está abierta o cerrada. La imagen del reflejo y el encendido final son buenos, pero el estado físico se contradice y resta claridad visual al gancho, que es lo último que el lector recuerda (`07` pide imágenes visuales).
-- **Sugerencia:** fijar un solo estado. Lo más simple: que Ren apague la pantalla o cierre la sesión sin cerrar la tapa (la laptop queda abierta y negra), de modo que el reflejo y el encendido final sean visibles; o, si se cierra, no llamar "pantalla" a lo que refleja y no mostrar letras en una pantalla tapada. No hace falta cambiar el contenido del mensaje final.
-
-### 3. [MENOR] "Reporte dos" y "Reporte tres" se encadenan como volcado de información
-- **Dónde:** 303–305: "—Reporte dos —continuó Yui—. Revisé capturas de usuarios: algunas aplicaciones piden biometría, ritmo cardíaco, micrófono, patrones de sueño y actividad física. No sé a cuántas personas les pasa. / —Reporte tres —dijo Yui—. En los foros de estrategia empezó a aparecer una palabra nueva: 'Sincronización'. La repiten junto a porcentajes, pero nadie explica qué mide."
-- **Qué falla:** Yui lleva tres reportes seguidos y del dos al tres no hay ninguna reacción de la familia; se lee como lista de pistas en boca de un personaje, no como escena. Además, "No sé a cuántas personas les pasa" no aporta una imagen ni una inquietud concreta: ¿es una duda de Yui o un dato? Es el único tramo que frena en un capítulo por lo demás ágil.
-- **Sugerencia:** meter una reacción breve de Miyako o Ren entre el reporte dos y el tres, o fundir el reporte dos en una sola frase con respuesta de alguien. Convertir "No sé a cuántas personas les pasa" en un dato concreto (una cifra, o que ella lo comprobó en su propio móvil) o eliminarlo. No hace falta añadir texto; basta redistribuirlo.
-
-### 4. [MENOR] Apertura con fórmula abstracta y sin sujeto; la misma construcción abre el cap. 5
-- **Dónde:** 9–11: "No abrió con gritos ni peleas. / Abrió con una notificación." Compárese con cap. 5, 9–11: "La noticia no llegó en una cena solemne. / Llegó en una caja de cartón."
-- **Qué falla:** "No abrió… / Abrió…" no tiene sujeto explícito (¿el día?, ¿el capítulo?) y se lee como comentario sobre la estructura antes de mostrar la imagen; `07` pide empezar con una imagen fuerte y no explicando. Además, la fórmula "No X. Sí Y." se repite casi calcada en el arranque del capítulo siguiente. No es grave: las líneas 13–17 ya entregan la imagen y el recurso es estilístico.
-- **Sugerencia:** entrar directo en la hora y la frase del teléfono, o en Ren despertando; si se conserva la sentencia, darle un sujeto concreto y no repetir la fórmula en el cap. 5. Preservar intacto el bloque 13–17.
-
-### 5. [MENOR] "Cargar las cosas tú solo" vuelve casi literal en boca de Miyako un capítulo después de Aoi
-- **Dónde:** cap. 3, 325: "—Yo creo que cargas demasiadas cosas tú solo." / cap. 4, 99: "—Pero no te acostumbres a cargar las cosas tú solo."
-- **Qué falla:** la misma observación con las mismas palabras ("cargar… cosas… tú solo") en dos capítulos consecutivos y en boca de dos personajes distintos. Si no es un motivo deliberado, diluye el gesto de Miyako (que aquí es el ancla emocional de la escena) e iguala su voz a la de Aoi.
-- **Sugerencia:** variar una de las dos. La de Miyako puede apoyarse en lo concreto de la escena (la taza, la hora, que baje las escaleras igual que de niño), y dejar "cargar las cosas tú solo" como frase de Aoi en el cap. 3. Si el eco es intencional, marcarlo como costumbre compartida de ambas.
-
-### 6. [MENOR] Réplicas del mismo hablante en dos párrafos seguidos sin acotación (Miyako 97–99; Aoi 249–251)
-- **Dónde:** 97–99: "—No tienes que contarme ahora. / —Pero no te acostumbres a cargar las cosas tú solo."; 249–251: "—Si tú dices que algo fue raro… / —Entonces fue raro de verdad."
-- **Qué falla:** la convención del libro es una raya por intervención. Al separar dos réplicas del mismo hablante en párrafos con raya y sin acotación, se pueden leer como cambio de turno (Miyako/Ren; Aoi/Ren) y obligan a releer. En Takumi (315–321, 331–333) el mismo recurso funciona por el ritmo de sus frases; en Miyako y Aoi no hay marca.
-- **Sugerencia:** unir cada par en un solo párrafo de diálogo o añadir una acotación mínima que deje claro quién sigue hablando. No tocar el contenido.
-
-### 7. [MENOR] "La tabla que parpadea" figura como siembra del cap. 4 en `06`, pero la tabla no parpadea en este capítulo
-- **Dónde:** `06`, entrada 4: "**Siembra:** el 1 %, la sincronización y la tabla que parpadea." En el cap. 4 la tabla aparece (163–201) pero no parpadea; el parpadeo se ve en el cap. 6, 245 ("el campo ahora parpadea").
-- **Qué falla:** no es un defecto de prosa del capítulo, sino una desincronía entre el índice y el texto; puede hacer que una revisión futura busque aquí una siembra que pertenece al cap. 6.
-- **Sugerencia:** actualizar la línea de siembra del cap. 4 en `06` (dejar el parpadeo para el cap. 6) o decidir con el Archivista si se quería sembrar antes. No tocar el capítulo sin esa decisión.
+- **Encabezado:** `# RESONANCIA: El Último Asiento Frente a la Arena` / `## ARCO 1 - EL CIELO ANTES DE ROMPERSE` / `## Capítulo 04 - La Clasificación Invisible` + `---` (1–7). Guion corto, capítulo con dos dígitos; título exacto. ✓
+- **Separadores:** 5 `***` en 71, 111, 177, 287, 383. ✓
+- **Diálogo:** rayas pegadas y atribución en la misma línea; la única réplica partida de la ronda 2 quedó unida (319). Sin diálogo sin raya; la excepción de atribución es 187–189 (hallazgo 4). ✓
+- **Comillas:** solo rectas `"`; 0 tipográficas `“ ”`; 0 puntos suspensivos ASCII (`...`); se conserva "…". ✓
+- **Chat:** `**Ren:** _…_` / `**Aoi:** _…_` (497–527), sin mensajes nuevos. ✓
+- **Foro:** cita de bloque `> **Etiqueta:** _texto_` con etiquetas distintas (`Brasil`, `Corea`, `México`, `Japón`, `Argentina`, `bruno_ds`, `lola_nocturna`, `kenji_88`, `X0R9Q4`). ✓
+- **Sistema:** `**"Tu perfil ha sido actualizado."**` en bloque y negrita (11); mensajes de pantalla del cierre en bloque y negrita sin comillas (551–555), como en el definitivo. ✓
+- **Números:** `1 %` (465), `0,9 %` (553); coma decimal y espacio antes de `%`; horas sin cero inicial (`3:07 a.m.` en 9, 415, 425; `5:40 a.m.` en 69). Sin números nuevos. ✓
+- **Cierre:** `Continuará…` en línea propia, sin negrita (561). ✓
 
 ---
 
-## 10. Notas para `continuity-editor` / Archivista (fuera de mi alcance directo)
+## 9. Hallazgos (máximo 7, ordenados por gravedad)
 
-- **Grabación viral:** resolver el hallazgo 1 y registrar si la descripción final es "ventana, frontal, con inclinación breve" o si se admite el temblor. La ficha 04 no detalla el contenido del video; la 03 sí identifica las dos tomas. Conviene que ambas fichas digan lo mismo.
-- **"Lo sé" / "No lo sé" acumulados:** en el Arco 1 ya aparecen varias formas en los caps. 2, 3, 6 y 9; el cap. 4 suma una en chat (469). El techo de `07` es ≤ 8 en toda la saga 1: no es un problema de este capítulo, pero conviene llevar la cuenta global antes de cerrar el Arco 4.
-- **"Tabla que parpadea":** ver hallazgo 7; es más una corrección de índice que de capítulo.
-- **Pistas de `08` §6:** el 0,9 % en laptop, el 1 % y la sincronización del cap. 4 están sembrados y pagarán en el cap. 43; no hay cambios en canon.
+### 1. [MEDIO] "Ren miró hacia otra parte." (121) parte el par de Aoi y deja el "—dijo—" de 123 sin antecedente claro
+- **Dónde:** escena 3 (recreo), 119–125, con contrapunto en 149.
+- **Cita:** "—No pagaron entrada. Y ni se asomen —dijo Aoi." (119) / "Ren miró hacia otra parte." (121) / "—Cuarenta mil visitas —dijo—. Y subiendo." (123) / "Ren miró la pantalla." (125) / "Ren apartó la vista de la pantalla." (149).
+- **Qué falla:** la réplica de 123 lleva un "—dijo—" sin nombre y el último sujeto explícito es Ren, así que en la primera lectura puede colgársele a él (la información es de Aoi, que es quien muestra el móvil: 113–115, y el "—dijo—" de 123 era suyo en el definitivo, l. 105). Además, 121 y 125 encadenan dos gestos de mirada en dos líneas ("miró hacia otra parte" → "miró la pantalla") y 149 vuelve a repetir el "apartar la vista": tres miradas en la misma escena. Es roce de atribución y de ritmo, no falta del beat: el plan (tramo C) pedía que Ren mirara hacia otro lado.
+- **Sugerencia:** mover "Ren miró hacia otra parte." a **después** de 123 (o acotar 123 con "—dijo Aoi—") y dejar un solo gesto de mirada en la secuencia: suprimir 121 (149 ya cubre el apartar la vista) o cambiarlo por otro gesto contenido (encogerse de hombros, apartar la barbilla). No requiere palabras nuevas.
+
+### 2. [MEDIO] "la habitación estaba a oscuras salvo por la pantalla de la laptop" (387) deja sin objeto el "Apagó la luz." del cierre (535)
+- **Dónde:** escena 6; 387 frente a 481 y 535–537.
+- **Cita:** "…la habitación estaba a oscuras salvo por la pantalla de la laptop, abierta y encendida." (387) / "Ren apagó lentamente la pantalla y dejó la tapa abierta." (481) / "Apagó la luz." (535) / "La habitación quedó completamente a oscuras." (537).
+- **Qué falla:** si la habitación ya estaba a oscuras y la única fuente era la pantalla (387), y esa pantalla se apaga en 481, cuando en 535 "Apagó la luz." no queda ninguna luz que apagar; el remate de 537 ("completamente a oscuras") pierde preparación en vez de ganarla. El plan proponía "a oscuras salvo por la pantalla", pero el cierre con "Apagó la luz." es intocable y estaba pensado para ser el momento en que la habitación se apaga de verdad. Es coherencia visual del cierre, no canon.
+- **Sugerencia:** cambiar 387 para no declarar la habitación a oscuras del todo: sustituir "a oscuras" por "en penumbra" / "a media luz" y dejar la pantalla como fuente principal (p. ej. "la habitación estaba en penumbra, con la pantalla de la laptop abierta y encendida"). No se pierde el beat de la mochila ni el de la cara iluminada, y 535–537 recuperan su función. Aviso para el `continuity-editor`: conviene que lo confirme.
+
+### 3. [MEDIO] Ecos casi literales de los caps. 2 y 6 en dos frases nuevas; 343 duplica además el silencio de la escena
+- **Dónde:** 343 (pausa antes del grifo); 55–57 (casa en silencio); de paso 103 y 339.
+- **Cita:**
+  - 343: "Ren dejó la taza sobre el mantel sin hacer ruido. En la mesa, nadie habló." ≈ **cap. 6, l. 207**: "Takumi dejó la taza sobre la mesa, sin hacer ruido." ("sin hacer ruido" también en **cap. 2, l. 101**: "Cerró la puerta sin hacer ruido.").
+  - 55: "La casa estaba en silencio. Solo crujía la madera cada vez que él se movía." — la primera frase es **literal** del **cap. 2, l. 51** ("La casa estaba en silencio."), y la segunda repite la construcción "Solo + sonido" de **cap. 2, l. 43** ("Solo el zumbido del refrigerador…").
+  - 103: "Ren abrió la boca para decir algo. … volvió a cerrarla." ≈ **cap. 6, l. 37** ("…abrió la boca para corregirle un dato… Después la cerró."). Además "abrió la boca para" ya está en **cap. 5, l. 313**, y el capítulo suma dos "abrió la boca" nuevos (103 y 339).
+  - Dentro de la propia escena 5, "En la mesa, nadie habló." (343) adelanta/duplica lo que sigue haciendo "El silencio cayó sobre la mesa." (373) y "Nadie preguntó nada más." (375).
+- **Qué falla:** no son bloques de diálogo de 3+ líneas (no los marcará `auditar-duplicados.ps1`, que solo detecta bloques repetidos), pero sí son calcos de frase/estructura de los capítulos inmediatamente anterior y siguiente, y el calco de 343 importa porque es la frase memorable de **Takumi** en el cap. 6 y porque la pausa nueva le resta filo al silencio que sigue a la advertencia. El plan proponía los tres beats, no esa redacción exacta; son intocables los remates, no estas frases.
+- **Sugerencia:** conservar los beats cambiando la formulación para no calcar: en 343, dejar la pausa en un gesto sin narrar el silencio y sin "sin hacer ruido" (p. ej. "Ren dejó la taza en el mantel y no volvió a tocarla."); en 55–57, reformular la frase de la casa (p. ej. "Solo se oyó crujir la madera cuando cambió de postura."); en 103, decir "volvió a cerrar la boca" (resuelve a la vez el pronombre: "cerrarla" compite con "la taza" y el "y" lleva una coma de más). No se añade ni una palabra.
+
+### 4. [MENOR] "—¿A ti te aparece? / —Sí." (187–189) va sin marco y puede leerse como intercambio entre Aoi y Ren
+- **Dónde:** escena 4, 185–191.
+- **Cita:** "En otros pupitres también había teléfonos encendidos con la misma tabla. Un murmullo corría entre las filas. / —¿A ti te aparece? / —Sí. / Ren leyó la sigla."
+- **Qué falla:** el plan autorizaba un "murmullo sin atribuir", pero al ir entre una réplica de Aoi (183) y la reacción de Ren (191) dos lectores pueden asignárselo a ellos (Aoi pregunta, Ren responde "Sí"), y entonces el murmullo de la fila pierde su función de hacer concreto el "en todos lados". No rompe canon (Ren también tiene la tabla), pero debilita la intención del beat y deja un intercambio sin acotación en una escena donde todo lo demás va acotado.
+- **Sugerencia:** añadir 3–4 palabras de acotación impersonal para anclarlo a "las filas" (p. ej. "—¿A ti te aparece? —se oyó en la fila de al lado."), a juego con "—¿Es él? —se oyó apenas." (155). Sigue dentro de la banda de 2.150. Si el autor prefiere literalidad al plan, puede dejarse; es la más prescindible de todas.
+
+### 5. [MENOR] El reconocimiento de las 3:07 (425) sobra un paso: "la notificación que marcaba" es impreciso y el "3:07 a.m." con dos puntos subraya de más
+- **Dónde:** escena 6, 425.
+- **Cita:** "Ren volvió a subir hasta el primer mensaje. Leyó la hora. La leyó otra vez, más despacio. Era la misma que marcaba la notificación que lo había despertado esa madrugada: 3:07 a.m. Miró el teléfono, boca abajo y apagado sobre el escritorio. No escribió nada."
+- **Qué falla:** (a) "la notificación" no "marcaba" la hora: la hora la marcaba el reloj de la pantalla; la notificación era el texto "Tu perfil ha sido actualizado." (11). (b) El testimonio de Brasil (415) ya dice "a las 3:07 a.m."; repetirlo aquí con dos puntos convierte un reconocimiento en explicación, cuando lo que hace grande el beat es la pausa ("Leyó la hora. La leyó otra vez, más despacio."). La decisión del autor (reconocer la coincidencia, sin conclusiones) se cumple; el problema es solo de precisión y de economía.
+- **Sugerencia:** podar la frase para dejar la coincidencia limpia y sin conclusiones, p. ej. "Era la misma hora. La de la notificación que lo había despertado." (sin volver a escribir "3:07 a.m."; el lector ya lo tiene en 415 y en 9). Conservar "Miró el teléfono, boca abajo y apagado sobre el escritorio. No escribió nada.".
+
+### 6. [MENOR] 505 glosa el gesto ya mostrado y usa una colocación dudosa ("estiró los hombros")
+- **Dónde:** escena 6, 503–505.
+- **Cita:** "Ren sonrió apenas." (503) / "Se dejó caer contra el respaldo y estiró los hombros. La respuesta le aflojó algo en la cara." (505).
+- **Qué falla:** "Ren sonrió apenas." ya hizo el trabajo; "La respuesta le aflojó algo en la cara." lo explica dos líneas después (contar lo que se acaba de mostrar). "Estiró los hombros" es colocación poco natural (se estiran los brazos o la espalda; los hombros se sueltan o se encogen) y "afloj-" + "hombros" rima además con el cap. 5, l. 279 ("Los hombros se le aflojaron un poco."). El plan pedía una línea de narración breve; una sola frase basta.
+- **Sugerencia:** dejar un solo gesto físico que no repita la sonrisa (p. ej. "Se dejó caer contra el respaldo y soltó los hombros.") y suprimir la glosa; o conservar la glosa y suprimir el gesto. No añadir nada más.
+
+### 7. [MENOR] Repeticiones de fórmula menores en lo añadido ("permanec-", "caliente", "cocina-comedor", "bandeja")
+- **Dónde:** 57 y 227; 89, 101 y 105; 289 y 301; 301 y 331.
+- **Qué falla:** el plan prohibía formas nuevas de `seguir` y lo añadido usa "permanec-": "permaneció negro" (57) y "permanecía allí" (227) se suman a "Ren permaneció inmóvil." (41) y "Takumi permaneció callado." (365) → **4 usos** en el capítulo. "Caliente" queda triple en la escena de la cocina: "leche caliente" (89), "taza caliente" (101, existente) y "arroz caliente" (105). "Cocina-comedor" se repite en dos párrafos seguidos (289 y 301), y "bandeja" en 301 y 331. Ninguno rompe nada; son tics de densidad que se notan más porque el capítulo ya era reiterativo con "taza" (89, 97, 101, 103, 343). "Boca abajo (y apagado)" (47, 57, 425) sí funciona como motivo deliberado del teléfono y **no** conviene tocarlo.
+- **Sugerencia:** cambiar 57 ("quedó" en lugar de "permaneció"), 105 ("un plato de arroz" o simplemente "arroz", que "caliente" ya está en la taza de 101) y 301 ("Miyako ya estaba allí" en lugar de repetir "cocina-comedor"). Todo opcional; sin coste de palabras.
+
+**Menciones de paso (no son hallazgos):**
+- "—Nadie quiere tocar tus cables, cariño —dijo Miyako." (305): Miyako ya usa "cariño" en el cap. 5 (l. 261) y llama "querida" a Aoi, así que el vocativo entra en su registro; no requiere cambio. Solo se anota que es su primer vocativo a Yui en el Arco 1.
+- "Yui abrió la boca para otra broma. Vio la cara de Ren y se le borró la sonrisa." (339): "se le borró la sonrisa" presupone una sonrisa que el texto no ha puesto; y "otra broma" puede leerse como que venía bromeando, aunque su última línea fue un reporte. Nada grave; el beat se entiende.
+- "El foro le iluminaba la cara." (387): "el foro" por "la pantalla" es metonimia algo floja; "el resplandor de la pantalla" o similar es lo que se ve. Además, "iluminaba la cara" rima con "El celular le iluminaba media cara." (13), aunque puede leerse como eco buscado.
+- "Ella miró de reojo las mesas de al lado" (263): "Ella" es redundante tras "Aoi dejó de respirar un instante." (261); se puede suprimir sin coste.
 
 ---
 
-## 11. Recomendaciones priorizadas
+## 10. Recomendaciones priorizadas
 
-1. **Corregir la descripción del video viral (hallazgo 1, MEDIO)** para que se lea como la toma de la ventana y no contradiga el cap. 3 ni la decisión de `08` §8.
-2. **Resolver el estado físico de la laptop en el cierre (hallazgo 2, MEDIO)** para que el reflejo y el encendido final se vean sin contradicción.
-3. **Afinar el bloque de reportes de Yui (hallazgo 3, MENOR)** con una reacción intermedia y un dato concreto.
-4. **Decidir sobre la apertura (hallazgo 4)** y no repetir la fórmula en el cap. 5.
-5. **Variar el eco "cargar las cosas tú solo" (hallazgo 5)** y **unir o acotar las réplicas de Miyako y Aoi (hallazgo 6, MENOR)**.
-6. **Sincronizar `06` sobre "la tabla que parpadea" (hallazgo 7, MENOR)** con el Archivista.
+1. **Antes de cerrar el contenido (ronda corta):**
+   - **Hallazgo 1:** reordenar 121 (o acotar 123) y dejar un solo gesto de mirada en la secuencia. Es el único roce que un lector puede notar en voz alta.
+   - **Hallazgo 2:** sustituir "a oscuras" en 387 por "en penumbra"/"a media luz" para que 535 ("Apagó la luz.") y 537 ("completamente a oscuras") sigan teniendo objeto y golpe.
+   - **Hallazgo 3:** variar la redacción de 343 y 55–57 para no calcar caps. 6 y 2, y quitar el "En la mesa, nadie habló." si se quiere que el silencio fuerte sea solo el de 373–375. Aprovechar para 103 ("volvió a cerrar la boca").
+2. **En la misma pasada (opcional, barato):** podar 425 (hallazgo 5), quitar la glosa de 505 (hallazgo 6), acotar 187–189 si se acepta el hallazgo 4, y los retoques de fórmula del hallazgo 7. Todo suma o resta muy pocas palabras: se partirá de 2.096 y conviene volver a contar para no bajar de 2.050.
+3. **Lo que NO hay que tocar:** los remates de 101–109, 153–157, 225/227, 253–279, 301–307 (salvo retoque mínimo), 339, 353–381, 463–479, 481–531 y 535–561; y los 5 `***`.
+4. **QA final (Orquestador):** pasar `Utilidades/auditar-duplicados.ps1` y `contar-palabras.ps1` sobre el borrador corregido; confirmar que el recuento global de `_Lo sé._` en chat no cambia (aquí se conserva 515) y que los bloques de diálogo repetidos siguen en 0.
+5. **No procede** tocar el definitivo, la ficha 04, `06`, `09` ni `08` en esta revisión; el borrador candidato no sustituye al publicado hasta la aprobación explícita del autor.
 
-**Estado de publicación:** capítulo publicable. Sin bloqueantes; sin problemas graves. Cumple la función de `06`/`09`, 6 objetivos claros de `07` y 1 parcial, respeta lo que no debe revelarse, y su extensión está en rango sin relleno.
+---
+
+### Resumen para el Orquestador
+
+- **Longitud real:** 2.096 palabras (561 líneas), +501 sobre las 1.595 del definitivo; dentro de la banda 2.050–2.150 y del rango normal 2.000–2.500.
+- **Plan/acuerdos:** 6 tramos (A–F) insertados; intocables preservados; 5 `***`; correcciones aplicadas (319, 347); 0 escenas/personajes/hechos/números/horas nuevos; techos de densidad sin cambios (`Como si…` 1; `demasiado + adjetivo` 1; `por primera vez` 0; `…en el pecho` 0; `—Lo sé.`/`—¿Por qué?`/`—No lo sé.` 0 en raya; `seguir` 8 = 0 nuevas).
+- **Función `06`/`09` y objetivos `07`:** cumple; 6 completos + 1 parcial.
+- **Veredicto:** **sin BLOQUEANTES ni GRAVES**; 3 MEDIOS (atribución en el recreo; "a oscuras" vs. "Apagó la luz."; calcos de los caps. 2 y 6) y 4 MENORES (murmullo sin acotar; poda del 3:07; glosa del 505; repeticiones de fórmula). Ninguno exige reescribir escenas ni toca canon.

@@ -97,16 +97,24 @@ versión viral en el cap. 4 es la de la ventana).
 del sistema.
 
 **Resumen:** A las 3:07 a.m., el teléfono de Ren muestra “Tu perfil ha sido
-actualizado”. El video del callejón circula como “El humano que no pelea”; la
-versión viral es la toma de la ventana, estable y de frente. En la tabla I.R.,
-todos tienen clasificación menos él: **AIZAKI, REN — SIN CLASIFICAR**. Yui
-investiga los pulsos lunares y Takumi advierte que no acepten permisos extraños.
-En un foro aparecen testimonios globales de varios países: despertares a las
-3:07 a.m., teléfonos que activan la cámara solos y reflejos anticipados;
-`lola_nocturna` sostiene que “no es una aplicación… es una prueba”. El último
-comentario, de `X0R9Q4`, dice “Si ya pasaste el 1 %, ya es demasiado tarde” y
-desaparece con su cuenta. Esa noche, la laptop muestra **PERFIL REGISTRADO —
-SINCRONIZACIÓN: 0,9 %**.
+actualizado” y la pantalla se enciende sola en blanco un instante; Ren apaga el
+teléfono, lo deja boca abajo y no logra volver a dormir. En la cocina en
+penumbra, Miyako lo cuida sin preguntar y Ren abre la boca para contarle algo,
+pero no cuenta nada. El video del callejón circula como “El humano que no
+pelea”; la versión viral es la toma de la ventana, estable y de frente. En el
+recreo y el pasillo, el murmullo y los curiosos presionan a Ren (Aoi los
+espanta) y en clase la tabla I.R. aparece en varios pupitres: todos tienen
+clasificación menos él, **AIZAKI, REN — SIN CLASIFICAR** (Aoi rechequea la
+fila). Por la tarde, con Miyako y Takumi ya en la cocina-comedor, Yui
+investiga los pulsos lunares y Takumi advierte que no acepten permisos
+extraños. De madrugada, en un foro aparecen testimonios globales de varios
+países: despertares a las 3:07 a.m., teléfonos que activan la cámara solos y
+reflejos anticipados; Ren relee la hora del primer testimonio y advierte que
+coincide con la de su notificación, sin concluir nada; `lola_nocturna`
+sostiene que “no es una aplicación… es una prueba”. El último comentario, de
+`X0R9Q4`, dice “Si ya pasaste el 1 %, ya es demasiado tarde” y desaparece con
+su cuenta. Esa noche, la laptop muestra **PERFIL REGISTRADO — SINCRONIZACIÓN:
+0,9 %**.
 
 **Siembra:** el 1 %, la sincronización y las pistas globales del foro (3:07
 a.m., cámaras activadas, reflejos anticipados).

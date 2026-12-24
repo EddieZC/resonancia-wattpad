@@ -122,12 +122,16 @@ reabrir sin registrar el motivo.
   aprobada el 22/12/2026 y revisión y ampliación aprobadas el 23/12/2026; ver
   ficha 03 y `08` §8: pelea con lectura de patrones, dos grabaciones del video,
   sin adelantar infancia ni accidente; beat del camino, cierre del móvil de Aoi
-  en escena, gesto de Aoi ante la mano de Ren y entrenamiento en el patio); cap. 4: 1.595
-  (revisión aprobada el 22/12/2026; ver ficha 04 y `08` §8: descripción del
-  video viral como toma de la ventana, laptop con pantalla apagada y tapa
-  abierta, hora 3:07 a.m. sin cero inicial, apertura directa, foro con etiquetas
-  distintas y `X0R9Q4`, y «la tabla que parpadea» retirada de la siembra del
-  cap. 4); cap. 5: 1.858
+  en escena, gesto de Aoi ante la mano de Ren y entrenamiento en el patio); cap. 4: 2.074
+  (revisión aprobada el 22/12/2026 y ampliación aprobada el 23/12/2026; ver
+  ficha 04 y `08` §8: descripción del video viral como toma de la ventana,
+  laptop con pantalla apagada y tapa abierta, hora 3:07 a.m. sin cero inicial,
+  apertura directa, foro con etiquetas distintas y `X0R9Q4`, y «la tabla que
+  parpadea» retirada de la siembra del cap. 4; ampliación de 1.595 a 2.074
+  palabras: madrugada tras la pantalla blanca, beat del casi-decírselo a
+  Miyako, presión en el recreo y el pasillo, la tabla en otros pupitres,
+  Miyako y Takumi ya en escena en la tarde, reconocimiento de las 3:07 en el
+  foro sin conclusiones, réplica de Yui unida y «—¿Papá? —dijo Yui.»); cap. 5: 1.858
   (revisión completa aprobada el 22/12/2026; ver ficha 05 y `08` §8: Aoi no
   nombra la confesión en voz alta y dice «mi gran discurso»; luz geométrica del
   jueves con «—Cierra la ventana.» de Takumi; tarde del viernes dramatizada y
@@ -221,10 +225,10 @@ reabrir sin registrar el motivo.
   Lyra queda presentada como observadora. Revisión final del Arco 3: corregidos
   el "sin hablar" del cap. 23, el 91 % del 22, la conversación duplicada del
   21, el typo "species" del 19 y la transición Mika/Aoi del 20.
-- **Escritos con prosa real:** Arco 1 (9 capítulos, 1–9: 18.305 palabras), Arco 2 (7 capítulos,
+- **Escritos con prosa real:** Arco 1 (9 capítulos, 1–9: 18.784 palabras), Arco 2 (7 capítulos,
   10–16: 10.074 palabras), Arco 3 (8 capítulos, 17–24) y Arco 4 (8 capítulos, 25–32: 1.962,
   1.990, 1.962, 1.898, 2.115, 1.958, 2.353 y 2.668 palabras). Total de los
-  arcos 1–4: 57.771 palabras. Los arcos 5–10
+  arcos 1–4: 58.250 palabras. Los arcos 5–10
   tienen prompts listos, pendientes de prosa: Arco 5 (33–40), Arco 6 (41–48),
   Arco 7 (49–56), Arco 8 (57–65), Arco 9 (66–81) y Arco 10 (82–88), cada uno
   en su carpeta `_prompts/`. La estructura completa queda en **88 capítulos**.

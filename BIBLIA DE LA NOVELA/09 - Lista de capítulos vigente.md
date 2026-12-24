@@ -12,14 +12,14 @@ en `06 - Índice de capítulos.md`.
 | 1 | El Chico del Último Asiento | 2.204 | Presenta a Ren, Aoi, la familia y la primera anomalía. |
 | 2 | La Idiota de la Casa de al Lado | 2.194 | Foco en Aoi; la abuela, Mika y los satélites. |
 | 3 | El Chico que Nunca Terminaba las Peleas | 2.189 | La filosofía de Ren y la enseñanza de Takumi. |
-| 4 | La Clasificación Invisible | 1.595 | Tabla I.R., video viral y “SIN CLASIFICAR”. |
+| 4 | La Clasificación Invisible | 2.074 | Tabla I.R., video viral y “SIN CLASIFICAR”. |
 | 5 | Lo Que Nunca Pudimos Decir | 1.858 | La mudanza y la confesión interrumpida. |
 | 6 | Señales Sobre la Luna | 1.438 | Los pulsos lunares y la cuenta regresiva. |
 | 7 | El Día Más Normal del Mundo | 1.728 | Última calma, festival y promesa. |
 | 8 | Algo Se Está Acercando | 1.750 | Crisis global y mudanza congelada. |
 | 9 | El Cielo Se Rompió | 3.349 | Llegan las naves; “EVALUACIÓN APROBADA”. Fin del Arco 1. |
 
-**Total del arco:** 18.305 palabras.
+**Total del arco:** 18.784 palabras.
 
 ## Arco 2 — Los Visitantes del Cielo (10–16)
 
@@ -50,7 +50,7 @@ en `06 - Índice de capítulos.md`.
 
 **Total del arco:** 12.486 palabras.
 
-**Total de los arcos 1-3:** 40.865 palabras.
+**Total de los arcos 1-3:** 41.344 palabras.
 
 ## Arco 4 — El Meteorito de la Luna (25–32)
 
@@ -70,7 +70,7 @@ quedan en `ARCO 4 - EL METEORITO DE LA LUNA/_prompts/ejecutados/`.
 
 **Total del arco:** 16.906 palabras.
 
-**Total de los arcos 1-4:** 57.771 palabras.
+**Total de los arcos 1-4:** 58.250 palabras.
 
 ## Arco 5 — El Último Asiento (33–40)
 

@@ -364,7 +364,10 @@ La tabla I.R.; el registro preliminar 0,9 % aparece en la laptop de Ren sin que
 la ventana (estable y de frente). Pistas globales del foro: despertares a las
 3:07 a.m., teléfonos que activan la cámara sin que nadie los toque y reflejos
 anticipados (reaccionar antes de ver caer un vaso); “no es una aplicación… es
-una prueba”.
+una prueba”. En la ampliación del 23/12/2026, Ren relee la hora del primer
+testimonio y advierte que coincide con la de su notificación; no concluye ni
+escribe nada (la conexión con las 3:47 a.m. del cap. 2 sigue pendiente de
+decisión del autor).
 Resolver: Arco 6, capítulo 43 (100 %).
 
 Capítulo 5
@@ -1127,6 +1130,44 @@ como intuición sin pista nueva).
    restaurado, "Perdieron una partida clasificatoria, Ren. No una guerra.",
    "Al pasar Ren junto al muro, Aoi ya no estaba." y "recortaba la silueta de
    Ren sobre las baldosas."
+
+### Ampliación del capítulo 4 aprobada por el autor — 23/12/2026
+
+El autor aprobó la ampliación editorial del capítulo 4 (de 1.595 a 2.074
+palabras, dentro del rango normal 2.000–2.500 fijado hoy; QA: 0 bloques
+duplicados, 0 problemas de formato; Arco 1: 18.784 palabras; total de los
+arcos 1–4: 58.250). Plan vinculante y acuerdos en
+`Revision IA/Arco 1 - Cap 04/plan-ampliacion.md` y
+`acuerdos-ampliacion.md`. **Sin cambios de canon, trama, cronología, secretos
+ni personajes:** el texto amplía la versión corregida el 22/12/2026 y los
+intocables quedan intactos (apertura/notificación, lista, fila
+**AIZAKI, REN — SIN CLASIFICAR**, «Aoi no le pidió pruebas», advertencia de
+Takumi y su gesto, bloque del 1 % con `X0R9Q4`, reflejo, chat y no-promesa,
+cierre del 0,9 % en la laptop, `Continuará…`). Decisiones registradas:
+
+1. **Réplica de Yui unida** (hallazgo MENOR de la ronda 2 corregido):
+   «—Trece… y criterio superior.» en una sola línea y acotación
+   «—¿Papá? —dijo Yui.».
+2. **Beat del casi-decírselo a Miyako** en la cocina (Ren abre la boca y no
+   cuenta nada; Miyako no insiste y lo cuida; Miyako no se entera de la
+   notificación ni de la tabla).
+3. **Reconocimiento de las 3:07 en el foro:** Ren relee la hora del primer
+   testimonio (Brasil) y advierte que coincide con la de la notificación que
+   lo despertó; no concluye, no comenta, no escribe nada. No se menciona
+   3:47 a.m. ni el cap. 2; la conexión con el cap. 2 sigue pendiente de
+   decisión del autor (ver §6, capítulo 2).
+4. **Puesta en escena de la tarde:** Miyako y Takumi ya estaban en la
+   cocina-comedor (Takumi en el fregadero, callado, sin réplicas nuevas).
+
+Otros añadidos aprobados: teléfono boca abajo/apagado y noche en vela
+(rendirse a las 5:40 a.m.); recreo con curiosos y Aoi espantándolos con humor,
+murmullo y móvil a medio levantar en el pasillo (Ren no apura el paso, Aoi se
+arrima); la tabla I.R. en otros pupitres con murmullo anónimo y Aoi
+rechequeando la fila de Ren; micro-intercambio Yui/Miyako por los cables; Yui
+contiene la broma tras el reporte dos; entrada a la habitación (mochila,
+laptop encendida, luz en la cara); Ren reconoce su video en el hilo antes del
+comentario; gesto tras el mensaje de Aoi (sin mensajes nuevos en el chat).
+Sin escenas ni personajes nuevos.
 
 ### Cerradas en revisiones anteriores
 
