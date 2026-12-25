@@ -1378,6 +1378,23 @@ Ninguno de los cambios introduce canon nuevo salvo las dos correcciones de
 coherencia aprobadas del cap. 12 ("anillos" y "repisa"). Sincronizados:
 fichas 10, 12–16, `05`, `06` y `09`.
 
+### Pulido del capítulo 10 aprobado por el autor — 25/12/2026
+
+El autor aprobó el pulido del **cap. 10** (Modo B; 2.059 → **2.047** palabras,
+−12 netas): 7 ajustes de línea (L115, 237, 251, 307, 313, 381 y 415) con
+aclaraciones de sujeto y gesto ("En la pantalla del móvil", "Miyako le apretó
+la mano a Yui", "En la sala, nadie lo repitió", "En casa, el silencio era
+raro." / "Se sentó a su lado.", "Leyó la frase en voz alta"; en L415 se quitó
+"Aoi se arrimó un poco más a Ren" y "los tejados" pasó a "las casas"). Sin
+cambios de canon, trama, cronología, conocimiento de personajes ni secretos;
+sin personajes ni hechos nuevos. Techos en regla (`Como si…` 2; `demasiado +
+adjetivo` 0; `por primera vez` 0; `…en el pecho` 0; fórmulas 0). QA: exit 0
+(0 bloques duplicados, 0 problemas de formato). Arco 2: 15.525 → **15.513**;
+total de los arcos 1–3: 48.426 → **48.414**; total de los arcos 1–4 (novela):
+65.332 → **65.320**. Notas de la ronda:
+`Revision IA/Arco 2 - Cap 10/Revision 25-12/` (desarrollo, continuidad y
+continuidad-pulido). Sincronizados: ficha 10, `06` y `09`.
+
 ### Cerradas en revisiones anteriores
 
 - Ryo Tanaka sobrevive a la guerra, gravemente herido y con la mano izquierda perdida.

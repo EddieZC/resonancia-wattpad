@@ -1,11 +1,22 @@
 # CAPÍTULO 10 — El Día Que el Mundo Se Detuvo
 
-**Arco:** 2 · **Momento:** Día 10-11 (miércoles-jueves) · **POV:** Ren · **Extensión:** 2.059 palabras
+**Arco:** 2 · **Momento:** Día 10-11 (miércoles-jueves) · **POV:** Ren · **Extensión:** 2.047 palabras
 
 > **Ampliación aprobada por el autor — 24/12/2026** (2.059 palabras; QA: 0
 > bloques duplicados, 0 problemas de formato; Arco 2: 15.525). Techos
 > corregidos y puesta en escena dentro de las escenas existentes, sin canon
 > nuevo. Ver `08` §8.
+>
+> **Pulido aprobado por el autor — 25/12/2026** (2.047 palabras; QA: 0
+> bloques duplicados, 0 problemas de formato; Arco 2: 15.513). 7 ajustes de
+> línea (L115, 237, 251, 307, 313, 381 y 415: aclaraciones de sujeto y
+> gesto —«En la pantalla del móvil», «Miyako le apretó la mano a Yui», «En la
+> sala, nadie lo repitió», «En casa, el silencio era raro. / Se sentó a su
+> lado.», «Leyó la frase en voz alta»— y en L415 se quitó «Aoi se arrimó un
+> poco más a Ren» y «los tejados» pasó a «las casas»). Sin cambios de canon,
+> trama, cronología, conocimiento de personajes ni secretos; sin personajes
+> ni hechos nuevos. Techos en regla. Ver `08` §8 y
+> `Revision IA/Arco 2 - Cap 10/Revision 25-12/`.
 
 ## Función
 

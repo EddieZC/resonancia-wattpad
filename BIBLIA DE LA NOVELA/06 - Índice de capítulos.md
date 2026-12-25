@@ -289,7 +289,7 @@ compatibilidad.
 
 **Función:** mostrar la reacción mundial y la espera antes del primer mensaje.
 Versión revisada y ampliada aprobada por el autor (23/12/2026; ampliación del
-24/12/2026; 2.059 palabras).
+24/12/2026) y pulido aprobado el 25/12/2026 (2.047 palabras).
 
 **Resumen:** Las naves no atacan; la quietud es peor. La familia se refugia y
 Aoi no puede comunicarse con su madre. A las cinco del miércoles, un pulso azul

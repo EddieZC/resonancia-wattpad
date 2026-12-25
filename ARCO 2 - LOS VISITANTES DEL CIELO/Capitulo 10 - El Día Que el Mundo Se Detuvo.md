@@ -112,7 +112,7 @@ Aoi apretó los dedos alrededor del teléfono.
 
 —Gracias.
 
-Aoi no guardó el teléfono, con la vista fija en la pantalla.
+Aoi no guardó el teléfono, con la vista fija en la pantalla del móvil.
 
 Miyako sirvió el té que nadie bebió.
 
@@ -234,7 +234,7 @@ Yui soltó una risa seca.
 
 —Ah, claro. Mucho mejor.
 
-Miyako le apretó la mano.
+Miyako le apretó la mano a Yui.
 
 La transmisión siguió.
 
@@ -248,7 +248,7 @@ Como el título de una competencia.
 
 Como una sentencia.
 
-En la sala, nadie repitió la palabra.
+En la sala, nadie lo repitió.
 
 Aoi se inclinó hacia él.
 
@@ -304,13 +304,13 @@ En el barrio, la gente empezó a salir de sus casas sin rumbo.
 
 Horas después, el barrio seguía en la calle, sin saber si correr, rezar o grabar.
 
-En casa, el silencio era raro, espeso de pensamientos.
+En casa, el silencio era raro.
 
 Aoi estaba sentada en el escalón de la entrada, abrazando sus rodillas.
 
 Ren salió con dos botellas de agua y le ofreció una.
 
-Se sentó a su lado, sin decir palabra.
+Se sentó a su lado.
 
 —Servicio de crisis.
 
@@ -378,7 +378,7 @@ Esa noche, una segunda línea apareció en todas las pantallas.
 
 La televisión iluminaba la sala; era la única luz encendida. Yui caminó despacio hacia el televisor.
 
-Yui leyó la frase en voz alta.
+Leyó la frase en voz alta.
 
 —¿Arena?
 
@@ -412,7 +412,7 @@ Yui se pegó al costado de Miyako.
 
 En la calle no se oyó una sola voz. Arriba, la grieta seguía creciendo sobre los tejados.
 
-Aoi se arrimó un poco más a Ren. Primero salió un borde por la grieta; después, una curva que cubrió la mitad del cielo. El borde se hizo más ancho, y debajo, los tejados parecían de juguete.
+Primero salió un borde por la grieta; después, una curva que cubrió la mitad del cielo. El borde se hizo más ancho, y debajo, las casas parecían de juguete.
 
 No una nave.
 
