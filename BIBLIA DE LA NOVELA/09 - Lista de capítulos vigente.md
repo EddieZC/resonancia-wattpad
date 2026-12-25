@@ -25,15 +25,15 @@ en `06 - Índice de capítulos.md`.
 
 | # | Título | Palabras | Función |
 |---|---|---:|---|
-| 10 | El Día Que el Mundo Se Detuvo | 1.617 | La espera y el anuncio del Protocolo de Arena. |
+| 10 | El Día Que el Mundo Se Detuvo | 2.059 | La espera y el anuncio del Protocolo de Arena. |
 | 11 | La Clasificación del Planeta Tierra | 2.059 | La Tierra como civilización emergente; "PENDIENTE" y traslado. |
-| 12 | Error de Selección | 1.304 | Ren en proximidad nivel 2; Mika seleccionada. |
-| 13 | El Primer Combatiente Humano | 1.391 | Daichi pierde por no saber detenerse. |
-| 14 | No Todo Es Pelear | 1.269 | Haru gana; el patrón de Ren al 87 %. |
-| 15 | Aoi También Fue Seleccionada | 1.136 | La prueba de lectura emocional de Aoi. |
-| 16 | La Derrota que Duele de Verdad | 1.298 | Mateo cae por amor; “COMPATIBILIDAD”. |
+| 12 | Error de Selección | 2.085 | Ren en proximidad nivel 2; Mika seleccionada. |
+| 13 | El Primer Combatiente Humano | 2.056 | Daichi pierde por no saber detenerse. |
+| 14 | No Todo Es Pelear | 2.074 | Haru gana; el patrón de Ren al 87 %. |
+| 15 | Aoi También Fue Seleccionada | 2.056 | La prueba de lectura emocional de Aoi. |
+| 16 | La Derrota que Duele de Verdad | 3.136 | Mateo cae por amor; “COMPATIBILIDAD”. |
 
-**Total del arco:** 10.074 palabras.
+**Total del arco:** 15.525 palabras.
 
 ## Arco 3 — La Chica del Fondo de la Arena (17–24)
 
@@ -50,7 +50,7 @@ en `06 - Índice de capítulos.md`.
 
 **Total del arco:** 12.486 palabras.
 
-**Total de los arcos 1-3:** 42.975 palabras.
+**Total de los arcos 1-3:** 48.426 palabras.
 
 ## Arco 4 — El Meteorito de la Luna (25–32)
 
@@ -70,7 +70,7 @@ quedan en `ARCO 4 - EL METEORITO DE LA LUNA/_prompts/ejecutados/`.
 
 **Total del arco:** 16.906 palabras.
 
-**Total de los arcos 1-4:** 59.881 palabras.
+**Total de los arcos 1-4:** 65.332 palabras.
 
 ## Arco 5 — El Último Asiento (33–40)
 

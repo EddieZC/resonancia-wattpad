@@ -1,6 +1,10 @@
 # CAPÍTULO 14 — No Todo Es Pelear
 
-**Arco:** 2 · **Momento:** Arena Día 3 (lunes) · **POV:** Ren · **Extensión:** 1.269 palabras
+**Arco:** 2 · **Momento:** Arena Día 3 (lunes) · **POV:** Ren · **Extensión:** 2.074 palabras
+
+> **Ampliación aprobada por el autor — 24/12/2026** (2.074 palabras; QA: 0
+> bloques duplicados, 0 problemas de formato; Arco 2: 15.525). Techos
+> corregidos y puesta en escena, sin canon nuevo. Ver `08` §8.
 
 ## Función
 
@@ -8,7 +12,7 @@ ampliar la evaluación a estrategia, empatía y creatividad. Presentar a Haru Se
 
 ## Resumen
 
-La Arena anuncia que la fuerza física es una variable menor. En una simulación táctica, Haru Senda pregunta por el tutorial, juega mal la primera oleada, reordena todo en la segunda y gana la quinta con una trampa. La humanidad celebra. Una pantalla frente a Ren muestra que su patrón de predicción coincidió en un **87 %** con el de Haru. El sistema lo marca como candidato para evaluación cognitiva.
+La Arena anuncia que la fuerza física es una variable menor. En la primera prueba, de estrategia, un grupo de cinco cae en la trampa de la calle principal y los drones lo cercan en veinte segundos; la pantalla marca **"PREDICCIÓN CORRECTA."** para Ren. En la segunda, emocional, una mujer intenta salvar a la vez al compañero virtual y al objetivo de misión y falla: **"DECISIÓN: EMPÁTICA. EFICIENCIA: BAJA."**. En la tercera, un estudiante, un ingeniero y un militar fracasan ante la interfaz cambiante y el sistema anuncia "baja coordinación inicial"; Yui protesta porque "están eligiendo mal a los jugadores". Mika reparte barra de cereal con Ren y el sistema marca a Ren como **"CANDIDATO PARA EVALUACIÓN COGNITIVA: EN OBSERVACIÓN."** En la simulación táctica, Haru Senda pregunta por el tutorial (le conceden treinta segundos), juega mal la primera oleada, reordena todo en la segunda y gana la quinta atrayendo a los enemigos a la base apagada. La humanidad celebra. Una pantalla frente a Ren muestra **"COMPARACIÓN COGNITIVA DISPONIBLE."**: su patrón de predicción coincidió en un **87 %** con el de Haru; desde casa, Yui grita "¡Mi hermano sí sirve para algo!".
 
 ## Personajes que aparecen
 
@@ -22,9 +26,8 @@ La Arena anuncia que la fuerza física es una variable menor. En una simulación
 
 ## Secretos que siguen ocultos
 
-- Que la fuerza es una variable menor
-- Que el patrón de Ren coincide en un 87 % con el de Haru
-- Que Ren es candidato a evaluación cognitiva
+- Qué hará la Arena con el candidato a evaluación cognitiva (la pantalla "EN OBSERVACIÓN" espera una respuesta que Ren no da)
+- Por qué la victoria de Haru "lo acercaba más al centro" (lo piensa Ren y no lo explica)
 
 ## Preguntas abiertas
 
@@ -33,7 +36,8 @@ La Arena anuncia que la fuerza física es una variable menor. En una simulación
 
 ## Pistas sembradas
 
-Haru como aliado y el patrón de Ren.
+- Haru como aliado y el patrón de Ren (87 %): enlaza con el 91 % del cap. 22 (Resolver: Arco 3, cap. 22).
+- **"CANDIDATO PARA EVALUACIÓN COGNITIVA: EN OBSERVACIÓN."**: continúa la línea de registros de la Arena sobre Ren, sin fecha de pago fijada.
 
 ## Estado del mundo
 

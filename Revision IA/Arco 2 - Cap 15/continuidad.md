@@ -1,0 +1,35 @@
+# Continuidad — Capítulo 15: Aoi También Fue Seleccionada
+
+**Revisado:** `Revision IA/Arco 2 - Cap 15/borrador.md` (verificación final tras line-editing; 509 líneas; 2.056 palabras según conteo del Orquestador; amplía el publicado de 1.136)
+**Publicado de contraste (solo lectura):** `ARCO 2 - LOS VISITANTES DEL CIELO/Capitulo 15 - Aoi También Fue Seleccionada.md`
+**Fuentes consultadas:** `BIBLIA DE LA NOVELA/04` (§EL PLANO DE LA ARENA; §PROTOCOLO DEL SISTEMA — nota del 23/12/2026), `06` (entrada 15), `08` (§6 caps. 2, 4 y 15; §8 resoluciones del 23/12/2026; §9.3), `09` (fila 15), `Registro de Continuidad/15`, `Revision IA/Arco 2 - Cap 15/plan.md`, `desarrollo.md` y la ronda previa de `continuidad.md`, `Revision IA/Lote 2 - Arco 2 (caps 10, 12-16)/acuerdos-lote-2.md`; capítulos definitivos 2, 4, 11, 15 y 16. Sin shell: `contar-palabras.ps1` y `auditar-duplicados.ps1` no se han ejecutado; la comprobación es manual.
+
+## Veredicto
+
+- **Sin contradicciones.** 0 BLOQUEANTES, 0 GRAVES, 0 MEDIOS y 0 MENORES.
+- Los 3 MENORES de la ronda previa están resueltos; las ediciones del line-editor no introducen contradicciones, cambios de hechos, conocimiento ni ambigüedades nuevas; **el pago del sondeo permanece intacto**; los intocables están literales; techos, formato y POV correctos; longitud en banda (2.056; banda 2.050–2.150; rango 2.000–2.500).
+
+## Rondas previas (MENORES resueltos)
+
+- **1 y 2 (precisión «nota»/«señal» y atribución a Aoi) → l. 227:** «Sin que Aoi lo supiera, era la misma señal que había despertado a Ren a las 3:07 a.m.» Usa «señal» (redacción canónica del 23/12/2026: `08` §6 cap. 2 y §8.1; `04` §PROTOCOLO, nota) y hace explícita la voz del narrador; no atribuye a Aoi el dato del cap. 4.
+- **3 (llegada duplicada y «porche») → l. 439:** «La luz los soltó. El mundo de siempre volvió de golpe.»; se conservan l. 435–437 (publicado) y desaparecen la segunda caída y «porche» (`04` §Barrio y casas del Arco 1; cap. 16 l. 319).
+- **Observaciones de la ronda previa aplicadas:** teléfono ya en la mano (l. 143), «pie adelantado» en lugar de la mano alzada (l. 203), sin «El silencio se alargó», «de siempre»/«en el aire»/«continuaba» reducidos a una/cero, «apretó» solo en las tres líneas publicadas (l. 123, 313, 461), Yui sin doble entrada (l. 479–483), cierre sin duplicar «Era el hospital.» (l. 501), «se detuvo en seco» → «Aoi contuvo el aliento.» (l. 219), «La palabra recién leída…» → «Tenía la palabra recién leída…» (l. 69).
+
+## Hallazgos
+
+Ninguno.
+
+## Verificaciones (limpio)
+
+- **Pago del sondeo (intacto):** l. 217 bloque `**"SONDEO DE EVALUACIÓN: COMPLETADO."**` tras PROXIMIDAD/ESPECIALIDAD (l. 215); l. 219 reconocimiento «La misma nota de las 3:47 a.m., sin ruido, sin luz, sin pesadilla: el eco de una campana que nadie tocó.» (grafía `3:47 a.m.`, cap. 2 l. 9–31; acuerdo del lote, cap. 15 punto 1); l. 221–225 Aoi no lo cuenta y nadie más lo percibe; l. 227 enlace del narrador con `3:07 a.m.` (grafía del cap. 4 l. 9). No se explica autoría, mecanismo, medición, por qué Aoi ni la diferencia de minutos; sin «sincronización», porcentajes ni términos prohibidos; sin mención en diálogo; ni Aoi ni Ren lo comentan.
+- **Intocables del plan, literales:** `**"SELECCIONADA."**` (l. 61); `**"CATEGORÍA: RESONANCIA EMOCIONAL / ANÁLISIS SOCIAL."**` (l. 93); figura que no hace ruido / sonríe cuando nadie la mira (l. 331–337); «Le mostraron una simulación de Ren alejándose sin despedirse.» (l. 351); «—Mentira —dijo.» (l. 405) y réplica de Aoi (l. 411); `**"CORRECTO. LECTURA PROFUNDA DETECTADA."**` (l. 417); «—No me dejes solo aquí —dijo Ren de pronto.» (l. 453); «—Mírame cuando llegue.» (l. 195); «Era el hospital.» (l. 499); cierre «Aoi miró la pantalla un segundo. / Luego miró a Ren. / Y no lo recogió.» (l. 503–507) y `Continuará…` (l. 509, línea propia y sin negrita). También intactos «No es el que grita.», «No. Conozco a alguien que sí.», «Te conoce demasiado.» / «—Sí —dijo Ren.» / «No sonó como queja.» y el núcleo de Yui «¿Ha pasado algo?» / «Nada» / «Mientes los dos.».
+- **Ediciones del line-editor:** no cambian hechos, cronología, conocimiento ni atribución. Revisadas en particular l. 71, 97, 99, 121, 143, 203, 219, 227, 267, 269, 439, 481–483 y 501: todas compatibles con canon y con el publicado. 0 réplicas nuevas; todo el diálogo es el publicado; ninguna escena, personaje, hora, cifra o lugar nuevos.
+- **Techos y formato:** `Como si…` 1 (l. 491, preexistente); `demasiado + adjetivo` 0 (l. 425 es adverbio: «—Te conoce demasiado.»); `por primera vez` 0 (l. 363 «la primera vez» no es el patrón); `…en el pecho` 0 (l. 359 «Pero el pecho le dolió igual.» es literal publicado); `—Lo sé.` / `—¿Por qué?` / `—No lo sé.` 0; familia `seguir` solo las 2 formas publicadas (l. 83, 141), 0 nuevas; **6 `***`** (l. 77, 153, 205, 287, 347, 433), 7 escenas, ningún `---` en el cuerpo; 0 comillas tipográficas; 8 bloques de sistema sueltos, en negrita y con comillas rectas (l. 61, 93, 131, 215, 217, 339, 371, 417), el único nuevo es el de l. 217; sin chat ni `%`; encabezado y título coinciden con `06` (entrada 15), `09` (fila 15) y el publicado; `---` solo en l. 7.
+- **Cronología, lugares y plano:** Arena Día 4 = martes = Día absoluto 16 (`08` §9.3; ficha 15); horas solo las publicadas `7:42 p.m.`, `08:00`, `8:00`, `3:47 a.m.` y `3:07 a.m.`; zona lateral azul = anillo 4; «anillos» para las gradas (l. 233); «NIVEL 4» solo en la pantalla (l. 215); 0 «piso»; llamada al hospital sin tono (cap. 11 l. 91: «Ni siquiera da tono.»); la noche enlaza con el miércoles del cap. 16.
+- **Personajes, objetos y conocimiento:** edades sin cambios (Aoi y Ren 18; Mika 17–18; Yui 13); Aoi guarda el **llavero del gato** (l. 149–151; canon anterior al intercambio del cap. 31: Aoi/gato) y no lo muestra en la Arena; madre y abuela en el hospital sin nombres nuevos (ni Chinatsu ni Sumire); tablet de Yui intacta y apagada; 0 personajes con nombre nuevos; sin Lyra, Haru, Daichi, Mateo, Ryo, Casa Veyra, símbolo, Vacío, Observadores, «sujeto R», «heredero», Fase 02/Compatibilidad, Luna, Proyecto Luna ni porcentajes; POV omnisciente con foco compartido Aoi/Ren, sin pensamientos de Mika, Miyako, Takumi ni Yui en lo añadido (l. 99 es la reescritura aprobada B2); Aoi frontal y no sumisa; Ren reservado y sin arengas.
+- **Longitud:** 2.056 palabras (conteo declarado por el Orquestador); dentro de la banda del lote 2.050–2.150 y del rango vigente 2.000–2.500 (`07` §LONGITUD; `08` §8, decisión del 23/12/2026). No se ha ejecutado `contar-palabras.ps1` por falta de shell; se recomienda confirmación de QA.
+
+## Observaciones (no de continuidad)
+
+- l. 501: «La luz brilló en la oscuridad y se reflejaba en los dedos de Aoi. Ren lo vio.» alterna pretérito e imperfecto y «lo» remite a la luz/lo visto; es prosa (a criterio del line-editor), no afecta a hechos, conocimiento ni canon.
+- Documental (no del borrador): `09` (fila 15) y la ficha 15 mantienen 1.136 palabras y POV «Ren» (el real es foco compartido Aoi/Ren; el plan lo permite). Tras la aprobación del autor, el Archivista actualizará `09`, la ficha y `08` §6/§8 (sondeo pagado en el cap. 15). No se toca aquí.

@@ -348,7 +348,9 @@ pronunció su nombre y, cuando la abuela dice su nombre, lo siente como "la
 misma nota de las 3:47 a.m. Solo que esta vez alguien decía su nombre desde
 mucho más cerca". Es la misma señal que las 3:07 a.m. del cap. 4: el sondeo
 de evaluación de la Arena (decisión del autor, 23/12/2026).
-Resolver: el cap. 15 ("Aoi También Fue Seleccionada").
+Pagado en el cap. 15 ("Aoi También Fue Seleccionada"): el bloque
+**"SONDEO DE EVALUACIÓN: COMPLETADO."** aparece bajo la especialidad de Aoi y
+ella reconoce la nota (sin decirlo; nadie más lo percibe).
 Tres satélites dejan de transmitir en la misma zona del cielo: sobre la Luna
 (cap. 2). Dejan de transmitir por la naturaleza de la Luna (decisión del
 autor, 23/12/2026).
@@ -369,7 +371,8 @@ anticipados (reaccionar antes de ver caer un vaso); “no es una aplicación… 
 una prueba”. En la ampliación del 23/12/2026, Ren relee la hora del primer
 testimonio y advierte que coincide con la de su notificación; no concluye ni
 escribe nada (la conexión con las 3:47 a.m. del cap. 2 quedó resuelta el
-23/12/2026: es la misma señal, el sondeo de evaluación de la Arena).
+23/12/2026: es la misma señal, el sondeo de evaluación de la Arena; se pagó
+en el cap. 15).
 Resolver: Arco 6, capítulo 43 (100 %).
 
 Capítulo 5
@@ -445,6 +448,12 @@ aviso de Takumi ("Si construyen gradas, esperan público"). Resolver: pendiente.
 El chat de Mika ("Y dile a Ren que cuide de ti.") prepara su selección.
 Resolver: cap. 12.
 
+Capítulo 12
+**"ANOMALÍA REGISTRADA."** y, tras el patrón de análisis, **"CONFIRMADO:
+ANÁLISIS PASIVO."** (ampliación del 24/12/2026): continúa la línea de
+registros de la Arena sobre Ren (LECTURA TÁCTICA REGISTRADA, cap. 13; el 87 %,
+cap. 14). Sin fecha de pago fijada; encaja con la evaluación cognitiva.
+
 Capítulo 9
 El glitch digital del Día 10 antes de las naves ya está escrito y pagado
 (decisión del 15/12/2026): a las 6:02 a.m. del miércoles, monitores,
@@ -485,6 +494,13 @@ Resolver: Arco 3, capítulo 22.
 Capítulo 15
 Aoi es seleccionada; guarda el llavero de gato.
 Resolver: Arco 4, capítulo 31.
+El sondeo de evaluación se paga en página (ampliación del 24/12/2026): el
+bloque **"SONDEO DE EVALUACIÓN: COMPLETADO."** aparece bajo "PROXIMIDAD: NIVEL
+4. ESPECIALIDAD: LECTURA EMOCIONAL."; Aoi reconoce "la misma nota de las
+3:47 a.m." y no lo dice (nadie más lo percibe); el narrador enlaza la señal
+con las 3:07 a.m. de Ren. Quedan como misterio la autoría, el mecanismo, por
+qué a ella y la diferencia de minutos. La llamada del hospital que Aoi no
+recoge queda abierta (eco en el escalón del cap. 16).
 
 Capítulo 19
 La lectura bloqueada; “alguien te escondió”.
@@ -1190,8 +1206,9 @@ final: 2.076 palabras (Arco 1: 18.786; total de los arcos 1–4: 58.252; QA:
 1. **Conexión 3:07 a.m. ↔ 3:47 a.m.** Las 3:07 a.m. del cap. 4 (la hora que
    despierta a Ren y la de los testimonios del foro) y las 3:47 a.m. del
    cap. 2 (el eco que despierta a Aoi) son **la misma señal**: el **sondeo de
-   evaluación de la Arena**. Se paga en el cap. 15 ("Aoi También Fue
-   Seleccionada"). Resuelto en §6 (caps. 2 y 4) y anotado en `04`.
+   evaluación de la Arena**. Se pagó en el cap. 15 ("Aoi También Fue
+   Seleccionada"; ampliación del 24/12/2026). Resuelto en §6 (caps. 2 y 4) y
+   anotado en `04`.
 2. **Tres satélites del cap. 2.** Dejan de transmitir **por la naturaleza de
    la Luna**. Se aclara en el cap. 26 del Arco 4 ("El Meteorito Fantasma").
 3. **Política de techos de densidad.** No hay pasada global retroactiva: los
@@ -1289,6 +1306,77 @@ de la ronda sin hallazgos.
 Ninguno de los cuatro capítulos cambia canon ni conocimiento de personajes;
 `desarrollo.md`/`continuidad.md` lo confirman. Sincronizados: fichas 05–08,
 `05`, `06` y `09`.
+
+### Ampliación de los capítulos 10 y 12–16 aprobada por el autor — 24/12/2026 (Lote 2)
+
+El autor aprobó la ampliación editorial del **Lote 2 (Arco 2: caps. 10 y
+12–16**; el 11 ya tenía 2.059 y queda fuera), con el mismo criterio del
+Lote 1: sin relleno, sin personajes con nombre nuevos ni hechos, cifras, horas
+o lugares nuevos, intocables preservados y techos de `07` corregidos
+capítulo por capítulo. Planes y notas de la ronda:
+`Revision IA/Lote 2 - Arco 2 (caps 10, 12-16)/nota-coordinacion.md` y
+`acuerdos-lote-2.md`; por capítulo, `Revision IA/Arco 2 - Cap NN/plan.md`,
+`borrador.md`, `desarrollo.md` y `continuidad.md`.
+
+| Cap | Título | Palabras (antes → ahora) |
+|---|---|---|
+| 10 | El Día Que el Mundo Se Detuvo | 1.617 → **2.059** |
+| 12 | Error de Selección | 1.304 → **2.085** |
+| 13 | El Primer Combatiente Humano | 1.391 → **2.056** |
+| 14 | No Todo Es Pelear | 1.269 → **2.074** |
+| 15 | Aoi También Fue Seleccionada | 1.136 → **2.056** |
+| 16 | La Derrota que Duele de Verdad | 1.298 → **3.136** (final de arco) |
+
+Arco 2: 10.074 → **15.525**; total de los arcos 1–3: 42.975 → **48.426**;
+total de los arcos 1–4 (novela): 59.881 → **65.332**. QA: exit 0 (32
+capítulos), 0 bloques duplicados, 0 problemas de formato. Continuidad final
+de la ronda sin hallazgos.
+
+**Decisiones del autor (todas las recomendadas):**
+
+- **Cap. 10:** techos corregidos ("—No lo sé." → "—Ni idea."; `Como si…` 2
+  intacto); tramo E4 aplicado: la grieta de la estructura no hace ruido y no
+  cae luz sobre las casas.
+- **Cap. 12:** **corrección de coherencia 1 (canon congelado):** "niveles y
+  niveles" → **"anillos y anillos"** (plano de la Arena, `04`); **corrección
+  de coherencia 2:** **"Aoi cruzó por la repisa…"** (no "cruzó la calle";
+  `04` §Barrio; el mismo "cruzó la calle" del cap. 17 se corregirá en el
+  Lote 3). Techos: `demasiado + adjetivo` 4→0; fórmulas de raya 5→1 (se
+  conserva "—No lo sé —dijo Takumi."). Beats aprobados: pronombre de la
+  l. 261 aclarado, frase interrumpida a Takumi y callback del chat de Mika
+  del cap. 11.
+- **Cap. 13:** ajustes de continuidad: "en distintos anillos" (antes
+  "niveles"), "tablet encendida" (antes "apagada") y eliminada la
+  re-presentación de nombres (ya se presentan en el cap. 12; se conserva el
+  gag "—Hola, normal. / —No me llames así."). Techos: `Como si…` 7→2;
+  "—¿Por qué?" → "—¿Por qué no?". Beat opcional A3 aplicado y E4 omitido; sin
+  caídas, levantadas ni puestas de pie nuevas.
+- **Cap. 14:** techos: `Como si…` 4→0; fórmulas de raya 3→0; `por primera
+  vez` 1→0; reescritura de la reacción de grada (eliminado el calco "Media
+  grada se puso de pie" del cap. 13) y restaurada la línea publicada 221.
+- **Cap. 15:** **pago del sondeo de evaluación** (decisión del 23/12/2026)
+  materializado en página: bloque **"SONDEO DE EVALUACIÓN: COMPLETADO."**
+  tras "PROXIMIDAD: NIVEL 4. ESPECIALIDAD: LECTURA EMOCIONAL."; Aoi reconoce
+  "la misma nota de las 3:47 a.m." (no lo dice; nadie más lo percibe) y el
+  narrador enlaza la señal con las 3:07 a.m. de Ren. Solo se explica que
+  hubo un sondeo: autoría, mecanismo, por qué ella y la diferencia de
+  minutos quedan como misterio. Techos: `Como si…` 3→1; `por primera vez`
+  1→0. Foco del capítulo: omnisciente con foco compartido Aoi/Ren (ajustado
+  en la ficha 15).
+- **Cap. 16 (final del Arco 2):** ampliado a 3.136 (rango 3.000–4.000); 7
+  escenas con 6 `***` y la escena nueva **E6 «El silencio»** (panorámica
+  mundial anónima). Correcciones de continuidad: "El del domingo también era
+  grande. También perdió." (Daichi peleó el Arena Día 2, no el 1) y "dijo
+  Mika" (antes "dijo ella" apuntaba a Aoi); beat de la llamada del hospital
+  en el escalón (eco sin resolución); reubicación de las líneas 33–37 de E1 a
+  E2 (sin cambio de texto). Techos: `Como si…` 4→2; `por primera vez` 1→0;
+  fórmulas 2→1 (l. 339 → "—No estoy seguro"; se conserva el "—No lo sé." del
+  cierre); la l. 65 pasó a "Ren lo vio aparecer y sintió el cuerpo tensarse."
+  (pulido de eco, sin cambio de hecho).
+
+Ninguno de los cambios introduce canon nuevo salvo las dos correcciones de
+coherencia aprobadas del cap. 12 ("anillos" y "repisa"). Sincronizados:
+fichas 10, 12–16, `05`, `06` y `09`.
 
 ### Cerradas en revisiones anteriores
 

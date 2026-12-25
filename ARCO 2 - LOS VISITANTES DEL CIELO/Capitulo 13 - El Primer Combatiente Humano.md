@@ -18,7 +18,11 @@ En casa, el desayuno había sido un funeral silencioso. Miyako había hecho panc
 
 Ren tampoco.
 
-La Arena estaba más llena que el día anterior. Miles de humanos ocupaban gradas luminosas en distintos niveles. Otros observaban desde sus casas, escuelas, refugios, hospitales y plazas públicas.
+El olor dulce de los pancakes era lo que quedaba del desayuno.
+
+La Arena estaba más llena que el día anterior. Miles de humanos ocupaban gradas luminosas en distintos anillos. Otros observaban desde sus casas, escuelas, refugios, hospitales y plazas públicas.
+
+En la grada, la gente cuchicheaba sin dejar de mirar el centro todavía vacío. Alguien señaló la plataforma; a su lado, varios se limitaron a asentir. Nadie reía.
 
 Mika volvió a aparecer a su lado.
 
@@ -26,15 +30,7 @@ Mika volvió a aparecer a su lado.
 
 —No me llames así.
 
-—Entonces dime tu nombre.
-
-Ren dudó.
-
-—Ren.
-
-—Mika.
-
-—¿Vas a molestarme todo el día?
+—¿Vas a molestarme todo el día? —dijo Ren.
 
 —Probablemente. Me ayuda a no entrar en pánico.
 
@@ -52,6 +48,8 @@ Mika movía la pierna sin parar. Sonreía, pero sus dedos jugueteaban con el bor
 
 —Técnicamente, sí.
 
+La pierna de Mika ya no se movía tan rápido.
+
 Ren casi sonrió.
 
 ***
@@ -60,7 +58,11 @@ La figura enmascarada apareció en el centro de la plataforma.
 
 —Primera evaluación física. Combatiente humano: Daichi Moriyama.
 
+La frase tardó un segundo en calar en las gradas. Un murmullo recorrió las filas y varias personas se inclinaron hacia adelante. Un asiento crujió detrás de Ren y el chirrido se cortó.
+
 Un hombre de veintiséis años apareció sobre la Arena. Alto, musculoso, uniforme de policía táctica, mirada firme.
+
+En el centro, plantó los pies, mantuvo las manos libres y la espalda recta de quien acostumbra a entrar primero.
 
 Daichi Moriyama no era un héroe de película. La presentación de la Arena lo había resumido en tres líneas: policía táctico, seis años entrando en habitaciones donde nadie quería entrar, una hermana menor y una madre que le pedía que cambiara de trabajo cada vez que lo veía en las noticias.
 
@@ -75,6 +77,8 @@ Su madre no le devolvió el gesto. Estaba demasiado ocupada intentando no llorar
 "Ese tipo se ve fuerte."
 
 "Al fin alguien preparado."
+
+La transmisión volvió a la primera fila. La madre de Daichi no se había movido: ojos clavados en él, labios apretados en una línea fina.
 
 Aoi lo veía desde casa con los brazos cruzados.
 
@@ -92,9 +96,11 @@ Takumi asintió apenas.
 
 Miyako apretó la mano de Yui.
 
-En la Arena, Daichi miró a su alrededor. No sonrió. No saludó. Solo respiró hondo, como si estuviera midiendo el aire.
+Yui mantuvo la boca cerrada; en ella, eso duraba más que cualquier queja. Aoi apretó más los brazos, con la vista fija.
 
-El círculo era una plataforma de luz de treinta metros, a la misma altura que la grada. Debajo no había suelo: solo la ciudad, veinte pisos más abajo, y un ruido de tráfico que no llegaba. Las gradas subían en curva alrededor, tan cerca que Daichi podía ver las caras de la primera fila. Y sobre él, una cúpula de luz tenue: Ren no veía ningún techo, pero el aire se veía distinto, como si alguien hubiera dibujado una esfera de cristal invisible para marcar dónde acababa el permiso.
+En la Arena, Daichi miró a su alrededor. No sonrió. No saludó. Solo respiró hondo, con la calma de quien mide el aire.
+
+El círculo era una plataforma de luz de treinta metros, a la misma altura que la grada. Debajo no había suelo: solo la ciudad, veinte pisos más abajo, y un ruido de tráfico que no llegaba. Las gradas subían en curva alrededor, tan cerca que Daichi podía ver las caras de la primera fila. Y sobre él, una cúpula de luz tenue: Ren no veía ningún techo, pero el aire se veía distinto, contenido por una esfera de cristal invisible que marcaba dónde acababa el permiso.
 
 Ren se inclinó sin querer.
 
@@ -106,9 +112,11 @@ No era monstruoso en tamaño.
 
 Eso lo hacía peor.
 
-Tenía forma humanoide, piel gris azulada, brazos largos y una máscara de combate que dejaba ver cuatro ojos negros. Se movía con calma, como si el suelo ya le perteneciera.
+Tenía forma humanoide, piel gris azulada, brazos largos y una máscara de combate que dejaba ver cuatro ojos negros. Se movía con calma, con la seguridad de quien ya posee el suelo.
 
 —Reglas —dijo la figura enmascarada—: rendición, incapacidad o expulsión del círculo.
+
+Las condiciones se repitieron en voz baja por las gradas. Algunos buscaron en las pantallas qué significaba "incapacidad". Nadie preguntó en voz alta.
 
 Daichi respiró hondo y adoptó guardia.
 
@@ -124,7 +132,7 @@ Mika lo miró.
 
 Daichi lo entendió también. Cambió de guardia, bajó el centro de gravedad y esperó.
 
-El alienígena inclinó la cabeza, como si aprobara el ajuste.
+El alienígena inclinó la cabeza. Aprobaba el ajuste.
 
 Eso fue lo que convenció a Ren de que Daichi iba a perder.
 
@@ -140,6 +148,8 @@ Dos.
 
 Tres.
 
+Las tres esquivas no se parecían entre sí. En una, el alienígena se apartó apenas lo justo; en otra, obligó a Daichi a corregir el paso a mitad de camino; en la última, lo esperó con el hombro listo, quieto en su sitio. Daichi cambió de ángulo y volvió a entrar.
+
 El público humano rugió cuando Daichi logró rozarle el hombro.
 
 Fue un roce mínimo. Un error del alienígena o una concesión.
@@ -151,6 +161,8 @@ El alienígena lo dejó intentarlo.
 Luego lo deshizo con una sola torsión.
 
 Daichi cayó de lado. Se levantó antes de que la Arena terminara de vibrar.
+
+Mika se agarró del borde del asiento. Los pies del alienígena no se movían del suelo; los ojos de Ren iban de esos pies a los de Daichi y de vuelta.
 
 Media grada se puso de pie.
 
@@ -172,6 +184,8 @@ Mika lo oyó.
 
 —¿Qué?
 
+Ren no repitió la frase. Ya miraba el centro.
+
 El alienígena giró.
 
 En un solo movimiento, tomó el brazo de Daichi, cambió su centro de gravedad y lo lanzó contra el suelo.
@@ -184,6 +198,8 @@ Ren tampoco.
 
 Pero no podía apartar los ojos.
 
+A su alrededor, la gente se tapaba la boca; alguien se cubrió la cara y miró entre los dedos. Los gritos se apagaron.
+
 Daichi intentó levantarse.
 
 El alien le permitió hacerlo.
@@ -193,6 +209,8 @@ Eso fue lo peor.
 No estaba luchando.
 
 Estaba enseñando la diferencia.
+
+Daichi volvió a atacar. Entró recto, buscando el torso; el alienígena desvió el golpe con el antebrazo, sin devolverlo, y cedió un paso para quedar otra vez fuera de alcance. Daichi insistió y cambió de lado. El alienígena cedió otro paso y lo esperó.
 
 —¿Puede ganar? —preguntó Mika.
 
@@ -206,6 +224,8 @@ Estaba enseñando la diferencia.
 
 —Es eficiente.
 
+Daichi espaciaba más los golpes. Los hombros le subían y bajaban con cada respiración, y aun así no relajaba la guardia.
+
 Mika no respondió.
 
 —¿Tú harías lo mismo? —preguntó Mika.
@@ -218,7 +238,7 @@ Ren tardó en responder.
 
 —No.
 
-—¿Por qué?
+—¿Por qué no?
 
 —Porque no sé esperar tanto.
 
@@ -232,13 +252,17 @@ En la Arena, Daichi volvió a levantarse.
 
 El combate duró tres minutos.
 
+El ruido de las gradas ya no era el del principio. Ahora la gente se tensaba con cada entrada de Daichi y se aflojaba cuando él no caía. El alienígena no se cansaba de esperar.
+
 En el segundo minuto, Daichi logró una llave. Por un instante, la Arena entera creyó que era posible.
 
 El alien lo miró con algo parecido a la paciencia.
 
-Luego salió de la llave como si se quitara una chaqueta.
+Luego salió de la llave con la facilidad de quien se quita una chaqueta.
 
 Daichi no fue humillado. Resistió, adaptó, volvió a ponerse de pie dos veces. Cada vez más lento. Cada vez más consciente de que su fuerza no bastaba.
+
+Ren no lo perdió de vista. Daichi ya no atacaba con el mismo impulso: miraba los pies del otro antes de moverse, cosa que al principio no hacía. Estaba aprendiendo en mitad del combate. Ya era tarde.
 
 Ren vio el momento exacto en que lo entendió.
 
@@ -254,6 +278,8 @@ Mika dejó de sonreír.
 
 —Está perdiendo por no saber cuándo detenerse.
 
+Mika abrió la boca y no dijo nada. En la plataforma, Daichi cargó una vez más y el alienígena lo dejó llegar hasta él.
+
 Al final, el alien lo empujó fuera del círculo con la palma abierta.
 
 Expulsión.
@@ -261,6 +287,8 @@ Expulsión.
 Derrota humana.
 
 Silencio global.
+
+En las gradas, miles de personas parecían estatuas. Ren solo oía su propio pulso.
 
 Daichi se puso de pie por tercera vez. No para atacar. Para mirar al alienígena a los ojos.
 
@@ -278,13 +306,17 @@ Daichi miró sus manos.
 
 Ren sintió que la frase le pertenecía.
 
+Ren apretó los dedos contra los muslos. No tenía sentido que la frase fuera suya: la figura hablaba con Daichi, delante de todos. A su lado, Mika se había quedado seria y no lo miraba.
+
 La figura continuó:
 
 —Resultado: resistencia aceptable. Adaptación insuficiente.
 
 Daichi, de rodillas, apretó los dientes.
 
-Luego se puso de pie. Recogió su chaqueta del suelo y caminó fuera del círculo sin que nadie lo ayudara.
+En la primera fila, su madre ya estaba de pie, con los nudillos blancos sobre el respaldo.
+
+Luego Daichi se puso de pie. Recogió su chaqueta del suelo y caminó fuera del círculo sin que nadie lo ayudara.
 
 La humanidad no aplaudió.
 
@@ -295,6 +327,8 @@ Ren bajó la mirada.
 No porque el humano hubiera perdido.
 
 Sino porque había visto demasiado.
+
+Una tos seca sonó en un anillo alto y murió a la mitad. Cuando Daichi echó a andar, las gradas se quedaron mudas.
 
 Daichi cruzó la salida sin mirar a nadie. Antes de desaparecer, se detuvo y miró al alienígena.
 
@@ -309,6 +343,8 @@ Y sabía que el sistema también lo había visto mirar.
 Una pantalla apareció frente a él.
 
 **"LECTURA TÁCTICA REGISTRADA."**
+
+Ren lo leyó dos veces. No decía qué lectura era, ni de quién, ni para qué servía. Solo que el sistema la había registrado.
 
 Mika soltó un silbido bajo.
 
@@ -328,9 +364,13 @@ En casa, Aoi vio el mensaje flotante frente a Ren por la transmisión.
 
 Su estómago se hundió.
 
+Aoi no sabía qué significaba aquella frase. Solo sabía que no se parecía a las demás.
+
 —No lo dejen acercarse más —susurró.
 
 Pero nadie en la Tierra podía ordenar nada todavía.
+
+Aoi apartó los ojos de la pantalla. Tenía las manos frías.
 
 ***
 
@@ -338,7 +378,11 @@ Esa noche, la familia cenó en silencio.
 
 Miyako sirvió sopa. Nadie terminó el plato.
 
-Yui tenía la tablet apagada sobre la mesa. Takumi miraba sus manos.
+El vapor subía de los cuencos y flotaba sobre la mesa. Las cucharas esperaban quietas junto a los platos.
+
+Yui tenía la tablet encendida sobre la mesa. Takumi miraba sus manos.
+
+Al fondo, la televisión estaba encendida con el volumen bajo. Aoi ya se había sentado al lado de Ren, callada.
 
 —¿Papá? —dijo Ren.
 
@@ -353,6 +397,8 @@ Yui tenía la tablet apagada sobre la mesa. Takumi miraba sus manos.
 Takumi tardó en responder.
 
 —Perdió porque el otro sabía exactamente cuánto resistiría.
+
+Takumi no añadió nada. La frase quedó suspendida entre los platos a medio vaciar.
 
 Ren sintió un frío en la nuca.
 
@@ -376,6 +422,8 @@ Aoi, sentada junto a Ren, le tomó la mano por debajo de la mesa.
 
 Ren apretó sus dedos.
 
+Aoi no le soltó la mano.
+
 —¿Y si mañana es peor?
 
 —Entonces lo sabremos juntos.
@@ -384,9 +432,13 @@ Nadie dijo nada.
 
 Ren seguía viendo la cabeza del alienígena inclinándose.
 
+La televisión continuaba encendida; el sonido del aparato no llegaba a la mesa.
+
 Miyako apagó la televisión.
 
 —A dormir —dijo.
+
+Miyako apiló los cuencos sin hacer ruido.
 
 Nadie discutió.
 

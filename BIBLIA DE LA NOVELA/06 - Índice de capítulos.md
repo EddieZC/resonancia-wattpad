@@ -288,7 +288,8 @@ compatibilidad.
 ### 10. El Día Que el Mundo Se Detuvo
 
 **Función:** mostrar la reacción mundial y la espera antes del primer mensaje.
-Versión revisada y ampliada aprobada por el autor (23/12/2026; 1.617 palabras).
+Versión revisada y ampliada aprobada por el autor (23/12/2026; ampliación del
+24/12/2026; 2.059 palabras).
 
 **Resumen:** Las naves no atacan; la quietud es peor. La familia se refugia y
 Aoi no puede comunicarse con su madre. A las cinco del miércoles, un pulso azul
@@ -300,7 +301,8 @@ individuos”, Miyako pregunta por quien ya no puede más, Takumi habla de
 selección y Aoi sentencia “Por separado. Para que nadie pueda esconderse detrás
 de otro.”; la frase pesa igual en el mundo (viñetas anónimas de mercado,
 estación de tren y hospital). Esa noche, cuando la grieta de la estructura se
-abre (sin iluminar caras ni tejados), Ren está en la puerta sin recordar
+abre (no hace ruido y no cae luz sobre las casas), Ren está en la puerta sin
+recordar
 haberse levantado; Aoi a su lado, las caras en las ventanas recortadas contra
 el blanco, Miyako agarrada a Takumi, Takumi en el umbral y Yui la última con
 los labios sellados. Una plataforma gigantesca y circular desciende del cielo.
@@ -348,66 +350,113 @@ que prepara su selección (cap. 12).
 ### 12. Error de Selección
 
 **Función:** llevar a Ren a la Arena y presentar a Mika como seleccionada.
+Ampliación aprobada por el autor (24/12/2026; 2.085 palabras).
 
 **Resumen:** Ren aparece sentado en **proximidad nivel 2**, demasiado cerca del
-centro. Mika, la mejor amiga de Aoi, está a su lado; también fue seleccionada.
-Ren levanta la mano y dice que cree que hubo un error. La figura enmascarada
-responde que el sistema no comete errores de proximidad. La pantalla marca
-**ANOMALÍA REGISTRADA**. Durante las pruebas de observación, el sistema detecta
-que Ren analiza en silencio: **PATRÓN DE ANÁLISIS DETECTADO**.
+centro; las gradas suben en espirales de luz, “anillos y anillos”. Mika, la
+mejor amiga de Aoi, está a su lado; también fue seleccionada, la noche
+anterior, sin tiempo para despedirse. Ren levanta la mano y dice que cree que
+hubo un error; la figura responde que el sistema no comete errores de
+proximidad y la pantalla marca **ANOMALÍA REGISTRADA**. En casa, la familia ve
+la transmisión: Aoi descubre a Mika al lado de Ren (“¿Mika?”). Durante las
+pruebas de observación, el sistema detecta que Ren analiza en silencio:
+**PATRÓN DE ANÁLISIS DETECTADO** y confirma **“CONFIRMADO: ANÁLISIS PASIVO.”**
+Al final de la jornada, los seleccionados vuelven a sus hogares; Aoi cruza por
+la repisa hasta Ren antes de que la luz termine de apagarse y comprueba que no
+tiene heridas.
 
-**Siembra:** Mika como aliada y la anomalía con expediente.
+**Siembra:** Mika como aliada y la anomalía con expediente; el análisis pasivo
+confirmado (línea de registros de la Arena, sin fecha de pago fijada).
 
 ### 13. El Primer Combatiente Humano
 
 **Función:** mostrar la primera derrota humana y la lectura táctica de Ren.
+Ampliación aprobada por el autor (24/12/2026; 2.056 palabras).
 
-**Resumen:** Daichi Moriyama, policía táctico, pelea contra un alienígena que
-lo estudia y lo deja gastarse. Ren predice que perderá no por falta de fuerza,
-sino por no saber cuándo detenerse. Daichi es expulsado del círculo, pero se
-levanta y mira al alienígena a los ojos. La pantalla frente a Ren marca
-**LECTURA TÁCTICA REGISTRADA**. En casa, Takumi dice que el alienígena sabía
-exactamente cuánto resistiría Daichi.
+**Resumen:** Daichi Moriyama, policía táctico de veintiséis años, pelea contra
+un alienígena que lo estudia y lo deja gastarse; la presentación menciona a su
+hermana menor y a su madre, que está en primera fila y a quien Daichi solo
+asiente. Ren predice que perderá no por falta de fuerza, sino por no saber
+cuándo detenerse. Daichi es expulsado del círculo, se levanta y mira al
+alienígena a los ojos: “¿Qué querían ver?” / “Si sabías cuándo detenerte” /
+“Lo sabemos”. Resultado: resistencia aceptable, adaptación insuficiente. La
+pantalla frente a Ren marca **LECTURA TÁCTICA REGISTRADA**. En casa, Takumi
+dice que el alienígena sabía exactamente cuánto resistiría Daichi.
 
-**Siembra:** “¿Si sabías cuándo detenerte?”.
+**Siembra:** “¿Si sabías cuándo detenerte?”; el “Lo sabemos” de la figura y el
+registro de la lectura táctica (línea de registros de la Arena).
 
 ### 14. No Todo Es Pelear
 
 **Función:** ampliar la evaluación a estrategia, empatía y creatividad. Presentar
-a Haru Senda como competidor.
+a Haru Senda como competidor. Ampliación aprobada por el autor (24/12/2026;
+2.074 palabras).
 
-**Resumen:** La Arena anuncia que la fuerza física es una variable menor. En una
-simulación táctica, Haru Senda pregunta por el tutorial, juega mal la primera
-oleada, reordena todo en la segunda y gana la quinta con una trampa. La
-humanidad celebra. Una pantalla frente a Ren muestra que su patrón de predicción
-coincidió en un **87 %** con el de Haru. El sistema lo marca como candidato para
-evaluación cognitiva.
+**Resumen:** La Arena anuncia que la fuerza física es una variable menor.
+Primera prueba (estrategia): el grupo cae en la trampa de la calle principal y
+la pantalla marca **“PREDICCIÓN CORRECTA.”** para Ren. Segunda (emocional): una
+mujer intenta salvar a la vez al compañero y a la misión y falla
+(**“DECISIÓN: EMPÁTICA. EFICIENCIA: BAJA.”**). Tercera: nadie resuelve la
+interfaz y el sistema anuncia “baja coordinación inicial”; Yui protesta porque
+“están eligiendo mal a los jugadores”. El sistema marca a Ren
+**“CANDIDATO PARA EVALUACIÓN COGNITIVA: EN OBSERVACIÓN.”** En la simulación
+táctica, Haru Senda pregunta por el tutorial (treinta segundos), juega mal la
+primera oleada, reordena todo en la segunda y gana la quinta atrayendo a los
+enemigos a la base apagada. La humanidad celebra. La pantalla marca
+**“COMPARACIÓN COGNITIVA DISPONIBLE.”**: el patrón de predicción de Ren
+coincidió en un **87 %** con el de Haru.
 
-**Siembra:** Haru como aliado y el patrón de Ren.
+**Siembra:** Haru como aliado y el patrón de Ren (enlaza con el 91 % del
+cap. 22); el candidato a evaluación cognitiva (línea de registros de la Arena).
 
 ### 15. Aoi También Fue Seleccionada
 
 **Función:** dar a Aoi un papel activo y una prueba emocional que la define.
+Ampliación aprobada por el autor (24/12/2026; 2.056 palabras); incluye el pago
+del sondeo de evaluación (decisión del 23/12/2026).
 
-**Resumen:** Aoi recibe “SELECCIONADA” con la categoría **Resonancia emocional /
-análisis social**. En la Arena, identifica a la figura que no hace ruido, la que
-sonríe cuando nadie la mira. La segunda prueba le muestra una simulación de Ren
-alejándose sin despedirse; Aoi la rechaza y explica por qué: Ren se iría porque
-cree que así duele menos. El sistema registra **LECTURA PROFUNDA DETECTADA**.
-Ren le dice: “No me dejes solo aquí”.
+**Resumen:** Aoi es seleccionada a las 7:42 p.m. en la cocina de los Aizaki;
+rompe un plato y el teléfono marca **“SELECCIONADA.”** y **“CATEGORÍA:
+RESONANCIA EMOCIONAL / ANÁLISIS SOCIAL.”**, con traslado a las 08:00. No puede
+llamar al hospital (su madre sigue con su abuela); guarda el llavero del gato y
+le pide a Ren: “Mírame cuando llegue.” En la Arena aparece en una zona lateral:
+**“PROXIMIDAD: NIVEL 4. ESPECIALIDAD: LECTURA EMOCIONAL.”** y
+**“SONDEO DE EVALUACIÓN: COMPLETADO.”**; Aoi reconoce “la misma nota de las
+3:47 a.m.” (no lo dice; nadie más lo percibe) y el narrador enlaza la señal con
+las 3:07 a.m. de Ren: qué le midió, por qué a ella y la diferencia de minutos
+quedan sin respuesta. En la prueba de lectura de intención identifica a la
+figura que no hace ruido; en la segunda, rechaza la simulación de Ren
+alejándose (“Mentira”) y el sistema registra **“CORRECTO. LECTURA PROFUNDA
+DETECTADA.”** Ren le dice: “No me dejes solo aquí”. De vuelta, el hospital
+llama al teléfono de Aoi y ella no lo recoge.
 
-**Siembra:** la lectura emocional de Aoi y la promesa de quedarse.
+**Siembra:** la lectura emocional de Aoi y la promesa de quedarse; el sondeo
+pagado (3:47 ↔ 3:07, misma señal); la llamada del hospital que Aoi no recoge
+(eco abierto).
 
 ### 16. La Derrota que Duele de Verdad
 
 **Función:** cerrar el arco con Mateo Cruz y anunciar la siguiente fase.
+Ampliación aprobada por el autor (24/12/2026; 3.136 palabras, final de arco;
+7 escenas con 6 `***`, con la escena nueva E6 «El silencio»).
 
-**Resumen:** Mateo Cruz, soldado de veintidós años, pelea contra un alienígena
-que no lo vence con fuerza, sino con el recuerdo de su familia. Mateo baja la
-guardia por amor y el sistema lo registra como **RENDICIÓN EMOCIONAL**. La
-transmisión se corta antes de que termine su mensaje a su hermano. La humanidad
-entiende que la Arena ataca lo que más importa. Esa noche, el teléfono de Ren
-muestra **PRÓXIMA FASE: COMPATIBILIDAD**.
+**Resumen:** Mateo Cruz, soldado de veintidós años —el más tranquilo, no el más
+fuerte; creció en una casa pequeña con una madre que trabaja doble turno y un
+hermano menor— pelea contra un alienígena pequeño y casi frágil que no lo vence
+con fuerza, sino con el recuerdo de su familia: la Arena proyecta su casa, su
+madre y su hermano llamándolo. Mateo baja la guardia por amor y el sistema lo
+registra como **RENDICIÓN EMOCIONAL** (“La guerra nunca es solo combate.”;
+resultado: valor físico alto, vulnerabilidad emocional no integrada). La
+transmisión se corta antes de que termine su mensaje a su hermano. La escena
+nueva E6 «El silencio» recorre el mundo en viñetas anónimas: el silencio no se
+rompe. En la cena, Miyako dice “Entonces habrá que demostrarle que está
+equivocado” y Takumi responde “No es un plan. Es una promesa.” En el escalón,
+Aoi revela que el hospital llamó anoche y no recogió, y resume el día: “No
+quieren saber si podemos ganar. Quieren saber cómo nos rompemos.”; ante la
+pregunta de si él podría resistir algo así, Ren responde “—No estoy seguro”.
+Esa noche, el teléfono de Ren muestra **PRÓXIMA FASE: COMPATIBILIDAD**; Aoi
+adivina que “esta vez la prueba es con alguien” y el cierre termina con “Eso
+fue casi romántico.” / “—No lo repitas.”
 
 **Nota:** el capítulo se titula "La Derrota que Duele de Verdad" y no "La
 Primera Derrota Humana" porque la primera derrota ya ocurrió en el capítulo 13

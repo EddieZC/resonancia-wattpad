@@ -1,6 +1,11 @@
 # CAPÍTULO 10 — El Día Que el Mundo Se Detuvo
 
-**Arco:** 2 · **Momento:** Día 10-11 (miércoles-jueves) · **POV:** Ren · **Extensión:** 1.617 palabras
+**Arco:** 2 · **Momento:** Día 10-11 (miércoles-jueves) · **POV:** Ren · **Extensión:** 2.059 palabras
+
+> **Ampliación aprobada por el autor — 24/12/2026** (2.059 palabras; QA: 0
+> bloques duplicados, 0 problemas de formato; Arco 2: 15.525). Techos
+> corregidos y puesta en escena dentro de las escenas existentes, sin canon
+> nuevo. Ver `08` §8.
 
 ## Función
 
@@ -8,7 +13,7 @@ mostrar la reacción mundial y la espera antes del primer mensaje.
 
 ## Resumen
 
-Las naves no atacan; la quietud es peor. La familia se refugia y Aoi no puede comunicarse con su madre. A las cinco del miércoles, un pulso azul apaga todo un instante y todas las pantallas muestran “ESPEREN”. Al día siguiente, a las 9:00 a.m. exactas, una figura enmascarada anuncia que no vienen a destruir la Tierra, sino a evaluarla: el Protocolo de Arena existe desde antes de la humanidad y ha evaluado a miles de especies. Tras “Se evaluará a la Tierra por sus individuos”, Miyako pregunta por quien ya no puede más, Takumi habla de selección y Aoi resume la dureza (“Por separado. Para que nadie pueda esconderse detrás de otro.”); la frase cae igual en todo el planeta (vendedora en un mercado, hombre en una estación de tren, mujer en una sala de espera de hospital: viñetas anónimas). Ren piensa “Individuos.” mirando la pantalla blanca: suena a una fila esperando ser llamada por su nombre. Esa noche, cuando la grieta de la estructura se abre, Ren está en la puerta sin recordar haberse levantado; Aoi a su lado, caras en las ventanas recortadas contra el blanco, Miyako agarrada a Takumi, Takumi en el umbral y Yui la última con los labios sellados. Una plataforma gigantesca y circular empieza a descender.
+Las naves no atacan; la quietud es peor. La familia se refugia y Aoi no puede comunicarse con su madre. A las cinco del miércoles, un pulso azul apaga todo un instante y todas las pantallas muestran “ESPEREN”. Al día siguiente, a las 9:00 a.m. exactas, una figura enmascarada anuncia que no vienen a destruir la Tierra, sino a evaluarla: el Protocolo de Arena existe desde antes de la humanidad y ha evaluado a miles de especies. Tras “Se evaluará a la Tierra por sus individuos”, Miyako pregunta por quien ya no puede más, Takumi habla de selección y Aoi resume la dureza (“Por separado. Para que nadie pueda esconderse detrás de otro.”); la frase cae igual en todo el planeta (vendedora en un mercado, hombre en una estación de tren, mujer en una sala de espera de hospital: viñetas anónimas). Ren piensa “Individuos.” mirando la pantalla blanca: suena a una fila esperando ser llamada por su nombre. Esa noche, cuando la grieta de la estructura se abre (no hace ruido y no cae luz sobre las casas), Ren está en la puerta sin recordar haberse levantado; Aoi a su lado, caras en las ventanas recortadas contra el blanco, Miyako agarrada a Takumi, Takumi en el umbral y Yui la última con los labios sellados. Una plataforma gigantesca y circular empieza a descender.
 
 ## Personajes que aparecen
 
@@ -43,6 +48,7 @@ Las naves no atacan; la quietud es peor. La familia se refugia y Aoi no puede co
 
 - “Se evaluará a la Tierra por sus individuos” → pago en el cap. 11 (clasificación individual).
 - “LA EVALUACIÓN INICIARÁ CUANDO LA ARENA ESTÉ COMPLETA.” → pago en el cap. 11 (la Arena se ensambla y empieza la Fase 01).
+- La grieta de la estructura no hace ruido ni cae luz sobre las casas: refuerza la regla visual de la Arena (`08` §7, decisión del 23/12/2026).
 
 ## Estado del mundo
 
