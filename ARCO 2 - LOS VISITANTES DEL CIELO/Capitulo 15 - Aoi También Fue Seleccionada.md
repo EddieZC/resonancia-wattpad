@@ -96,7 +96,7 @@ Aoi leyó la categoría dos veces. "Emocional" no encajaba con nada de lo que ha
 
 Yui dejó de teclear. Ren, de pie junto a la mesa, se puso rígido.
 
-Miyako respiró hondo. Acababa de entender algo que le dolía.
+Miyako respiró hondo y asintió despacio.
 
 —Por supuesto.
 
@@ -108,7 +108,7 @@ Miyako se acercó y le tomó las manos.
 
 —Tú siempre ves lo que otros intentan esconder.
 
-Aoi quiso reírse.
+Le entraron ganas de reírse.
 
 No pudo.
 
@@ -148,7 +148,7 @@ Bajó el teléfono sin colgar.
 
 Se guardó el llavero del gato en el bolsillo. No sabía por qué. No servía de nada. Pero lo hizo.
 
-Su mano se cerró dentro del bolsillo, alrededor del llavero.
+Su mano se cerró dentro del bolsillo.
 
 ***
 
@@ -222,9 +222,9 @@ No se lo había contado a nadie. Creyó que era el sueño, la casa o su cabeza.
 
 Ahora sonaba otra vez, delante de una pantalla que decía "SONDEO DE EVALUACIÓN": la señal venía de aquí.
 
-Qué le había medido, por qué a ella, quién la llamaba: nada de eso tenía respuesta. No dijo nada; nadie más lo percibió.
+No dijo nada; nadie más lo percibió.
 
-Sin que Aoi lo supiera, era la misma señal que había despertado a Ren a las 3:07 a.m.
+Era la misma señal que había despertado a Ren a las 3:07 a.m.
 
 Aoi miró hacia las gradas.
 
@@ -296,7 +296,7 @@ Las gradas bajaron el volumen. La zona azul de Aoi se aisló del resto; ella fij
 
 Una sala holográfica apareció sobre la Arena. Tres figuras humanas simuladas discutían. Una mentía. Una ocultaba miedo. Una estaba a punto de traicionar al grupo.
 
-La primera hablaba despacio, con voz firme. La segunda se retorcía las manos y esquivaba la mirada del grupo. La tercera permanecía en el borde, observando.
+La primera hablaba despacio, con voz firme. La segunda alzaba la voz, interrumpía a las otras y se inclinaba hacia delante; debajo de los gritos, se le retorcían las manos. La tercera permanecía en el borde, observando.
 
 Los seleccionados debían identificar quién representaba mayor riesgo.
 
@@ -308,7 +308,7 @@ El segundo eligió al más agresivo.
 
 Falló.
 
-Murmullos en las gradas. Un abucheo suelto. El primer participante había confiado en el que mentía mejor; el segundo, en el que gritaba más. Los dos miraban la pantalla.
+Murmullos en las gradas. Un abucheo suelto. Los dos miraban la pantalla.
 
 Aoi apretó los dedos.
 
@@ -324,11 +324,11 @@ Mika lo miró.
 
 Mika desvió los ojos hacia la zona azul de Aoi, y no dijo nada más.
 
-Aoi no podía oírlo, pero justo entonces levantó la vista hacia él.
+Aoi no podía oírlo. Levantó la vista hacia él.
 
 La pantalla frente a ella pidió su respuesta.
 
-Aoi repasó las tres figuras. Sus ojos pasaron por las dos que discutían y se detuvieron en la que no hablaba, la del borde.
+Repasó las tres figuras. Sus ojos pasaron por las dos que discutían y se detuvieron en la que no hablaba, la del borde.
 
 En el holograma, las otras dos levantaron la voz. La del borde bajó la mirada y sonrió, sin testigos.
 
@@ -362,17 +362,17 @@ El falso Ren no volvió la cabeza. Esa calma era peor que un grito. Aoi hundió 
 
 Aoi pensó en la primera vez que vio a Ren esconderse detrás de una sonrisa. Tenían ocho años. Él se había raspado las rodillas y decía que no dolía.
 
-Aoi tampoco le creyó entonces. Él sonreía igual que ahora, y eso era lo peor.
+Ella tampoco le creyó entonces. Él sonreía igual que ahora, y eso era lo peor.
 
 El sistema le estaba mostrando la misma sonrisa.
 
-La voz del sistema preguntó:
+La pantalla mostró:
 
-**"Respuesta emocional esperada: retención, confrontación o renuncia."**
+**"RESPUESTA EMOCIONAL ESPERADA: RETENCIÓN, CONFRONTACIÓN O RENUNCIA."**
 
-Aoi leyó las tres palabras como tres puertas: quedarse, enfrentarse, soltarlo. El falso Ren esperaba.
+Tres palabras. Tres puertas: quedarse, enfrentarse, soltarlo. El falso Ren esperaba.
 
-El silencio de la Arena se hizo ancho. Las gradas aguantaron la respiración.
+El rumor de las gradas se cortó. La Arena entera aguantó la respiración.
 
 Aoi tembló.
 
@@ -406,7 +406,7 @@ Luego los abrió.
 
 La simulación se congeló.
 
-Aoi dio un paso al frente.
+Un paso al frente.
 
 —Ren no se iría porque no le importe. Se iría porque cree que así duele menos. Y eso es precisamente lo que lo hace un idiota.
 
@@ -434,7 +434,7 @@ Ren levantó la vista hacia la zona lateral. Aoi estaba de pie, pequeña a lo le
 
 Cuando los seleccionados fueron devueltos a casa, Aoi apareció en la entrada de los Aizaki y casi perdió el equilibrio.
 
-Ren la sostuvo.
+Ren la sostuvo por el brazo.
 
 La luz los soltó. El mundo de siempre volvió de golpe.
 
@@ -446,9 +446,9 @@ La luz los soltó. El mundo de siempre volvió de golpe.
 
 —Bien.
 
-No sabía qué hacer con las manos. La prueba todavía le duraba en el cuerpo.
+Aoi no sabía qué hacer con las manos. La prueba todavía le duraba en el cuerpo.
 
-Aoi respiró temblando.
+Respiró temblando.
 
 —No me dejes solo aquí —dijo Ren de pronto.
 
@@ -462,9 +462,9 @@ Aoi apretó su manga.
 
 —No pienso dejarte.
 
-Lo dijo sin dudar, con la manga aún entre los dedos.
+Lo dijo sin dudar.
 
-—Esto es más grande que nosotros.
+—Esto es más grande que nosotros —dijo Aoi.
 
 —Entonces somos dos idiotas pequeños contra algo grande.
 
@@ -494,11 +494,13 @@ Los tres quedaron hombro con hombro. La casa entera cupo en aquel rincón, y la 
 
 Yui dejó la tablet sobre sus rodillas, sin encenderla.
 
-El teléfono de Aoi vibró en la mesa.
+Aoi dejó el teléfono en el suelo, a su lado, boca arriba.
+
+El teléfono de Aoi vibró.
 
 Era el hospital.
 
-La luz brilló en la oscuridad y se reflejaba en los dedos de Aoi. Ren lo vio.
+La luz brillaba en la oscuridad y se reflejaba en los dedos de Aoi. Ren lo vio.
 
 Aoi miró la pantalla un segundo.
 

@@ -6,13 +6,13 @@
 
 ---
 
-Al día siguiente, la Arena decidió humillar a todos los que creían que aquello sería solo golpes.
-
-La figura enmascarada apareció sobre la plataforma con una frase que cambió el tono del mundo.
+Al día siguiente, la figura enmascarada apareció sobre la plataforma.
 
 —La fuerza física es una variable menor.
 
 La frase quedó suspendida sobre la plataforma. En las gradas, el murmullo se apagó de golpe y todas las caras se volvieron hacia las pantallas.
+
+La Arena había decidido humillar a todos los que creían que aquello sería solo golpes.
 
 Yui, desde la sala, levantó ambos brazos.
 
@@ -56,7 +56,7 @@ La primera prueba fue de estrategia.
 
 Un grupo de cinco humanos apareció en una ciudad simulada, perseguido por drones alienígenas. No tenían armas. Solo mapas, puertas falsas, recursos limitados y diez minutos para evacuar civiles holográficos.
 
-Por las aceras caminaban civiles holográficos que no sabían que aquello era una prueba. Uno de los cinco abrió un mapa; otro señaló la calle principal, la más ancha y directa. El resto se agrupó alrededor.
+Por las aceras caminaban civiles holográficos que no sabían que aquello era una prueba. Uno de los cinco abrió un mapa; otro señaló la calle principal, la más ancha y directa. El resto se agrupó alrededor. Un tercero miró el mapa dos veces y trazó con el dedo una calle lateral; los demás negaron con la cabeza, y el que había dudado se encogió de hombros y los siguió.
 
 La gente empezó a gritar instrucciones desde las gradas, aunque los participantes no podían escucharlas.
 
@@ -76,7 +76,7 @@ Mika lo miró.
 
 En la simulación, el grupo tomó la calle principal.
 
-Al principio la calle ancha pareció funcionar. Entonces las salidas laterales quedaron cubiertas.
+Al principio la calle ancha pareció funcionar. Entonces las salidas laterales quedaron cubiertas, y alguien golpeó una puerta falsa que no cedió.
 
 Los drones los encerraron en veinte segundos.
 
@@ -96,9 +96,9 @@ Ren apretó los labios.
 
 —Eso no depende de ti —dijo Mika.
 
-—Por eso lo digo.
+—Por eso lo digo más alto.
 
-La pantalla se apagó y el silencio volvió a las gradas. Ren aflojó los dedos, uno a uno.
+La pantalla se apagó. Ren aflojó los dedos, uno a uno.
 
 ***
 
@@ -162,7 +162,7 @@ La pantalla mostró:
 
 **"DECISIÓN: EMPÁTICA. EFICIENCIA: BAJA."**
 
-La luz fría se extinguió primero. La sala se apagó poco a poco; la mujer quedó quieta, con las manos vacías y abiertas, como al principio.
+La luz fría se extinguió primero. La sala holográfica se apagó poco a poco; la mujer quedó quieta, con las manos vacías y abiertas, como al principio.
 
 Nadie aplaudió.
 
@@ -188,15 +188,13 @@ Yui se inclinó hacia la pantalla.
 
 —Estrategia en tiempo real. Pero con trauma espacial.
 
-En la sala, Miyako abrió la boca para insistir; Yui ya no la veía.
+En la sala, Miyako abrió la boca para insistir; Yui ya no la escuchaba.
 
 El estudiante falló en dos minutos.
 
 Luego falló un ingeniero.
 
 Luego falló un militar.
-
-El murmullo de las gradas crecía: otro intento terminaba antes de tiempo.
 
 La figura enmascarada habló:
 
@@ -240,13 +238,13 @@ Mika sonrió lentamente.
 
 —Lo ibas a decir.
 
-La pantalla frente a él parpadeó.
+Ren notó el cambio de brillo antes que las palabras.
 
 **"CANDIDATO PARA EVALUACIÓN COGNITIVA: EN OBSERVACIÓN."**
 
 La pantalla permaneció ahí, encendida, esperando una respuesta que no daría.
 
-Ren cerró los ojos.
+Ren se hundió en el asiento.
 
 —Hoy tampoco me dejan ser público.
 
@@ -282,13 +280,13 @@ Miyako la miró.
 
 Miyako frunció el ceño; Takumi, en cambio, se había acercado al televisor.
 
-Aoi se inclinó hacia la pantalla.
+Aoi dio un paso hacia la pantalla.
 
 —Ese es Haru.
 
 Yui la miró.
 
-—¿Lo conoces?
+—No me digas que ya lo conocías.
 
 —Va a mi año. El del papel.
 
@@ -305,6 +303,8 @@ Yui volvió a mirar la pantalla.
 ***
 
 En la Arena, Haru apareció frente a la interfaz táctica. Temblaba tanto que casi dejó caer los guantes de control.
+
+Ren lo conocía de vista: otro del año, con un cuaderno siempre abierto. Allí abajo, el cuaderno no estaba.
 
 La interfaz se encendió con un zumbido bajo. Haru apretó los guantes hasta ponerse blancos los nudillos.
 
@@ -410,11 +410,13 @@ Takumi se pasó al borde del asiento. No entendía del todo la pantalla, pero s�
 
 —Está controlando el campo.
 
-Aoi miró a Ren en la transmisión. Él estaba inclinado hacia adelante, ojos fijos, casi olvidando que lo veían.
+Aoi miró a Ren en la transmisión. Ren tenía los ojos clavados en la plataforma y las manos cerradas sobre la rodilla, casi olvidando que lo veían.
 
 —Ren también lo entendió —murmuró.
 
 ***
+
+La cuarta oleada pasó tan rápido que nadie la contó.
 
 Quinta oleada.
 
@@ -460,6 +462,8 @@ La figura enmascarada habló:
 
 Haru cayó sentado, respirando como quien ha corrido una maratón.
 
+Las pantallas flotantes dejaron la plataforma y mostraron la sala de los Aizaki.
+
 Yui tenía lágrimas en los ojos.
 
 —Nos representó un nerd. Estoy orgullosa de la especie.
@@ -476,9 +480,9 @@ Ren se guardó ese gesto, sin decir nada.
 
 ***
 
-En la Arena, una pantalla apareció frente a Ren.
+Ren apenas tuvo un instante de descanso.
 
-Surgió sin aviso, a la altura de sus ojos, tapando la plataforma.
+Una pantalla surgió sin aviso, a la altura de sus ojos, tapando la plataforma.
 
 **"COMPARACIÓN COGNITIVA DISPONIBLE."**
 
@@ -498,7 +502,7 @@ Mika lo miró con cara de haber encontrado oro.
 
 —Ren.
 
-—Obvio.
+—¿Qué?
 
 —Eres gamer también.
 
@@ -522,12 +526,12 @@ Takumi suspiró.
 
 Miyako sonrió con preocupación.
 
-En la sala, la luz del televisor volvía a llenar las caras; nadie reía.
+En la sala, nadie recogió la broma; el televisor seguía mostrando la cifra.
 
 En la Arena, Ren solo pensó una cosa:
 
 La humanidad acababa de ganar una prueba.
 
-Y por alguna razón, eso lo acercaba más al centro.
+Y por alguna razón que ahora llevaba un número, eso lo acercaba más al centro.
 
 Continuará…

@@ -1,10 +1,15 @@
 # CAPÍTULO 14 — No Todo Es Pelear
 
-**Arco:** 2 · **Momento:** Arena Día 3 (lunes) · **POV:** Ren · **Extensión:** 2.074 palabras
+**Arco:** 2 · **Momento:** Arena Día 3 (lunes) · **POV:** Ren · **Extensión:** 2.158 palabras
 
 > **Ampliación aprobada por el autor — 24/12/2026** (2.074 palabras; QA: 0
 > bloques duplicados, 0 problemas de formato; Arco 2: 15.525). Techos
 > corregidos y puesta en escena, sin canon nuevo. Ver `08` §8.
+>
+> **Revisión de línea aprobada por el autor — 25/12/2026** (2.074 → 2.158;
+> QA: 0 duplicados, 0 problemas de formato; Arco 2: 15.475). La sonrisa de
+> Takumi queda canalizada por pantalla y apertura por imagen, sin canon
+> nuevo. Ver `08` §8.
 
 ## Función
 
@@ -12,7 +17,7 @@ ampliar la evaluación a estrategia, empatía y creatividad. Presentar a Haru Se
 
 ## Resumen
 
-La Arena anuncia que la fuerza física es una variable menor. En la primera prueba, de estrategia, un grupo de cinco cae en la trampa de la calle principal y los drones lo cercan en veinte segundos; la pantalla marca **"PREDICCIÓN CORRECTA."** para Ren. En la segunda, emocional, una mujer intenta salvar a la vez al compañero virtual y al objetivo de misión y falla: **"DECISIÓN: EMPÁTICA. EFICIENCIA: BAJA."**. En la tercera, un estudiante, un ingeniero y un militar fracasan ante la interfaz cambiante y el sistema anuncia "baja coordinación inicial"; Yui protesta porque "están eligiendo mal a los jugadores". Mika reparte barra de cereal con Ren y el sistema marca a Ren como **"CANDIDATO PARA EVALUACIÓN COGNITIVA: EN OBSERVACIÓN."** En la simulación táctica, Haru Senda pregunta por el tutorial (le conceden treinta segundos), juega mal la primera oleada, reordena todo en la segunda y gana la quinta atrayendo a los enemigos a la base apagada. La humanidad celebra. Una pantalla frente a Ren muestra **"COMPARACIÓN COGNITIVA DISPONIBLE."**: su patrón de predicción coincidió en un **87 %** con el de Haru; desde casa, Yui grita "¡Mi hermano sí sirve para algo!".
+La Arena anuncia que la fuerza física es una variable menor. En la primera prueba, de estrategia, un grupo de cinco cae en la trampa de la calle principal y los drones lo cercan en veinte segundos; la pantalla marca **"PREDICCIÓN CORRECTA."** para Ren. En la segunda, emocional, una mujer intenta salvar a la vez al compañero virtual y al objetivo de misión y falla: **"DECISIÓN: EMPÁTICA. EFICIENCIA: BAJA."**. En la tercera, un estudiante, un ingeniero y un militar fracasan ante la interfaz cambiante y el sistema anuncia "baja coordinación inicial"; Yui protesta porque "están eligiendo mal a los jugadores". Mika reparte barra de cereal con Ren y el sistema marca a Ren como **"CANDIDATO PARA EVALUACIÓN COGNITIVA: EN OBSERVACIÓN."** En la simulación táctica, Haru Senda pregunta por el tutorial (le conceden treinta segundos), juega mal la primera oleada, reordena todo en la segunda y gana la quinta atrayendo a los enemigos a la base apagada. La humanidad celebra; una pantalla muestra la sala de los Aizaki y Takumi sonríe, casi invisible, y Ren lo ve y se lo guarda sin decir nada. Una pantalla frente a Ren muestra **"COMPARACIÓN COGNITIVA DISPONIBLE."**: su patrón de predicción coincidió en un **87 %** con el de Haru; desde casa, Yui grita "¡Mi hermano sí sirve para algo!".
 
 ## Personajes que aparecen
 

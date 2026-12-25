@@ -1365,14 +1365,16 @@ de la ronda sin hallazgos.
   en la ficha 15).
 - **Cap. 16 (final del Arco 2):** ampliado a 3.136 (rango 3.000–4.000); 7
   escenas con 6 `***` y la escena nueva **E6 «El silencio»** (panorámica
-  mundial anónima). Correcciones de continuidad: "El del domingo también era
-  grande. También perdió." (Daichi peleó el Arena Día 2, no el 1) y "dijo
+  mundial anónima). Correcciones de continuidad: "Daichi también era grande. Y
+  perdió." (Daichi peleó el Arena Día 2, no el 1; sujeto precisado en la
+  revisión del 25/12/2026) y "dijo
   Mika" (antes "dijo ella" apuntaba a Aoi); beat de la llamada del hospital
   en el escalón (eco sin resolución); reubicación de las líneas 33–37 de E1 a
   E2 (sin cambio de texto). Techos: `Como si…` 4→2; `por primera vez` 1→0;
   fórmulas 2→1 (l. 339 → "—No estoy seguro"; se conserva el "—No lo sé." del
-  cierre); la l. 65 pasó a "Ren lo vio aparecer y sintió el cuerpo tensarse."
-  (pulido de eco, sin cambio de hecho).
+  cierre); la l. 65 pasó a "Ren lo vio en la plataforma y sintió el cuerpo
+  tensarse." (pulido de eco, sin cambio de hecho; sujeto ajustado en la
+  revisión del 25/12/2026).
 
 Ninguno de los cambios introduce canon nuevo salvo las dos correcciones de
 coherencia aprobadas del cap. 12 ("anillos" y "repisa"). Sincronizados:
@@ -1394,6 +1396,60 @@ total de los arcos 1–3: 48.426 → **48.414**; total de los arcos 1–4 (novel
 65.332 → **65.320**. Notas de la ronda:
 `Revision IA/Arco 2 - Cap 10/Revision 25-12/` (desarrollo, continuidad y
 continuidad-pulido). Sincronizados: ficha 10, `06` y `09`.
+
+### Revisión de línea de los capítulos 12–16 aprobada por el autor — 25/12/2026 (Modo B)
+
+El autor aprobó la revisión de línea de los **caps. 12–16** (Arco 2; Modo B),
+con correcciones de continuidad y desarrollo sin canon, trama, secretos,
+orden de escenas ni gancho nuevos. Notas por capítulo:
+`Revision IA/Arco 2 - Cap NN/Revision 25-12/` (`continuidad.md`,
+`desarrollo.md`, `post/continuidad.md`, `post/desarrollo.md` y `cambios.md`).
+
+| Cap | Palabras (antes → ahora) |
+|---|---|
+| 12 | 2.085 → **2.058** |
+| 13 | 2.056 → **2.057** |
+| 14 | 2.074 → **2.158** |
+| 15 | 2.056 → **2.019** |
+| 16 | 3.136 → **3.077** |
+
+Arco 2: 15.513 → **15.475**; total de los arcos 1–3: 48.414 → **48.376**;
+total de los arcos 1–4 (novela): 65.320 → **65.282**. QA: exit 0 (32
+capítulos), 0 bloques duplicados, 0 problemas de formato.
+
+**Correcciones GRAVE aplicadas (3):**
+
+- **Cap. 14:** la sonrisa de Takumi queda canalizada por pantalla ("Las
+  pantallas flotantes dejaron la plataforma y mostraron la sala de los
+  Aizaki."); Ren lo ve y se lo guarda sin decir nada.
+- **Cap. 15:** 1.ª prueba — la segunda figura ya no "esquivaba la mirada":
+  "alzaba la voz, interrumpía a las otras y se inclinaba hacia delante;
+  debajo de los gritos, se le retorcían las manos"; fuera la explicación de
+  los fallos (queda el fallo visto).
+- **Cap. 16:** sujeto precisado: "El del domingo también era grande. También
+  perdió." → **"Daichi también era grande. Y perdió."**
+
+**Otras correcciones registradas:** cap. 12, restituido el canon
+"Uniforme del colegio" (Mika va al mismo colegio que Aoi y Ren; dos líneas) y
+eliminado el segundo ciclo de miedo de Mika; cap. 13, contadores de
+levantadas de Daichi limpiados ("varias veces" / "otra vez") y chaqueta en el
+resultado; cap. 14, apertura por imagen y avisos en positivo, beat del
+desacuerdo mudo en la 1.ª prueba, puente "La cuarta oleada pasó tan rápido que
+nadie la contó."; cap. 15, fuera "Sin que Aoi lo supiera" (queda "No dijo
+nada; nadie más lo percibió." + "Era la misma señal que había despertado a Ren
+a las 3:07 a.m."), bloque de sistema normalizado en mayúsculas
+(**"RESPUESTA EMOCIONAL ESPERADA: RETENCIÓN, CONFRONTACIÓN O RENUNCIA."**) y
+gancho con el teléfono "boca arriba"; cap. 16, "como espectadora seleccionada"
+(antes "observadora", término reservado a los alienígenas), tesis de Ren
+condensada ("—La prueba no miraba sus golpes. Miraba a quién mira cuando ya no
+puede más.") y l. 65 "Ren lo vio en la plataforma y sintió el cuerpo
+tensarse." Atribución de "La guerra nunca es solo combate." corregida en la
+ficha 16: es frase guía de **Mateo Cruz** (`03`); en página la pronuncia la
+figura enmascarada.
+
+Pendiente anotado (decisión del autor, no aplicado): en el cap. 15 conviven
+"TRASLADO PROGRAMADO: 08:00." y "A las 8:00" la misma noche. Sincronizados:
+fichas 12–16, `06` y `09`.
 
 ### Cerradas en revisiones anteriores
 

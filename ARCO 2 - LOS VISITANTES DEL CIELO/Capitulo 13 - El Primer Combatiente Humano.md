@@ -18,7 +18,7 @@ En casa, el desayuno había sido un funeral silencioso. Miyako había hecho panc
 
 Ren tampoco.
 
-El olor dulce de los pancakes era lo que quedaba del desayuno.
+El olor dulce de los pancakes era lo único que quedaba de esa mañana.
 
 La Arena estaba más llena que el día anterior. Miles de humanos ocupaban gradas luminosas en distintos anillos. Otros observaban desde sus casas, escuelas, refugios, hospitales y plazas públicas.
 
@@ -162,7 +162,7 @@ Luego lo deshizo con una sola torsión.
 
 Daichi cayó de lado. Se levantó antes de que la Arena terminara de vibrar.
 
-Mika se agarró del borde del asiento. Los pies del alienígena no se movían del suelo; los ojos de Ren iban de esos pies a los de Daichi y de vuelta.
+Mika se agarró del borde del asiento. Los pies del alienígena no se movían del suelo; los ojos de Ren iban de esos pies a los de Daichi —a sus pies, abiertos sobre la plataforma— y de vuelta.
 
 Media grada se puso de pie.
 
@@ -178,7 +178,7 @@ Mika lo miró.
 
 Ren no celebró.
 
-—Eso fue permitido —murmuró.
+—Eso le fue permitido —murmuró.
 
 Mika lo oyó.
 
@@ -260,7 +260,7 @@ El alien lo miró con algo parecido a la paciencia.
 
 Luego salió de la llave con la facilidad de quien se quita una chaqueta.
 
-Daichi no fue humillado. Resistió, adaptó, volvió a ponerse de pie dos veces. Cada vez más lento. Cada vez más consciente de que su fuerza no bastaba.
+Daichi no fue humillado. Resistió, adaptó, volvió a ponerse de pie varias veces. Cada vez más lento. Cada vez más consciente de que su fuerza no bastaba.
 
 Ren no lo perdió de vista. Daichi ya no atacaba con el mismo impulso: miraba los pies del otro antes de moverse, cosa que al principio no hacía. Estaba aprendiendo en mitad del combate. Ya era tarde.
 
@@ -290,7 +290,7 @@ Silencio global.
 
 En las gradas, miles de personas parecían estatuas. Ren solo oía su propio pulso.
 
-Daichi se puso de pie por tercera vez. No para atacar. Para mirar al alienígena a los ojos.
+Daichi se puso de pie otra vez. No para atacar. Para mirar al alienígena a los ojos.
 
 —¿Qué querían ver? —preguntó.
 
@@ -312,11 +312,11 @@ La figura continuó:
 
 —Resultado: resistencia aceptable. Adaptación insuficiente.
 
-Daichi, de rodillas, apretó los dientes.
+Daichi escuchó el resultado sin doblarse. Después las piernas le fallaron: cayó de rodillas, apretó los dientes y la chaqueta se le deslizó de los hombros hasta el suelo.
 
 En la primera fila, su madre ya estaba de pie, con los nudillos blancos sobre el respaldo.
 
-Luego Daichi se puso de pie. Recogió su chaqueta del suelo y caminó fuera del círculo sin que nadie lo ayudara.
+Entonces Daichi se puso de pie. Recogió su chaqueta y caminó fuera del círculo sin que nadie lo ayudara.
 
 La humanidad no aplaudió.
 
@@ -328,7 +328,7 @@ No porque el humano hubiera perdido.
 
 Sino porque había visto demasiado.
 
-Una tos seca sonó en un anillo alto y murió a la mitad. Cuando Daichi echó a andar, las gradas se quedaron mudas.
+Una tos seca sonó en un anillo alto y murió a la mitad.
 
 Daichi cruzó la salida sin mirar a nadie. Antes de desaparecer, se detuvo y miró al alienígena.
 
@@ -416,7 +416,7 @@ Miyako no la contradijo.
 
 Takumi siguió mirando la pantalla, como si esperara que el resultado cambiara.
 
-Aoi, sentada junto a Ren, le tomó la mano por debajo de la mesa.
+Aoi le tomó la mano a Ren por debajo de la mesa.
 
 —No tienes que saberlo todo hoy —murmuró.
 
@@ -428,18 +428,14 @@ Aoi no le soltó la mano.
 
 —Entonces lo sabremos juntos.
 
-Nadie dijo nada.
-
-Ren seguía viendo la cabeza del alienígena inclinándose.
-
-La televisión continuaba encendida; el sonido del aparato no llegaba a la mesa.
-
 Miyako apagó la televisión.
 
 —A dormir —dijo.
 
-Miyako apiló los cuencos sin hacer ruido.
+Apiló los cuencos sin hacer ruido.
 
 Nadie discutió.
+
+Ren seguía viendo la cabeza del alienígena inclinándose.
 
 Continuará…

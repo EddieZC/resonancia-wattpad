@@ -238,15 +238,24 @@ reabrir sin registrar el motivo.
   cap. 10 (Modo B, aprobado por el autor): 2.059 → 2.047 palabras (−12), 7
   ajustes de línea (H1–H5 y aclaraciones de continuidad), 0 duplicados y
   0 problemas de formato, sin cambios de canon, trama ni secretos; detalle en
-  `08` §8 y `Revision IA/Arco 2 - Cap 10/Revision 25-12/`.
+  `08` §8 y `Revision IA/Arco 2 - Cap 10/Revision 25-12/`. También el 25/12/2026
+  se revisaron y publicaron (Modo B, aprobado por el autor) los caps. 12–16:
+  12 (2.085 → 2.058), 13 (2.056 → 2.057), 14 (2.074 → 2.158), 15 (2.056 →
+  2.019) y 16 (3.136 → 3.077); corregidos los 3 GRAVES (canal de pantalla para
+  la sonrisa de Takumi en el 14, segunda figura de la prueba en el 15, sujeto de
+  «Daichi también era grande. Y perdió.» en el 16) y todos los MEDIO/MENOR; en
+  el 12 se restituyó «Uniforme del colegio» (Mika va al mismo colegio que Aoi y
+  Ren) y en el 16 «espectadora seleccionada»; 0 duplicados y 0 problemas de
+  formato, sin cambios de canon, trama ni secretos; detalle en `08` §8 y
+  `Revision IA/Arco 2 - Cap 12…16/Revision 25-12/`.
 - **Arco 3 (8 capítulos, 17–24):** Mika sigue siendo la mejor amiga de Aoi;
   Lyra queda presentada como observadora. Revisión final del Arco 3: corregidos
   el "sin hablar" del cap. 23, el 91 % del 22, la conversación duplicada del
   21, el typo "species" del 19 y la transición Mika/Aoi del 20.
 - **Escritos con prosa real:** Arco 1 (9 capítulos, 1–9: 20.415 palabras), Arco 2 (7 capítulos,
-  10–16: 15.513 palabras), Arco 3 (8 capítulos, 17–24) y Arco 4 (8 capítulos, 25–32: 1.962,
+  10–16: 15.475 palabras), Arco 3 (8 capítulos, 17–24) y Arco 4 (8 capítulos, 25–32: 1.962,
   1.990, 1.962, 1.898, 2.115, 1.958, 2.353 y 2.668 palabras). Total de los
-  arcos 1–4: 65.320 palabras. Los arcos 5–10
+  arcos 1–4: 65.282 palabras. Los arcos 5–10
   tienen prompts listos, pendientes de prosa: Arco 5 (33–40), Arco 6 (41–48),
   Arco 7 (49–56), Arco 8 (57–65), Arco 9 (66–81) y Arco 10 (82–88), cada uno
   en su carpeta `_prompts/`. La estructura completa queda en **88 capítulos**.

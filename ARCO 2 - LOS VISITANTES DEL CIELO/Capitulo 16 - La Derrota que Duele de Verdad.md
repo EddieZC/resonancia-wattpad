@@ -14,7 +14,7 @@ La derrota que vino después no permitió esa mentira.
 
 Era miércoles. El quinto día de la Arena.
 
-En casa, nadie había dormido más de tres horas. Yui tenía la tablet sobre las rodillas, pero no la encendía. Takumi había pasado la noche en la sala, mirando el cielo por la ventana. Miyako había hecho café tres veces y ninguna había sabido igual.
+En casa, nadie había dormido más de tres horas. Yui tenía la tablet sobre las rodillas, pero no la encendía. Takumi había pasado la noche en la sala, mirando el cielo por la ventana. Miyako había hecho café tres veces, y ninguna de las tres supo igual.
 
 La cocina había estado encendida desde antes de que amaneciera. Sobre la mesa esperaban tazas que nadie se terminaba. Aoi estaba sentada en una esquina del banco, con la chaqueta puesta y el cuello subido. De vez en cuando metía los dedos en el bolsillo y tocaba algo pequeño: el llavero del gato, que había escondido allí antes del traslado. Miyako le dejó delante otra taza. No le dijo que bebiera. Solo se la puso.
 
@@ -54,7 +54,7 @@ Yui tenía la tablet contra el pecho.
 
 Pero nadie apartó la vista.
 
-La sala quedó con la pantalla. Takumi en su silla, con las manos quietas. Miyako, de pie junto a la mesa, sujetando una taza que hacía rato estaba fría. Yui, con los ojos clavados en el televisor. La voz de la transmisión llenaba la casa. Nadie se movió. La casa no dormía.
+Miyako seguía de pie junto a la mesa, sujetando una taza que hacía rato estaba fría. La voz de la transmisión llenaba la casa.
 
 ***
 
@@ -62,7 +62,7 @@ El anillo 2 se ocupó otra vez. Las mismas butacas de luz. El mismo zumbido de l
 
 Las gradas estaban llenas hasta arriba, también en los anillos que Ren no veía. Cuando el nombre de Mateo apareció en las pantallas, el murmullo subió de golpe. Después bajó. Nadie terminó la frase que había empezado.
 
-Ren lo vio aparecer y sintió el cuerpo tensarse.
+Ren lo vio en la plataforma y sintió el cuerpo tensarse.
 
 Cuando apareció en la Arena, no temblaba.
 
@@ -72,9 +72,9 @@ Y lo que más miedo le dio.
 
 Mateo cruzó hasta el centro con la espalda recta. No miró al público. No buscó la cámara. Se detuvo donde la luz marcaba el borde de la plataforma, quieto, con los brazos a los costados y las manos abiertas. La respiración le subía y le bajaba despacio, acompasada. Ren miró esas manos. Soldado, pensó. Le habían enseñado a no apretar los puños antes de tiempo.
 
-Aoi estaba en su zona lateral, esta vez como observadora seleccionada. Mika, al lado de Ren, dejó de bromear.
+Aoi estaba en su zona lateral, esta vez como espectadora seleccionada. Mika, al lado de Ren, dejó de bromear.
 
-Ren miró a Aoi un instante. Ayer había entrado sola en esa luz, y él había estado a pocos anillos de allí, sin poder hacer nada. Hoy tenía la vista en la plataforma y no giraba la cabeza hacia el anillo 2.
+Ren miró a Aoi un instante. Ayer había entrado sola en esa luz, y él había estado a pocos anillos de allí, sin poder hacer nada. Hoy Aoi mantenía la vista en la plataforma y no giraba la cabeza hacia el anillo 2.
 
 —Ese chico sabe moverse —dijo Mika.
 
@@ -100,7 +100,7 @@ Ren no respondió.
 
 Mika cruzó los brazos y volvió a mirar la plataforma.
 
-Eso no lo tranquilizaba.
+El tono de Mika no lo tranquilizaba.
 
 ***
 
@@ -118,11 +118,11 @@ Alguien soltó una risa corta. Un hombre dos filas más abajo suspiró y se reco
 
 Ren no compartió el alivio.
 
-El del domingo también era grande. También perdió.
+Daichi también era grande. Y perdió.
 
 La grada miraba el tamaño. El tamaño no era el dato.
 
-Mateo miró a su oponente y no vio un monstruo. Vio a alguien que ya sabía cómo iba a terminar la pelea.
+Mateo lo miró de frente y no se le quedó mirando las manos.
 
 No se dejó intimidar.
 
@@ -166,7 +166,7 @@ Takumi no apartó los ojos.
 
 —Lo es.
 
-Yui miró el televisor, luego la tablet sobre sus rodillas. Buscaba en la pantalla algo que el anuncio no había dicho.
+Yui miró el televisor. Buscaba en la pantalla algo que el anuncio no había dicho.
 
 Miyako no abrió la boca. El zumbido del televisor lo llenaba todo.
 
@@ -206,7 +206,7 @@ Ren no lo dijo con orgullo.
 
 Mika no contestó. Se mordió la mejilla por dentro, que era su forma de asustarse sin admitirlo.
 
-Ren vio el patrón antes que nadie.
+Ren se volvió hacia ella.
 
 —Está aprendiendo de él.
 
@@ -266,7 +266,7 @@ En la Arena nadie dijo nada. Todos miraban lo mismo.
 
 Ren lo miraba también. La Arena no había sacado un arma. Había sacado una foto.
 
-Mateo miró a su familia en la pantalla. La Arena no mostró el gesto, pero Ren lo vio.
+Mateo empezó a girar la cabeza hacia la pantalla. Ren lo notó.
 
 —No mires —murmuró—. Si miras, te gana.
 
@@ -296,7 +296,7 @@ Mika no respondió.
 
 Ren habló sin mirar a Mika.
 
-—No ha perdido por falta de fuerza —dijo—. Ha perdido porque la prueba no miraba sus golpes: miraba a quién mira cuando ya no puede más.
+—La prueba no miraba sus golpes. Miraba a quién mira cuando ya no puede más.
 
 —¿Y si no hubiera mirado? —preguntó Mika.
 
@@ -328,7 +328,7 @@ Pero ya no era el mismo ritmo.
 
 Se puso en guardia dos veces. Las dos veces la pantalla estaba delante, con su hermano llamándolo. Las dos veces los brazos se le bajaron solos. El oponente no se acercó. No hacía falta. Le dejó ver el recuerdo hasta que el recuerdo ocupó todo lo que antes era de la pelea.
 
-El alien no lo golpeó de inmediato. Le dio tiempo.
+El alienígena no lo golpeó de inmediato. Le dio tiempo.
 
 Eso fue lo más cruel.
 
@@ -382,7 +382,7 @@ Miyako cerró los ojos.
 
 Takumi no se movió.
 
-Miyako los abrió y no miró a nadie. Tenía las manos apoyadas en el borde de la mesa.
+Miyako abrió los ojos y no miró a nadie. Tenía las manos apoyadas en el borde de la mesa.
 
 El televisor se quedó encendido, sin señal. Nadie cambió de canal. Nadie se levantó. Sobre las rodillas de Yui, la tablet continuaba apagada. La casa estaba tan callada que se oía el zumbido del aparato y nada más.
 
@@ -396,7 +396,7 @@ Aoi apretó los puños.
 
 —Lo castigaron por amar a su familia.
 
-Ren no respondió.
+Ren no dijo nada.
 
 Porque sentía exactamente lo mismo.
 
@@ -420,7 +420,7 @@ Solo quería decirlo en voz alta.
 
 ***
 
-Cuando la transmisión se cortó, la misma pantalla vacía brilló en todo el planeta. Un parpadeo de estática y después nada. Nadie supo qué hacer con las manos. Nadie sabía si faltaba algo más o si aquello era todo.
+La misma pantalla vacía brilló en todo el planeta. Un parpadeo de estática y después nada. Nadie supo qué hacer con las manos. Nadie sabía si faltaba algo más o si aquello era todo.
 
 En una parada, una fila de gente sostenía el móvil delante de la cara y no lo bajaba. El autobús pasó de largo y nadie lo tomó.
 
@@ -560,7 +560,7 @@ La luz de la pantalla les blanqueó la cara a los dos.
 
 —¿Qué significa? —preguntó Aoi.
 
-Ren miró la Arena.
+Ren miró hacia arriba.
 
 —No lo sé.
 
@@ -568,7 +568,7 @@ Ren miró la Arena.
 
 —Ni a mí. Pero seguimos aquí.
 
-—¿Crees que la compatibilidad sea otra prueba? —preguntó Aoi.
+—¿Crees que la compatibilidad sea otra prueba? —insistió Aoi.
 
 —Probablemente.
 

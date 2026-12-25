@@ -1,11 +1,16 @@
 # CAPÍTULO 12 — Error de Selección
 
-**Arco:** 2 · **Momento:** Arena Día 1 (sábado) · **POV:** Ren · **Extensión:** 2.085 palabras
+**Arco:** 2 · **Momento:** Arena Día 1 (sábado) · **POV:** Ren · **Extensión:** 2.058 palabras
 
 > **Ampliación aprobada por el autor — 24/12/2026** (2.085 palabras; QA: 0
 > bloques duplicados, 0 problemas de formato; Arco 2: 15.525). Correcciones
 > de coherencia aprobadas («anillos y anillos»; Aoi cruza por la repisa) y
 > techos corregidos, sin canon nuevo. Ver `08` §8.
+>
+> **Revisión de línea aprobada por el autor — 25/12/2026** (2.085 → 2.058;
+> QA: 0 duplicados, 0 problemas de formato; Arco 2: 15.475). Restituido el
+> canon «Uniforme del colegio» (Mika va al mismo colegio que Aoi y Ren) y
+> pulido de línea, sin canon nuevo. Ver `08` §8.
 
 ## Función
 
@@ -21,6 +26,8 @@ Ren aparece sentado en **proximidad nivel 2**, demasiado cerca del centro; las g
 - Mika
 - Aoi
 - Yui
+- Miyako
+- Takumi
 - la figura enmascarada
 
 ## Secretos que siguen ocultos

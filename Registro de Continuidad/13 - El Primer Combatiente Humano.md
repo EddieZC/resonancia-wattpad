@@ -1,11 +1,16 @@
 # CAPÍTULO 13 — El Primer Combatiente Humano
 
-**Arco:** 2 · **Momento:** Arena Día 2 (domingo) · **POV:** Ren · **Extensión:** 2.056 palabras
+**Arco:** 2 · **Momento:** Arena Día 2 (domingo) · **POV:** Ren · **Extensión:** 2.057 palabras
 
 > **Ampliación aprobada por el autor — 24/12/2026** (2.056 palabras; QA: 0
 > bloques duplicados, 0 problemas de formato; Arco 2: 15.525). Techos
 > corregidos y ajustes de coherencia (anillos; tablet encendida; sin
 > re-presentación de nombres), sin canon nuevo. Ver `08` §8.
+>
+> **Revisión de línea aprobada por el autor — 25/12/2026** (2.056 → 2.057;
+> QA: 0 duplicados, 0 problemas de formato; Arco 2: 15.475). Contadores de
+> levantadas de Daichi limpiados y chaqueta en el resultado, sin canon nuevo.
+> Ver `08` §8.
 
 ## Función
 
@@ -22,7 +27,9 @@ Daichi Moriyama, policía táctico de veintiséis años, pelea contra un aliení
 - Mika
 - Aoi
 - Yui
+- Miyako
 - Takumi
+- la madre de Daichi
 - la figura enmascarada
 - el alienígena
 
@@ -39,7 +46,7 @@ Daichi Moriyama, policía táctico de veintiséis años, pelea contra un aliení
 
 ## Pistas sembradas
 
-“¿Si sabías cuándo detenerte?”.
+- "Si sabías cuándo detenerte." y el "Lo sabemos" de la figura al cierre del combate.
 
 ## Estado del mundo
 

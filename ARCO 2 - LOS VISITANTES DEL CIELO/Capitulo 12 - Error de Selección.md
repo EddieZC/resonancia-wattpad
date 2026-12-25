@@ -84,7 +84,7 @@ La pantalla repitió:
 
 Una chica se sentó a su lado.
 
-Cabello corto. Uniforme de otro colegio. Una calma sospechosamente competitiva.
+Cabello corto. Uniforme del colegio. Una calma sospechosamente competitiva.
 
 Se acomodó despacio, estudió la Arena y solo entonces lo miró, con la naturalidad de quien lleva un rato allí.
 
@@ -146,15 +146,9 @@ Mika tardó en responder.
 
 —Aoi hace lo mismo cuando entra a algún sitio. Mira dónde está la puerta. —Mika sonrió—. Yo ya estoy sentada.
 
-Mika no parecía preocupada. Parecía concentrada, como si el pánico fuera un lujo que no podía permitirse.
-
 Ren la miró de soslayo.
 
-—¿No tienes miedo?
-
-—Claro que tengo miedo. —Mika señaló la plataforma—. Pero si me quedo quieta, el miedo gana. Y no pienso darle esa satisfacción.
-
-A Ren no se le ocurrió nada.
+Mika mantenía la espalda recta, vigilando la plataforma como quien vigila una puerta.
 
 ***
 
@@ -164,7 +158,7 @@ En el salón, la pantalla era lo único encendido: Miyako con la taza, Yui con l
 
 La cámara de la Arena enfocó brevemente a Ren.
 
-La imagen tardó un segundo en encontrarlo entre las gradas de luz. Aoi contuvo la respiración y avanzó un paso.
+La imagen tardó un segundo en encontrarlo entre las gradas de luz. Aoi contuvo la respiración y se inclinó hacia delante.
 
 Yui abrió la boca.
 
@@ -214,7 +208,7 @@ Entonces Aoi vio a la chica sentada al lado de Ren.
 
 Se quedó inmóvil.
 
-Se inclinó inútilmente hacia la imagen. Reconoció el corte de pelo y el uniforme antes que la cara.
+Se inclinó inútilmente hacia la imagen. Reconoció el corte de pelo y el uniforme del colegio antes que la cara.
 
 —¿Mika?
 
@@ -242,13 +236,13 @@ Aoi se clavó las uñas.
 
 ***
 
-En la Arena, una figura alienígena apareció sobre el centro de la plataforma. Era la misma de la transmisión, pero ahora su presencia tenía peso real.
+En la Arena, la luz del centro cambió. Era la misma figura de la transmisión, pero ahora su presencia tenía peso real.
 
-La luz del centro cambió y la figura se formó sin bajar ni cruzar la Arena; el rumor de la multitud murió de golpe. Su voz llegó sin altavoz.
+La figura se formó sobre el centro de la plataforma sin bajar ni cruzar la Arena; el rumor de la multitud murió de golpe. Su voz llegó sin altavoz.
 
 —Humanos seleccionados para observación cercana —dijo—. Su posición no es castigo. Es lectura.
 
-Miles de murmullos recorrieron las gradas. Alguien se enderezó en su asiento. Ren se quedó con la palabra "lectura".
+Las caras de las gradas se volvieron hacia la plataforma. Alguien se enderezó en su asiento. Ren se quedó con la palabra "lectura".
 
 Ren levantó una mano sin pensarlo.
 
@@ -298,7 +292,7 @@ Ren cerró los ojos.
 
 —Perfecto —murmuró—. Ahora también soy un error con expediente.
 
-A Mika se le escapó un silbido bajo.
+A Mika se le escapó un chasquido de lengua.
 
 —Eso fue muy malo.
 
@@ -316,7 +310,7 @@ No eran combates todavía.
 
 Eran mediciones.
 
-Un hombre levantó una roca de entrenamiento bajo gravedad alterada. Los hombros le temblaban, y la piedra se detuvo a media altura.
+Un hombre levantó una roca de entrenamiento bajo gravedad alterada. Los hombros le temblaban, y la roca se quedó clavada a media altura, sin terminar de subir.
 
 Una chica resolvió una secuencia de luces mientras el suelo se abría bajo sus pies; sus manos iban más rápido que su miedo.
 
@@ -334,9 +328,7 @@ Ese hombre iba a fallar por respirar con prisa. Antes de que moviera un pie, Ren
 
 Aquella chica escondía mejor equilibrio del que parecía. Ren lo veía en los pies bien plantados y en que no apartaba los ojos de las luces.
 
-El holograma de la izquierda era señuelo.
-
-También leyó la calma del anciano y la quietud del niño.
+También leyó la calma del anciano ante un holograma que era señuelo, y la quietud del niño.
 
 Ren lo vio todo.
 
@@ -410,7 +402,7 @@ Ren la miró.
 
 —Pero lo parece.
 
-Ren no supo si eso era un cumplido.
+Casi sonaba a cumplido.
 
 ***
 
@@ -418,7 +410,7 @@ Al final de la jornada, los seleccionados fueron devueltos a sus hogares.
 
 El regreso fue igual que la ida: luz blanca y nada más. Las gradas se vaciaron.
 
-Ren apareció frente a su casa con cara de haber envejecido tres años.
+Ren apareció frente a su casa, junto a la reja, con cara de haber envejecido tres años.
 
 Las piernas le temblaban. Los oídos le zumbaban. Todo estaba igual, con la televisión encendida.
 
@@ -436,7 +428,7 @@ Era la primera vez que Ren lo oía admitirlo.
 
 Ren clavó la vista en su padre. El silencio de la casa confirmaba que esta vez nadie tenía un plan.
 
-Aoi había vuelto a su casa. Cruzó por la repisa y bajó hasta él antes de que la luz terminara de apagarse.
+Aoi cruzó por la repisa desde su casa y bajó hasta él antes de que la luz terminara de apagarse.
 
 Llegó con el jersey de la noche anterior y el pelo revuelto. Lo miró de arriba abajo, buscando quemaduras, sangre o algo roto. No encontró nada. Aun así, se le tensó la mandíbula.
 
@@ -464,7 +456,7 @@ Pensó en la pantalla, en las risas, en la palabra "lectura".
 
 —¿Y tú qué crees?
 
-Ren tardó en contestar.
+Ren se tomó su tiempo antes de contestar.
 
 La respuesta le costó porque no sabía si era cierta.
 

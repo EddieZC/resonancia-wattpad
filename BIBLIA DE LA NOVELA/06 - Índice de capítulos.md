@@ -350,7 +350,8 @@ que prepara su selección (cap. 12).
 ### 12. Error de Selección
 
 **Función:** llevar a Ren a la Arena y presentar a Mika como seleccionada.
-Ampliación aprobada por el autor (24/12/2026; 2.085 palabras).
+Ampliación aprobada por el autor (24/12/2026) y revisión de línea aprobada el
+25/12/2026 (2.058 palabras).
 
 **Resumen:** Ren aparece sentado en **proximidad nivel 2**, demasiado cerca del
 centro; las gradas suben en espirales de luz, “anillos y anillos”. Mika, la
@@ -371,7 +372,8 @@ confirmado (línea de registros de la Arena, sin fecha de pago fijada).
 ### 13. El Primer Combatiente Humano
 
 **Función:** mostrar la primera derrota humana y la lectura táctica de Ren.
-Ampliación aprobada por el autor (24/12/2026; 2.056 palabras).
+Ampliación aprobada por el autor (24/12/2026) y revisión de línea aprobada el
+25/12/2026 (2.057 palabras).
 
 **Resumen:** Daichi Moriyama, policía táctico de veintiséis años, pelea contra
 un alienígena que lo estudia y lo deja gastarse; la presentación menciona a su
@@ -389,8 +391,8 @@ registro de la lectura táctica (línea de registros de la Arena).
 ### 14. No Todo Es Pelear
 
 **Función:** ampliar la evaluación a estrategia, empatía y creatividad. Presentar
-a Haru Senda como competidor. Ampliación aprobada por el autor (24/12/2026;
-2.074 palabras).
+a Haru Senda como competidor. Ampliación aprobada por el autor (24/12/2026) y
+revisión de línea aprobada el 25/12/2026 (2.158 palabras).
 
 **Resumen:** La Arena anuncia que la fuerza física es una variable menor.
 Primera prueba (estrategia): el grupo cae en la trampa de la calle principal y
@@ -402,7 +404,8 @@ interfaz y el sistema anuncia “baja coordinación inicial”; Yui protesta por
 **“CANDIDATO PARA EVALUACIÓN COGNITIVA: EN OBSERVACIÓN.”** En la simulación
 táctica, Haru Senda pregunta por el tutorial (treinta segundos), juega mal la
 primera oleada, reordena todo en la segunda y gana la quinta atrayendo a los
-enemigos a la base apagada. La humanidad celebra. La pantalla marca
+enemigos a la base apagada. La humanidad celebra; una pantalla muestra la sala
+de los Aizaki y Takumi sonríe, casi invisible, y Ren lo ve. La pantalla marca
 **“COMPARACIÓN COGNITIVA DISPONIBLE.”**: el patrón de predicción de Ren
 coincidió en un **87 %** con el de Haru.
 
@@ -412,7 +415,8 @@ cap. 22); el candidato a evaluación cognitiva (línea de registros de la Arena)
 ### 15. Aoi También Fue Seleccionada
 
 **Función:** dar a Aoi un papel activo y una prueba emocional que la define.
-Ampliación aprobada por el autor (24/12/2026; 2.056 palabras); incluye el pago
+Ampliación aprobada por el autor (24/12/2026) y revisión de línea aprobada el
+25/12/2026 (2.019 palabras); incluye el pago
 del sondeo de evaluación (decisión del 23/12/2026).
 
 **Resumen:** Aoi es seleccionada a las 7:42 p.m. en la cocina de los Aizaki;
@@ -437,10 +441,12 @@ pagado (3:47 ↔ 3:07, misma señal); la llamada del hospital que Aoi no recoge
 ### 16. La Derrota que Duele de Verdad
 
 **Función:** cerrar el arco con Mateo Cruz y anunciar la siguiente fase.
-Ampliación aprobada por el autor (24/12/2026; 3.136 palabras, final de arco;
-7 escenas con 6 `***`, con la escena nueva E6 «El silencio»).
+Ampliación aprobada por el autor (24/12/2026, final de arco;
+7 escenas con 6 `***`, con la escena nueva E6 «El silencio») y revisión de
+línea aprobada el 25/12/2026 (3.077 palabras).
 
-**Resumen:** Mateo Cruz, soldado de veintidós años —el más tranquilo, no el más
+**Resumen:** Aoi observa desde su zona lateral, ya como espectadora
+seleccionada. Mateo Cruz, soldado de veintidós años —el más tranquilo, no el más
 fuerte; creció en una casa pequeña con una madre que trabaja doble turno y un
 hermano menor— pelea contra un alienígena pequeño y casi frágil que no lo vence
 con fuerza, sino con el recuerdo de su familia: la Arena proyecta su casa, su
