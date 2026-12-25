@@ -1,6 +1,11 @@
 # CAPÍTULO 8 — Algo Se Está Acercando
 
-**Arco:** 1 · **Momento:** Día 8-9 (lunes-martes) · **Narración:** omnisciente cinematográfica · **Foco predominante:** Ren · **Extensión:** 1.750 palabras
+**Arco:** 1 · **Momento:** Día 8-9 (lunes-martes) · **Narración:** omnisciente cinematográfica · **Foco predominante:** Ren · **Extensión:** 2.112 palabras
+
+> **Ampliación aprobada por el autor — 24/12/2026** (2.112 palabras; QA: 0
+> bloques duplicados, 0 problemas de formato; Arco 1: 20.415). Puesta en
+> escena y gestos dentro de las escenas existentes, sin canon nuevo.
+> Ver `08` §8.
 
 ## Función
 
@@ -8,7 +13,7 @@ escalar la crisis, cerrar la trama de la mudanza y preparar la llegada de las na
 
 ## Información nueva para el lector
 
-El lunes a la 1:03 a.m., el teléfono de Ren muestra el aviso “SINCRONIZACIÓN EN OBSERVACIÓN.” (sin cifra) y se apaga sin explicación. Durante el lunes escalan los fallos de comunicación: los perros ladran a la vez (7:14–7:19 p.m.), los pájaros abandonan los cables (7:26), un corte de señal tumba media red de la zona (7:31) y a las 8:00 p.m. la ciudad queda en silencio. A las 10:40 p.m., Ren y Aoi se saludan en silencio desde el pasillo exterior, ambos sin señal. A las 11:17 p.m., todas las pantallas muestran “MANTENGAN LA CALMA. INSTRUCCIONES EN CURSO.” en varios idiomas. A la 1:12 a.m. del martes, un zumbido grave de tres segundos viene del cielo. El martes, el colegio cancela las clases por emergencia nacional y, desde las 6:00 a.m., la televisión habla de trazas de objetos no identificados acercándose a la atmósfera. Ren dice a Takumi que no quiere mudarse y la empresa congela el traslado (no lo cancela). Aoi, sola porque su madre acompaña a su abuela en el hospital, toca la puerta de casa Aizaki (“Aoi no tocaba”) y se queda allí. A las 4:22 p.m., una transmisión desde la costa capta una sombra colosal y el reportero dice “No estamos solos”. Al anochecer, un estruendo sin nada a la vista deja la certeza de “Algo ya estaba aquí”. Aoi le pide a Ren que no finja que nada cambió; él responde “—No voy a fingir” (y ella pareció creerle un poco). Esa noche ve **SINCRONIZACIÓN: 1,7 %** en su teléfono y se lo muestra a Aoi; acuerdan contárselo a Takumi por la mañana.
+El lunes a la 1:03 a.m., el teléfono de Ren muestra el aviso “SINCRONIZACIÓN EN OBSERVACIÓN.” (sin cifra) y se apaga sin explicación. Durante el lunes escalan los fallos de comunicación: los perros ladran a la vez (7:14–7:19 p.m.), los pájaros abandonan los cables (7:26), un corte de señal tumba media red de la zona (7:31) y a las 8:00 p.m. la ciudad queda en silencio. A las 10:40 p.m., Ren y Aoi se saludan en silencio desde el pasillo exterior, ambos sin señal; Aoi entreabrió los labios y se detuvo, bajó el teléfono primero y Ren esperó un segundo más antes de hacer lo mismo. A las 11:17 p.m., todas las pantallas muestran “MANTENGAN LA CALMA. INSTRUCCIONES EN CURSO.” en varios idiomas. A la 1:12 a.m. del martes, un zumbido grave de tres segundos viene del cielo. El martes, el colegio cancela las clases por emergencia nacional y, desde las 6:00 a.m., la televisión habla de trazas de objetos no identificados acercándose a la atmósfera. Ren dice a Takumi que no quiere mudarse; Takumi solo responde "—Te escuché." y no pone condición ni fecha, y la empresa congela el traslado (no lo cancela). Aoi, sola porque su madre acompaña a su abuela en el hospital, toca la puerta de casa Aizaki ("Aoi no tocaba") y se queda allí; en la mesa, se sienta en la silla de al lado de Ren. A las 4:22 p.m., una transmisión desde la costa capta una sombra colosal y el reportero dice “No estamos solos”. Al anochecer, un estruendo sin nada a la vista deja la certeza de “Algo ya estaba aquí”. Aoi le pide a Ren que no finja que nada cambió; él responde “—No voy a fingir” (y ella pareció creerle un poco). Esa noche ve **SINCRONIZACIÓN: 1,7 %** en su teléfono y se lo muestra a Aoi; acuerdan contárselo a Takumi por la mañana.
 
 ## Información que conocen los personajes
 

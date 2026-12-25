@@ -1,177 +1,180 @@
-# Desarrollo editorial — Capítulo 05: "Lo Que Nunca Pudimos Decir"
+# Desarrollo editorial — Ampliación del Capítulo 05: "Lo Que Nunca Pudimos Decir"
 
-**Revisado:** `Revision IA/Arco 1 - Cap 05/borrador.md` (1.478 palabras; idéntico al capítulo definitivo `ARCO 1 - EL CIELO ANTES DE ROMPERSE/Capitulo 05 - Lo Que Nunca Pudimos Decir.md`).
-**Contexto de contraste:** en la carpeta no hay `plan.md` ni prompt, así que se evalúa contra `06` (ficha del cap. 5), `05` (Arco 1), `Registro de Continuidad/05 - Lo Que Nunca Pudimos Decir.md`, `01`, `07`, `08` (§1, §4, §5, §6, §8, §9.2) y los capítulos definitivos 4, 6, 7 y 8.
+**Revisado:** `Revision IA/Arco 1 - Cap 05/borrador.md` (493 líneas; **2.111 palabras**; 8 escenas; 7 separadores `***`; encabezado de 3 líneas + `---`; cierre `Continuará…`).
+**Cotejado con:** definitivo `ARCO 1 - EL CIELO ANTES DE ROMPERSE/Capitulo 05 - Lo Que Nunca Pudimos Decir.md` (463 líneas; 1.858 palabras), `plan.md` (tramos A–G, §4 intocables, §7 criterios de aceptación), `acuerdos-lote-1.md`, `desarrollo-v3.md` y `continuidad-pre-lote1.md` (rondas cerradas; no se reabren), `BIBLIA DE LA NOVELA/` `01`, `02`, `04`, `05` (Arco 1), `06` (entrada 5 y vecinas), `07`, `08` (§1, §2, §5, §6, §8, §9.2), `09`, ficha `05` y capítulos definitivos 4, 6, 7 y 8.
+**Fecha:** 23/12/2026. **Este archivo no modifica el borrador ni ninguna otra fuente.**
 
 ---
 
 ## 1. Veredicto general
 
-Capítulo funcional y bien cerrado. Introduce la mudanza, deja la confesión de Aoi cortada a mitad de forma creíble y cierra con el 1,1 % que Ren no ve; el episodio está completo y no adelanta nada que no deba. **Sin bloqueantes.** Sin embargo, hay tres asuntos graves, y el primero es el más importante de todos: Aoi nombra "su confesión" en voz alta y el título del capítulo deja de ser verdad. Además, la estructura de escenas está sobreseparada y la luz sobre la Luna entra y se va sin que nadie la mire. La extensión (1.478 palabras) no es un defecto en sí: el problema no es que falte texto, sino que sobra fragmentación.
+**Sin bloqueantes, sin graves, sin medios.** El borrador es la ampliación limpia del definitivo aprobado: quince líneas nuevas de narración (cero réplicas nuevas) que ejecutan los tramos A–G del plan en sus anclajes exactos, conservan literalmente todos los intocables de §4 y dejan las 8 escenas y los 7 `***` sin tocar. La longitud real (2.111 palabras; +253 sobre 1.858) cae dentro de la banda de trabajo 2.050–2.150 y del rango vigente 2.000–2.500, sin relleno: cada añadido es gesto o puesta en escena con una función concreta. La apertura, la caminata, la luz de tres segundos sobre la Luna, la confesión interrumpida, la alerta, la puerta y el gancho del 1,1 % siguen intactos en su peso y su colocación. Quedan **seis mejoras opcionales de pulido** (todas MENOR), concentradas en ecos de redacción entre líneas contiguas; ninguna toca hechos, canon ni voz.
 
 ---
 
-## 2. Cumplimiento de la función y de los objetivos
+## 2. Cumplimiento del plan y de los acuerdos
 
-**Escenas y beats que piden `06` y la ficha 05 — todos presentes:**
+### 2.1. Longitud y composición
 
-- Takumi anuncia la oferta fuera del país (escena 1: "—Me ofrecieron un puesto fuera del país", "Corea o Canadá", "Finales de verano").
-- Aoi se entera esa misma tarde y camina con Ren por el barrio; le pide que no desaparezca sonriendo (escenas 2–3: "—No desaparezcas sonriendo como si no doliera.").
-- Esa noche Takumi aclara que la decisión no está tomada (escena 4: "—No sin ustedes.").
-- Al día siguiente Aoi prepara su confesión; Yui y la rutina familiar la interrumpen (escenas 5–7).
-- Solos en la cocina, una alerta global corta la frase en mitad (escena 8: "—Y no es solo por costumbre. Es porque—").
-- El teléfono de Ren marca 1,1 % y él no lo ve (escena 10: "**SINCRONIZACIÓN: 1,1 %**" / "Ren no la vio.").
-- Siembra de la ficha ("la promesa de avisar y la confesión que queda pendiente"): está ("—Si te vas… avísame de verdad." → "—Te lo prometo.").
+- **Cifra verificada:** 1.858 (definitivo) + **253** (suma exacta de los 15 añadidos) = **2.111 palabras**. Banda objetivo 2.050–2.150 (objetivo 2.100 ±50): **cumple**. Rango vigente 2.000–2.500 y techo interno 2.250: **cumple**.
+- **Diferencia contra el definitivo:** solo 15 líneas insertadas (más sus 15 líneas en blanco: 463 + 30 = 493 líneas). Todas son narración; **ninguna réplica nueva ni réplica alterada**. No hay eliminaciones ni cambios de texto en lo publicado.
 
-**Función en `05` y `06`:** cumplida. Los días (jueves-viernes, Días 4–5) cuadran con `08` §9.2 y con el encadenado del arco: el 4 termina el miércoles por la noche con el 0,9 %; el 6 abre el sábado por la mañana. No se rompe continuidad de hechos con el 4 ni con el 6–8 (la oferta sigue abierta; el traslado se congela en el 8; las visitas del video suben de 40.000 a 200.000, plausible; el beat de la abuela es el único eco problemático, ver hallazgo 7).
+| Tramo | Insertado en borrador | Palabras | Qué hace (visible) | Objetivo de `07` |
+|---|---|---:|---|---|
+| A1 | l. 65 (entre 63 y 67) | 24 | la broma cae, a Yui se le borra la sonrisa y deja el control | 2, 4; puente a 69 |
+| A2 | l. 95 (entre 93 y 97) | 23 | Takumi vuelve a la carpeta sin abrirla; nadie se levanta; caja vacía | 1, 2, 4 |
+| B1 | l. 115 (entre 113 y 117) | 24 | Aoi camina medio paso por delante; el celular apagado en la mano | 2, 4 |
+| B2 | l. 149 (entre 147 y 151) | 20 | interior de Ren: los lugares no se mueven, dejan de ser suyos | 2, 4, 6 |
+| C1 | l. 187 (entre 185 y 189) | 17 | Takumi entra en penumbra; puerta entornada y luz del pasillo | 2, 4 |
+| C3 | l. 219 (entre 217 y 221) | 21 | Takumi sale tras cerrar la ventana, sin comentar la luz | 2, 5 |
+| D1 | l. 233 (entre 231 y 235) | 12 | Aoi repite los tres pasos con el puño cerrado | 1, 2 |
+| D2 | l. 249 (entre 247 y 251) | 14 | Aoi ve los hombros de su madre y no dice más | 2, 4 |
+| D3 | l. 255 (entre 253 y 257) | 12 | los dos bentos ya envueltos en la encimera | 1, 4 |
+| E1 | l. 301 (entre 299 y 303) | 24 | Aoi pasa la mejor parte de su bento al de Ren sin decir nada | 2, 4 |
+| E2 | l. 317 (entre 315 y 319) | 10 | Aoi levanta la taza, sopla el té y no bebe | 2, 4 |
+| E3 | l. 325 (entre 323 y 327) | 11 | teléfono boca abajo; suelta el aire despacio | 2, 6 |
+| F1 | l. 369 (entre 367 y 371) | 10 | en la sala, la televisión bajita | 4, 5 |
+| F2 | l. 427 (entre 425 y 429) | 10 | el agua corre en el fregadero y nadie la cierra | 4, 5 |
+| G1 | l. 441 (entre 439 y 443) | 21 | barbilla en alto, dedos en la correa; sostener el tono cuesta | 2, 4, 5 |
 
-**Objetivos de `07` cumplidos: 5 de 7.**
+- **Decisiones aprobadas (`acuerdos-lote-1.md`):** sí a la entrada/salida de Takumi (C1, C3), al bento compartido (E1), a los dos bentos en la encimera (D3) y a la TV bajita (F1). Todas presentes.
+- **Opcionales B3, C2 y F3:** **correctamente omitidos**. El plan condicionaba su aplicación a que el conteo quedara por debajo de 2.050; con 2.111 no procede.
+- **Anclajes:** todos respetados (63→67, 91→97, 109→117, 141→151, 177→189, 207→221, 219→235, 233→251, 237→257, 281→303, 295→319, 301→327, 343→371, 399→429, 411→443). Donde el plan fijó «antes/después» con una línea publicada en medio, el añadido se colocó en el hueco indicado.
+- **Intocables (§4 y §7.2):** conservados literalmente. Verificado por lectura completa del borrador frente al definitivo: apertura 9–19; oferta 21–63 y 67–93 (incluidos «—No lo decidiremos sin ustedes.» / «—Pero ya está sobre la mesa.» / «—Sí.»); caminata 99–113, 117–147 y 151–173 (cartel «Se busca dignidad de Ren», «—Tienes derecho.», «El rey de "no fue nada".», «—No desaparezcas sonriendo como si no doliera.» / «—Lo haces todo el tiempo.», «—Te lo prometo.»); noche 177–217 y 221 (incluidos «—No sin ustedes.», «—No sé qué quiero.», «—Entonces piensa rápido. El mundo también se está moviendo.», «Estaba entreabierta…», «se sostuvo tres segundos completos antes de apagarse», «Takumi no se movió del escritorio.», «—Cierra la ventana —dijo.», clic del pestillo y «La habitación volvió a ser una habitación…»); lista 225–231; madre y tabla I.R. 235–247 y 257 (incluidos «—Voy a quedarme hasta que terminen las pruebas… Quizá tarde.», «—Yo me encargo de la casa.», «—Y no te instales en la de los Aizaki.», «—No prometo imposibles.» y «La fila de Ren seguía sin clasificación.»); visita 263–299, 303–315, 319–323, 327–361 (banter, té de Miyako con «un segundo de más», celular, lápiz y «*Ahora.*», grito de Yui, «El momento murió de forma ridícula.», «—Voy a demandar a tu hermana.» / «—Haz fila.», discurso de Yui y «—Que no nos vayamos»); cocina 365–425 y 429–433 (incluidos «Pensó en la mudanza…», «—No quiero que te vayas», «Aoi dejó el vaso que estaba secando.», «—Y no es solo por costumbre. Es porque—», `**ALERTA GLOBAL**`, `**"Interferencias simultáneas en redes satelitales. Mantengan la calma."**`, «tres nodos internacionales», «La frase de Aoi se rompió en medio.» y «El resto no salió.»); puerta 437–473 (incluidos «mi gran discurso», «—Mañana —dijo—. Paso tres.» y «—Todavía —respondió.»); cierre 477–493 («**SINCRONIZACIÓN: 1,1 %**», «Ren no la vio.», «Estaba mirando la ventana de Aoi.», `Continuará…`).
 
-| Objetivo | Cómo se cumple |
-|---|---|
-| Avanzar la historia | La oferta de Takumi con "plazo corto de respuesta" queda sobre la mesa; la alerta por interferencias satelitales y la luz lunar escalan la anomalía; el 1,1 % avanza el registro. |
-| Desarrollar personaje | Aoi: el miedo a que Ren se vaya la vuelve atrevida y a la vez la frena (la lista, el vaso que seca sin mirar). Ren: "—Lo haces todo el tiempo." lo expone sin humillarlo. Takumi: "—No sin ustedes." / "—Entonces piensa rápido. El mundo también se está moviendo." |
-| Fortalecer relaciones | Ren–Aoi (la caminata, la promesa, la cocina, "—Gracias por quedarte siempre." / "—Todavía."); la familia Aizaki en dos comidas y una noche, con Yui y Miyako funcionando como ancla. |
-| Preparar conflicto futuro | La mudanza no decidida; la alerta global; la luz sobre la Luna; la confesión pendiente. |
-| Generar misterio | El 1,1 % que solo ve el lector; la alerta; el brillo "fijo, detrás de las nubes". Cada señal abre pregunta sin responderla. |
-| (Resolver parcialmente uno anterior) | Paga el gesto del cap. 4: allí Ren no escribió "_Te lo prometo._"; aquí se lo dice a Aoi en voz alta. Buen encadenado. |
+### 2.2. Función en `06`/`09` y objetivos de `07`
 
-Quedan fuera, con razón, "mostrar una regla nueva del mundo" (el arco está en registro pasivo: la alerta y la luz lunar son señales, no reglas) y "resolver un conflicto anterior" en sentido pleno (solo se paga la promesa del 4). El balance de tono de `01` (drama + slice of life + pizca de misterio, sin acción) es el adecuado para un capítulo de "últimos días de normalidad".
-
-**"Lo que NO debe revelarse":** respetado. No se explica qué mide la sincronización, no se nombra la Arena ni la evaluación, la alerta queda como señal. Aoi no dice qué iba a confesar (pero sí nombra el hecho; ver hallazgo 1).
+- **Función de `06`/`09` (introducir la mudanza y la confesión interrumpida de Aoi):** sigue cumplida íntegra; los añadidos no cambian hechos, ni el orden causal, ni el conocimiento de ningún personaje.
+- **Objetivos de `07`: 6 de 7** (el mismo balance que la v3: uno de ellos, «resolver parcialmente un conflicto anterior», es parcial). Fuera, con razón, «mostrar una regla nueva del mundo» (registro pasivo). Los añadidos **refuerzan** 1 (la oferta sigue sobre la mesa), 2 (Yui, Takumi, Aoi, Ren), 4 (familia y vínculo Ren–Aoi), 5 (la luz y la alerta quedan en gesto, sin explicación) y 6 (presión de la mudanza y de la confesión). No introducen regla, cifra, hora, nombre ni lugar nuevos.
+- **«Lo que NO debe revelarse»:** respetado. La palabra «confesión» sigue solo en la narración (l. 225); nadie la pronuncia; nadie dice «te quiero» ni «me gustas»; no aparecen Arena, Observadores, Vacío, símbolo, Lyra, Mika, Haru, llaveros, glitch global, accidente, 3:07/3:47, los satélites del cap. 2 ni explicación de la Luna.
 
 ---
 
 ## 3. Ritmo
 
-- **Apertura bien calibrada:** la escena familiar de la oferta es la más larga (~330 palabras) y es la que carga el conflicto; entra por imagen y no por explicación.
-- **Choque de proporciones:** el capítulo tiene **10 escenas y 1.478 palabras** (≈148 palabras por escena). A partir de la escena 5 hay seis microescenas seguidas (casa Kanzaki → llegada con bentos → tarde resumida → platos → puerta → ventana). Cada una tiene su beat, pero juntas se leen como una secuencia de estampas; el lector apenas entra en una escena y ya hay un `***`.
-- **Dónde se apresura:** la tarde del viernes está contada en dos líneas de resumen ("La tarde siguió con una rutina imposible de odiar.") más una lista ("Yui gritaba por una partida injusta. Ren fingía que estudiaba. Aoi lo corregía de verdad. Miyako repartía té y los observaba de reojo.") y una generalización ("Cada vez que Aoi intentaba hablar en serio, algo la frenaba. El ruido. La gente. Sus propios nervios."). Es el único momento que se *cuenta* en vez de mostrarse, y justo donde el capítulo debía acumular presión de la confesión.
-- **Dónde se arrastra:** no hay relleno. No hay repetición literal de bloques de 3+ líneas de diálogo con otros capítulos (comprobado a mano contra 4 y 6–8).
-- **Extensión:** 1.478 palabras, 22 por debajo del suelo del rango normal (1.500–2.200). `07` dice expresamente que el rango es referencia de ritmo y que un capítulo corto está bien si contiene un episodio completo: **este capítulo lo contiene**. No debe alargarse por cuota. Ver §8.
+- **No afloja la apertura:** A1 (l. 65) es una pausa de una línea antes de que Yui pase al video; no alarga la broma ni la explica, y conserva el arranque por imagen (l. 9–19). A2 (l. 95) es el cierre visual de la escena antes de «La honestidad de su padre dolió más que una mentira.»; la línea final sigue pegando porque el gesto (manos sobre la carpeta, caja vacía) la alimenta en vez de resumirla.
+- **No afloja el cierre del 1,1 %:** 477–493 quedan intactos; los añadidos de la puerta (G1) solo se interponen entre la réplica de Aoi y «Ren parpadeó.», no tocan «Porque si volteaba, quizá lo decía todo.» ni «—Todavía —respondió.».
+- **La tarde del viernes y la alerta no se vuelven volcado:** E1–E3 son tres gestos de una línea (24+10+11 palabras) dentro de una escena que ya tenía tres interrupciones; no añaden una cuarta, ni réplicas, ni explicación. F1 (TV bajita) y F2 (agua corriendo) son dos líneas de puesta en escena que sostienen la geografía y la imagen fija del corte, sin tocar el bloque exacto de la alerta.
+- **No hay relleno:** ningún añadido resume lo ya dramatizado, repite información conocida ni alarga la espera sin conflicto. El reparto de palabras por zona de tensión sigue siendo el mismo (la caminata y la cocina son los picos; los añadidos se colocan en los valles para cargarlos de gesto).
+- **¿Se cuenta dos veces el mismo episodio o un intercambio de otro capítulo?** No. Cotejado contra los caps. 4, 6, 7 y 8: el bento compartido, el té que no se bebe, la TV bajita y el agua del fregadero no tienen equivalente en los vecinos. El «té» de Aoi (l. 317) paga el «—Té. Que se enfría.» ya existente (l. 311) y no calca el «Miyako sirvió té para todos, pero apenas probó el suyo» del cap. 6 (l. 181). Los tres ecos léxicos que sí se detectan están en §8 y son opcionales.
 
 ---
 
 ## 4. Tensión y emoción
 
-- **Los picos funcionan.** La caminata ("—Tienes derecho.", "El rey de "no fue nada"", "—No desaparezcas sonriendo como si no doliera." / "—Lo haces todo el tiempo.") es la mejor página del capítulo: Aoi frontal y perceptiva, Ren desarmado pero no derrotado, y el reproche nace del cariño. La cocina ("Agua tibia. Luz baja. Silencio raro." + "Pensó en todos los años entrando por su ventana, robándole comida…") sostiene la tensión hasta el corte, que está bien colocado.
-- **Los valles tienen motivo.** El humor de Yui y Miyako alivia sin cortar: la interrupción del lápiz ("El momento murió de forma ridícula.", "—Voy a demandar a tu hermana." / "—Haz fila.") es comedia con función (retrasa la confesión). Es correcto que la tarde caiga: la confesión no es una urgencia física.
-- **Lo que se desinfla:** (a) la luz sobre la Luna no eleva nada porque nadie reacciona (hallazgo 3); (b) la salida de Aoi en la puerta ("mi confesión fue derrotada…") le quita peso al corte (hallazgo 1); (c) la tarde resumida no acumula; cuando llega el momento de los platos, la presión se ha ganado sobre todo con el monólogo interior, no con lo vivido.
-- **Romance lento:** avanza un paso (de la promesa a "No quiero que te vayas" y "Es porque—") y no resuelve; correcto para el arco. Aoi es mandona y cariñosa sin volverse sumisa ("—No prometo imposibles."); Ren es reservado con humor seco y sin arrogancia ("—Hola para ti también.", "—Eso explica mi trauma."). La excepción de carácter es el hallazgo 1.
-- **Acción:** no hay; el capítulo no la necesita.
+- **Los picos siguen en su sitio:** la caminata (l. 113–173), la habitación con la luz (l. 211–221), la cocina (l. 365–433) y la puerta (l. 437–473) conservan sus réplicas y su orden. Los añadidos no interrumpen ninguna réplica: en todos los casos van entre párrafos, no dentro de un intercambio.
+- **Los gestos nuevos ganan lo que el plan buscaba:** la sonrisa de Yui que se borra (65) evita el salto brusco del chiste al video; la mano de Takumi sobre la carpeta (95) cierra la oferta sin discurso; el celular que Aoi gira y guarda sin encenderlo (115) muestra su nervio sin decirlo; el «Si su familia se iba…» (149) da a Ren un interior propio antes de la promesa; la entrada y salida de Takumi (187/219) enmarcan «Cierra la ventana» y «La habitación volvió a ser una habitación»; el bento compartido (301), el té que no bebe (317) y el teléfono boca abajo (325) hacen visible la ansiedad de Aoi sin nombrar la confesión.
+- **La confesión interrumpida sigue siendo el golpe:** «—No quiero que te vayas», «Aoi dejó el vaso que estaba secando.» y «—Y no es solo por costumbre. Es porque—» quedan intactos y sin nada nuevo entre ellos; F2 («En el fregadero, el agua corría y nadie la cerró.») cae después de «La frase de Aoi se rompió en medio.» y antes de «Ren la miró, todavía esperando el resto.», con lo que el «El resto no salió.» final no pierde filo.
+- **Voces:** Ren sigue reservado, seco y sin presumir (no decide la mudanza; su interior en 149 es una duda, no una queja). Aoi sigue frontal, mandona y cariñosa, no sumisa: dar la mejor parte del bento sin dejarle protestar (301), mirar los hombros de su madre y callarse (249) o sostener la broma en la puerta (441) encajan con ella; no nombra la confesión. Miyako conserva su única réplica de té y no adivina nada; Takumi no gana réplicas y sus gestos pesan; Yui sigue siendo la de 13 años, gamer y sarcástica (65 la humaniza al dejar el control: humor que tapa ansiedad); no hay personajes nuevos ni Mika/Haru.
+- **Romance lento:** sin cambio de ritmo; no se resuelve ni se adelanta. El bento (301) es cuidado, no declaración.
 
 ---
 
-## 5. Misterio y arco
+## 5. Estructura y escenas
 
-- El arco avanza en las dos líneas que importan: la mudanza pasa de "no decidida" a "pensarla rápido" (presión que el 8 cobra) y la anomalía exterior pasa de los pulsos del 4 a una **alerta global con interferencia de satélites** y a una **luz sobre la Luna** observada desde la ventana de casa.
-- La respuesta (alerta) abre pregunta (¿quién la emite?, ¿por qué ahora?) y la deja; el 1,1 % sigue en la lógica del 4 ("Si ya pasaste el 1 %…"). Correcto: no se explica nada.
-- La luz sobre la Luna **no está sembrada con consecuencias** (hallazgo 3); es la única pieza del misterio que entra y sale sin dejar huella en los personajes.
-- Nota de proceso: `08` §6 (pistas plantadas) no tiene entrada del capítulo 5: salta del 4 al 7. La siembra sí figura en la ficha de `Registro de Continuidad/` y en `06`, pero convendría que el Orquestador pase al Archivista la conveniencia de añadir la entrada (promesa de avisar + confesión pendiente + luz lunar).
-
----
-
-## 6. Formato y densidad (detección rápida)
-
-- Encabezado de 3 líneas con guion corto y `---` posterior: correcto (`## Capítulo 05 - Lo Que Nunca Pudimos Decir`).
-- 9 separadores `***` (10 escenas); cierre `Continuará…` en línea propia y sin negrita; comillas rectas en todas partes ("se busca dignidad de Ren", "no fue nada"); sin comillas tipográficas; sin diálogos sin raya; sin chat; mensajes de sistema en negrita con comillas rectas (`**"Interferencias simultáneas en redes satelitales. Mantengan la calma."**`); `1,1 %` con coma y espacio antes del signo. El formato está limpio.
-- **Techo de densidad:** `Como si…` aparece **3 veces** (l. 101 "como si ya te fueras", l. 149 "como si no doliera", l. 221 "como si vivieras ahí"), por encima del techo de ≤ 2,5 de `07`. `Demasiado + adj.`, `por primera vez` y `…en el pecho`: 0. No hay bloques de diálogo duplicados.
-- Repetición retórica dentro de la misma escena: "Nadie se rió del todo." (l. 35) / "Nadie se rió esta vez." (l. 75).
+- **8 escenas, 7 `***`** en las mismas líneas de siempre respecto al contenido (borrador 99, 175, 223, 261, 363, 435, 475); ningún `***` nuevo, ningún `---` en el cuerpo. Cada separador sigue marcando un cambio real de tiempo, lugar o foco.
+- **Foco por secuencia:** escenas 1–3 y 8 en Ren; escena 4 en Aoi; escena 5 externa/externa con Ren y Aoi; escena 6 en Aoi hasta la alerta; escena 7 externa con el cierre interior de Aoi. Los añadidos respetan ese foco: ninguno mete pensamiento de Miyako, Yui o Takumi; B2 es el único interior nuevo (Ren, en su escena) y G1 describe un esfuerzo observable de Aoi.
+- **Sujetos y pronombres:** los añadidos con dos o más personajes en la misma línea llevan sujeto explícito (Aoi, Takumi, «A Yui», «nadie»); no hay pronombres ambiguos que obliguen a releer.
+- **Transiciones y gancho:** la cena→platos, platos→puerta, puerta→cierre y el cierre «Ren no la vio. / Estaba mirando la ventana de Aoi.» conservan el encadenado. No se añade «Continuará…» decorativo: el cierre sigue siendo el 1,1 % no visto.
 
 ---
 
-## 7. Hallazgos (por gravedad)
+## 6. Misterio y arco
 
-### 1. GRAVE — Aoi nombra "su confesión" en voz alta y el no dicho se vuelve dicho
-
-**Cita:** "—Bueno, mi confesión fue derrotada por infraestructura global." / "—Hace rato ibas a decir algo." / "—Sí. Que eres pésimo lavando platos."
-
-**Qué falla:** la línea nombra explícitamente como "confesión" lo que el título, la ficha 05 y `06` dan por no dicho, y lo hace delante de Ren. Aunque ella lo cubra con una broma, Ren ya sabe que era una confesión, lo que deja la trama pendiente reducida a "¿qué me iba a confesar?" y choca con el cap. 7 ("Ren quiso preguntarle qué quería decirle realmente."), donde se supone que él todavía no tiene el hecho confirmado. También va a contrapelo de `02` ("Le cuesta confesarse porque teme perder lo que ya tiene con Ren"): una chica que apenas se atreve a empezar la frase no la etiqueta de "confesión" en cuanto se la cortan.
-
-**Sugerencia:** conservar el tono burlón y la huida hacia la broma, pero quitar el sustantivo. Que Aoi aluda a "lo que iba a decir" o a "mi discurso" sin nombrar el tipo de declaración; que Ren pida el resto y ella desvíe sin confirmar nada; así el lector y Ren se quedan con la duda y el título sigue siendo cierto.
-
-### 2. GRAVE — El `***` parte una escena continua y el capítulo queda sobreseparado
-
-**Cita:** "—Mira quién habla de derechos emocionales. El rey de "no fue nada"." / `***` / "Se sentaron frente a la cancha de primaria."
-
-**Qué falla:** no hay cambio de lugar, tiempo ni conciencia: la escena anterior ya los llevaba "frente a la cancha de primaria" (l. 105) y el corte los deja sentados allí mismo, en el mismo paseo. `07` reserva `***` para cambios amplios de lugar, tiempo o conciencia; aquí solo fragmenta el mejor intercambio del capítulo (escena 2 → 3) y obliga al lector a reconstruir que todo era continuo. En conjunto, 10 escenas en 1.478 palabras; las escenas 5–10 encadenan microescenas de una sola nota y el ritmo se vuelve entrecortado.
-
-**Sugerencia:** eliminar el `***` de la l. 135 y fusionar las escenas 2 y 3 en una sola caminata (ya está dividida solo por el corte). Valorar también absorber la escena 7 (la tarde resumida) dentro de la 6 o la 8, de modo que el capítulo quede en 7–8 escenas; el resto de separadores corresponden a cambios reales de tiempo y lugar y deben quedarse.
-
-### 3. GRAVE — La luz sobre la Luna no produce reacción ni consecuencia
-
-**Cita:** "Al decirlo, ambos miraron por la ventana. Sobre la Luna, una luz geométrica se encendió y se sostuvo tres segundos completos antes de apagarse." / "Ren miró la ventana vacía y recordó las carpetas sobre la mesa del comedor."
-
-**Qué falla:** es la única señal del misterio del capítulo y pasa como una acotación decorativa. Takumi y Ren —que a estas alturas saben del video en la Luna, de los 47 pulsos de Yui (cap. 4) y de la tabla I.R.— miran una luz geométrica que se sostiene tres segundos sobre la Luna y no dicen nada, no se mueven, no se miran. El párrafo siguiente vuelve a las carpetas como si no hubiera ocurrido. El golpe que debía responder a "el mundo también se está moviendo" se queda sin eco y el lector lo lee como una frase suelta; además "ventana vacía" refuerza que nadie está mirando, cuando el texto acaba de decir que ambos miraban.
-
-**Sugerencia:** añadir después de la luz una reacción mínima sin explicación (que los dos se queden hasta que se apaga, que Takumi diga algo breve o no diga nada y cierre la cortina, que Ren cuente los segundos), y sustituir la línea redundante "Ren miró la ventana vacía y recordó las carpetas…" por el residuo de esa reacción. Cuidar que la luz siga siendo una luz sostenida y no tres pulsos: los tres pulsos son del cap. 6.
-
-### 4. MENOR (prioridad alta) — La "caja de cartón" de la apertura no aparece en la escena
-
-**Cita:** "La noticia no llegó en una cena solemne. / Llegó en una caja de cartón." → "vio a Takumi organizando documentos sobre la mesa del comedor. / Pasaporte. Contrato. Certificados. Carpetas con etiquetas nuevas."
-
-**Qué falla:** la mejor línea de la apertura promete un objeto y la escena muestra carpetas sobre el comedor, sin caja a la vista (y la l. 37 dice "carpeta principal"). El lector busca la caja y no está; la imagen fuerte se queda en metáfora.
-
-**Sugerencia:** pagar la caja con un solo detalle visual en la escena: la caja de cartón abierta y vacía en el suelo o junto a una silla, con los documentos ya repartidos sobre la mesa. No hace falta más; quita ambigüedad sin alargar.
-
-### 5. MENOR (prioridad alta) — La tarde del viernes se resume, Yui grita dos veces y "desde la sala" confunde el espacio
-
-**Cita:** "La tarde siguió con una rutina imposible de odiar. / Yui gritaba por una partida injusta. Ren fingía que estudiaba. Aoi lo corregía de verdad. Miyako repartía té y los observaba de reojo." … "Entonces Yui gritó desde la sala:"
-
-**Qué falla:** (a) la única escena que debía acumular la presión de la confesión se cuenta en resumen, con una frase explicativa encima ("El ruido. La gente. Sus propios nervios."); (b) el grito de Yui ya estaba en la l. 277 y se repite en la l. 285-287; (c) la escena 6 sitúa la acción en la sala ("Ren, sentado en la sala con apuntes", "Yui apareció detrás del sofá"), así que "desde la sala" no indica ningún movimiento: no se sabe si están en la sala, el comedor o la cocina.
-
-**Sugerencia:** sustituir el resumen por una interrupción concreta (un intento fallido de Aoi cuando entra Miyako, otro cuando Yui aparece, y el "ahora" del lápiz como tercero), eligiendo un espacio único y verificando que los gritos procedan de un lugar que no sea el mismo donde están los dos. No añadir texto después del resumen: reemplazarlo. Es el único sitio donde una expansión con sustancia está justificada (ver §8).
-
-### 6. MENOR (prioridad alta) — La alerta global repite la puesta en escena del capítulo 8
-
-**Cita (cap. 5):** "Las pantallas de la casa se encendieron solas." / "**"Interferencias simultáneas en redes satelitales. Mantengan la calma."**" / "Miyako quedó inmóvil con el control remoto en la mano." — Frente a (cap. 8): "Todas las pantallas de la casa parpadearon." / "**"MANTENGAN LA CALMA. INSTRUCCIONES EN CURSO."**" / "Miyako soltó el control remoto."
-
-**Qué falla:** dos noches después el lector ve el mismo cuadro (pantallas encendidas solas, texto en blanco con "mantengan la calma", Miyako con el control remoto en la mano), y no en escalada sino en calco. El motivo de las pantallas que se encienden puede ser una serie deliberada del arco (casa → casa → barrio), pero el objeto y el gesto de Miyako son idénticos y desgastan el del 8, que es el que tiene peso de crisis.
-
-**Sugerencia:** cambiar en este capítulo la vía de la alerta y reservar la imagen de Miyako y el control remoto para el 8: que la alerta llegue por la televisión que Takumi ya estaba mirando o por la tablet de Yui y los teléfonos a la vez, con otro gesto para Miyako. El contenido de la alerta puede quedarse como está.
-
-### 7. MENOR — El beat de la abuela repite el del capítulo 2 y anuncia el del 6
-
-**Cita:** "La mañana empezó mal porque su madre salió temprano para acompañar a su abuela a una revisión médica." / "—No es nada grave —le dijo desde la puerta—." / "Mi mamá dice que está bien, pero siempre dice eso cuando quiere que no me preocupe." — Frente a (cap. 2): "Su madre ya había salido con su abuela para unas 'revisiones rutinarias'." / "Era la forma elegante que tenían los adultos de decir: / _No te preocupes._" — Y (cap. 6): "—Dicen que no es nada. Siempre dicen eso."
-
-**Qué falla:** el mismo episodio (madre sale con la abuela, los adultos dicen que no es nada, Aoi desconfía de la versión adulta) se cuenta en el 2, dos veces en el 5 (la carta de la madre y la réplica de Aoi) y otra vez en el 6. En este capítulo no aporta información nueva ni avanza la confesión; la primera reiteración gasta la tercera.
-
-**Sugerencia:** en el 5, conservar la salida de la madre (hace falta para que Aoi quede sola y para la alarma que luego reprime la confesión) pero quitar la formulación duplicada: que el motivo de la salida sea concreto y distinto (p. ej. los resultados de las pruebas, no "una revisión"), y que la desconfianza de Aoi se vea por un gesto en vez de repetir "siempre dice eso". La línea del cap. 6 debe quedar como la única con esa formulación.
-
-### Otros menores (una línea, sin bloquear)
-
-- "Ren supo que su semana acababa de complicarse." (l. 25), "El silencio ocupó toda la sala." (l. 51), "Ese gesto dejó a Aoi más vulnerable de lo que quería admitir." (l. 229), "El mundo acababa de robarle el valor." (l. 361): cuatro líneas que explican lo que la escena ya muestra; convendría eliminar al menos dos.
-- "Cuando entró a su casa, Ren miró al cielo." (l. 391): sujeto ambiguo (¿Ren o Aoi?); conviene nombrar al sujeto, sobre todo después de que Aoi se girara para irse.
-- "La fila de Ren seguía vacía." (l. 231): se lee como una fila sin nombre, no como la fila con su nombre sin clasificación; en el 4 es "AIZAKI, REN — SIN CLASIFICAR" y en el 6 "seguía sin clasificación". Alinear la formulación.
-- "sin levantar la vista de la consola" (l. 63) después de "una partida pausada en la consola" (l. 27): la partida está pausada; precisar qué tiene en las manos o cambiar el gesto.
-- La lista "Paso uno / Paso dos / Paso tres" no se cierra: un eco breve en la puerta (el paso tres fallido) reforzaría el chiste y el tema sin añadir escena.
-- "Como si…" ×3 supera el techo de 2,5 de `07`; y "Nadie se rió del todo." / "Nadie se rió esta vez." repite el mismo golpe en la escena de apertura.
+- La doble línea del arco se mantiene: la mudanza (oferta viva, sin decidir; «El mundo también se está moviendo.») y la anomalía exterior (luz de tres segundos sobre la Luna el jueves, ALERTA GLOBAL con tres nodos el viernes, 1,1 % no visto). Ninguna respuesta se adelanta; ninguna pregunta nueva se cierra.
+- Las siembras de la ficha 05 (promesa de avisar, confesión pendiente, luz lunar, alerta, puente de la abuela, fila sin clasificación) siguen todas y con el mismo estado.
+- Sin adelanto de material de los caps. 6–9 ni del Arco 5: los añadidos no mencionan pulsos, parpadeo, coordenadas, transmisión del Observatorio, llaveros, símbolo ni Luna-fortaleza.
 
 ---
 
-## 8. Extensión: ¿necesita y merece expansión?
+## 7. Formato y densidad
 
-**No necesita expansión por cuota.** 1.478 palabras, 22 por debajo del suelo de 1.500–2.200, es una diferencia irrelevante para el ritmo, y `07` es explícita: el rango es referencia, no cuota; un capítulo corto está bien si contiene un episodio completo. Este episodio lo está (la oferta → la caminata → la noche → la confesión → el corte → el 1,1 %). Alargar por llegar a 1.500 sería exactamente el error que la Fase 0 documentó.
-
-**Sí merece dos microexpansiones con sustancia, si se decide tocar el texto:**
-
-1. **La tarde del viernes (hallazgo 5):** convertir en escena una o dos interrupciones hoy resumidas, reemplazando el resumen. Añade ~150–250 palabras de escena real (intento fallido, interrupción, reacción de Aoi) y le da al lector la presión que luego hace creíble el "ahora" del lápiz. Es la expansión que más rinde.
-2. **Yui ante la mudanza:** hoy su única postura es "¿Cuál tiene mejor internet?" (muy buena línea, pero deja a la hermana de 13 años sin nada propio en juego). Un beat breve en la visita del viernes —un comentario que se le escape sobre su colegio, sus amigos o por qué mira opciones como si no fuera broma— la humaniza y hace que la mudanza pese también para ella. Dos o tres líneas, no un discurso.
-
-Con ambas, el capítulo quedaría en torno a 1.700–1.800 palabras, dentro del rango, y todo el texto añadido sería escena, no resumen. Ni la fusión de las escenas 2–3 ni los arreglos 1, 3, 4 y 6–7 cambian el recuento de forma apreciable.
+- **Encabezado (l. 1–7):** `# RESONANCIA: El Último Asiento Frente a la Arena` / `## ARCO 1 - EL CIELO ANTES DE ROMPERSE` / `## Capítulo 05 - Lo Que Nunca Pudimos Decir` + `---`. Guion corto, capítulo con dos dígitos. Correcto.
+- **Separadores:** 7 `***` (99, 175, 223, 261, 363, 435, 475); `---` solo en 7. Correcto.
+- **Diálogo:** todo con raya `—` pegada y atribución en la misma línea; sin réplicas partidas; sin chat. Correcto (no hay réplicas nuevas).
+- **Comillas:** rectas en todo el capítulo; 0 tipográficas (`“ ” ‘ ’`). Correcto (`"Se busca dignidad de Ren"`, `"no fue nada"`, `"Obvio"` y el mensaje de sistema).
+- **Sistema:** `**ALERTA GLOBAL**` (411), `**"Interferencias simultáneas en redes satelitales. Mantengan la calma."**` (415) y `**SINCRONIZACIÓN: 1,1 %**` (487), en bloque, sueltos y en negrita, con comillas rectas donde toca. `1,1 %` con coma decimal y espacio antes de `%`. Correcto.
+- **Cierre:** `Continuará…` en línea propia y sin negrita (493). Correcto.
+- **Espacios y números:** sin dobles espacios; sin cifras ni horas nuevas; «doscientas mil visitas» intacto.
+- **Techos de densidad (`07` §5 / plan §5):**
+  - `Como si…`: **2** (l. 109 y 159), sin añadidos. ✓ (≤ 2,5)
+  - `Demasiado + adjetivo`: **0**. ✓
+  - `por primera vez`: **0**. ✓
+  - `…en el pecho`: **0**. ✓
+  - `—Lo sé.` / `—¿Por qué?` / `—No lo sé.` exactos: **0**. ✓ (sigue existiendo «—Eso ya lo sé.», 449, que no cuenta)
+  - Familia de `seguir`: **5 formas, las mismas** del definitivo (17, 137, 221, 257 ×2: «seguía» ×3 y «seguían»); **0 formas nuevas** en lo añadido. ✓
+  - Bloques de diálogo de 3+ líneas repetidos: **0 nuevos** (los añadidos no contienen diálogo; el conjunto de réplicas es idéntico al del definitivo, que ya salió con 0 en la auditoría). ✓ Conviene pasar `Utilidades/auditar-duplicados.ps1` antes de cerrar, por protocolo.
+- **Fórmulas evitadas por el plan en lo añadido:** 「un segundo de más」, 「enderezando hojas」, 「de lo necesario」, 「sonrisa torcida」, 「ventana vacía」, 「como si」, 「seguía corriendo」: ninguna aparece en los añadidos. ✓
 
 ---
 
-## 9. Lo que funciona y debe preservarse
+## 8. Hallazgos (todos MENOR, opcionales; ninguno bloquea la aprobación)
 
-- **Apertura seca y visual:** "La noticia no llegó en una cena solemne. / Llegó en una caja de cartón." + "Miyako estaba en la cocina, pero no cantaba. Eso ya era señal de emergencia doméstica." Entra por imagen y conflicto, no por explicación (arreglar solo la caja, hallazgo 4).
-- **La voz de la casa:** "—Si esto es sobre mis notas, exijo abogado." / "—Peor entonces."; "—¿Cuál tiene mejor internet?" / "—Es información vital."; "—Hola para ti también." / "—Mandona." / "—Desorganizado."; "—Aoi, querida, cuando lo regañes, hazlo con cariño. Si no, se confunde." / "—Tía, yo siempre lo regaño con cariño." (el "tía" es coherente con el cap. 1); "—Tu trauma es falta de habilidad social."; "—La empecé, que emocionalmente es lo mismo."; "El momento murió de forma ridícula."; "—Voy a demandar a tu hermana." / "—Haz fila." Cada personaje suena a sí mismo.
-- **Takumi en pocas frases:** "—No lo decidiremos sin ustedes." / "—Pero ya está sobre la mesa." / "—Sí."; "La honestidad de su padre dolió más que una mentira."; "—No sin ustedes."; "—Quiero un futuro estable para esta familia. Pero también quiero que ese futuro no destruya lo que ya tenemos."; "—Entonces piensa rápido. El mundo también se está moviendo." Cumple `07` (habla poco; cada frase pesa) y `01` ("Control antes que fuerza" en versión padre).
-- **La caminata y la cancha (escenas 2–3):** "—No te disculpes como si ya te fueras."; "—Me alegro por tu familia." / "—No suena así." / "—Porque no me alegra del todo."; "—Tienes derecho."; "—Mira quién habla de derechos emocionales. El rey de "no fue nada"."; "—No desaparezcas sonriendo como si no doliera." / "—Lo haces todo el tiempo."; "Ren quiso defenderse, pero no pudo. Porque era cierto."; "—Te lo prometo." Todo eso es intocable.
-- **El encadenado con el capítulo 4:** allí no escribió "_Te lo prometo._"; aquí se lo dice a Aoi. Es un buen pago sin subrayado.
-- **La lista de Aoi:** "Paso uno: llevar comida para tener excusa. Paso dos: esperar un momento a solas. Paso tres: hablar antes de acobardarse." Economía, voz propia y pago inmediato ("dos bentos", "una determinación que no le cabía en el uniforme"). Aoi es frontal, mandona y cariñosa sin volverse sumisa ("—No prometo imposibles.").
-- **La cocina:** "Agua tibia. Luz baja. Silencio raro."; el mismo vaso secado sin apartar la vista del fregadero; "—¿Pasó algo con tu abuela?" como despiste (el lector cree que su tensión es médica); "Pensó en la mudanza. Pensó en la promesa de no desaparecer. Pensó en todos los años entrando por su ventana, robándole comida, peleándose por tonterías, cuidándolo sin decir que lo cuidaba."; "—No quiero que te vayas" / "—Y no es solo por costumbre. Es porque—". El corte está en el lugar exacto.
-- **La puerta:** "—Gracias por quedarte siempre." / "Porque si volteaba, quizá lo decía todo." / "—Todavía." Cierre emocional contenido y ambiguo en el buen sentido.
-- **El gancho final:** "No había estrellas visibles. / Solo un brillo pálido, fijo, detrás de las nubes." + "**SINCRONIZACIÓN: 1,1 %**" + "Ren no la vio. / Estaba mirando la ventana de Aoi." Es el mismo dispositivo de cierre del 4 y del 6 (cifra que aparece, Ren no la ve), pero aquí se distingue porque tiene un motivo emocional; conservar ese motivo y no convertirlo en un cierre intercambiable con el del 6.
-- **Título:** "Lo Que Nunca Pudimos Decir" funciona: abarca el no dicho de Aoi (la confesión) y el de Ren (que no sabe qué quiere, que tiene miedo); el plural les da a ambos la culpa del silencio y el tono retrospectivo encaja con el arco ("El Cielo Antes de Romperse"). Su fuerza depende de que el texto no se contradiga nombrando la confesión (hallazgo 1).
-- **Detalles de continuidad bien puestos:** Aoi entra sin tocar y sin llave; la tabla I.R. "seguía ahí", "seguía vacía" [corregir a "sin clasificar"] y ella cierra la aplicación; la ventana de Aoi como remate del gancho; las visitas del video ajustadas a la escalada del 4.
+**Bloqueantes: 0 · Graves: 0 · Medios: 0 · Menores: 6 (opcionales).**
+
+### 1. MENOR (opcional) — «el control» dos veces en líneas contiguas (l. 65–67)
+
+**Ubicación:** l. 65 «…miró la partida pausada y luego el control.» → l. 67 «Yui dejó el control de la consola a un lado.»
+**Qué falla:** la palabra clave del gesto («el control») aparece al final de una línea y al principio de la siguiente, y la acción de mirarlo queda duplicada por la de dejarlo. Además, «Yui» abre la l. 67 justo después de «A Yui se le borró la sonrisa».
+**Sugerencia:** en 65, cerrar en «…miró la partida pausada.» y dejar que 67 haga el resto (o «miró la consola y luego el control»). No cambia el beat ni el número de palabras de forma relevante (−4).
+
+### 2. MENOR (opcional) — La línea del té (E2) separa dos líneas que iban encadenadas (l. 315–319)
+
+**Ubicación:** l. 315 «…Luego volvió a la cocina.» → l. 317 (añadida) «Aoi levantó la taza, sopló el té y no bebió.» → l. 319 «Aoi miró hacia la cocina hasta que Miyako desapareció.»
+**Qué falla:** en el definitivo, 319 («hasta que Miyako desapareció») completaba inmediatamente el movimiento de 315; insertando el gesto del té en medio, el «hasta que» se lee como añadido y dos párrafos seguidos abren con «Aoi + verbo» (317 y 319), justo antes de otro «Aoi» en 325 y después de «Aoi bajó la voz.» (303). Es el único añadido que roza el flujo.
+**Sugerencia:** mover la misma línea al hueco anterior, después de «—Gracias, tía.» (l. 313) y antes de «Miyako se quedó un segundo de más…» (l. 315). Gana sentido (Miyako se queda ese segundo mirando cómo Aoi no bebe) y se conserva intacto el par «volvió a la cocina → hasta que Miyako desapareció». No cambia palabras ni hechos.
+
+### 3. MENOR (opcional) — «Aoi miró» repetido a tres líneas (l. 245–249)
+
+**Ubicación:** l. 245 «Aoi miró hacia otro lado.» → l. 247 «—No prometo imposibles.» → l. 249 (añadida) «Aoi miró los hombros de su madre, vencidos bajo el bolso. No dijo más.»
+**Qué falla:** la apertura «Aoi miró…» se repite en la misma escena y a distancia de dos líneas; la segunda además ya no hace falta explicar más («No dijo más» funciona).
+**Sugerencia:** variar el verbo o el arranque en 249: «Aoi vio los hombros de su madre, vencidos bajo el bolso. No dijo más.» o «Los hombros de su madre, vencidos bajo el bolso, la hicieron callar.» (misma información, sin eco).
+
+### 4. MENOR (opcional) — D3 se interpone entre el portón y «Entonces sacó el teléfono.» (l. 253–257)
+
+**Ubicación:** l. 253 «Aoi se quedó quieta hasta que el portón se cerró.» → l. 255 (añadida) «Sobre la encimera de la cocina esperaban los dos bentos, ya envueltos.» → l. 257 «Entonces sacó el teléfono.»
+**Qué falla:** el «Entonces» de 257 quedaba colgado de 253; ahora hay una imagen estática en medio y el conector pierde el antecedente inmediato. Además, el verbo personificado «esperaban» (255) repite la fórmula de «la caja de cartón vacía esperaba» (95), también añadida, y el verbo «esperar» ya está en «Paso dos: esperar un momento a solas» (229).
+**Sugerencia:** mover 255 antes de 253 (después de «Su madre sonrió, cansada, y le acarició el cabello antes de irse.»), de modo que la imagen de los bentos sea el corte visual de la salida de la madre y el «Entonces» recupere su referencia. Si se prefiere dejarla donde está, sustituir «esperaban» por «seguían ahí» no (familia de `seguir`), p. ej. «Sobre la encimera de la cocina, los dos bentos ya envueltos.» (sin verbo). Mismo recuento.
+
+### 5. MENOR (opcional) — «Desde la sala llegaba la televisión» roza la fórmula del cap. 8 (l. 369)
+
+**Ubicación:** l. 369 (añadida) «Desde la sala llegaba la televisión, bajita, casi un murmullo.» — frente al cap. 8, l. 179: «Desde la cocina llegaba el sonido de la televisión; no había música ni bromas de Miyako, solo noticias.»
+**Qué falla:** es la misma construcción «Desde la [habitación] llegaba … la televisión» dos capítulos después; no es calco ni bloque duplicado, pero sí un eco de fórmula en el mismo arco, y F1 no necesita esa sintaxis para cumplir su función (preparar la TV que Takumi miraba en 413 y el volumen que sube en 423).
+**Sugerencia:** «En la sala, la televisión sonaba bajita, casi un murmullo.» (coincide además con la redacción del plan: «en la sala, la televisión suena bajita»).
+
+### 6. MENOR (opcional) — «Sostener el tono le costaba.» explica lo que el gesto ya muestra (l. 441)
+
+**Ubicación:** l. 437 «…Aoi intentó recuperar su tono burlón.» → l. 441 «Aoi lo dijo con la barbilla en alto, los dedos clavados en la correa del bolso. Sostener el tono le costaba.»
+**Qué falla:** «barbilla en alto» y «dedos clavados» ya dicen el esfuerzo, y «tono» repite la palabra de 437; la segunda frase nombra la conclusión, en la línea de las líneas explicativas que se retiraron en la revisión anterior (v1/v3). La voz de Aoi, en cambio, está bien sostenida.
+**Sugerencia:** dejar solo la primera frase (el añadido quedaría en 16 palabras, el capítulo en 2.106) o cambiarla por un detalle físico sin nombrar el tono. Conservar «mi gran discurso», «—Hace rato ibas a decir algo.» y «Ren parpadeó.».
+
+### Observaciones menores sin hallazgo (no hace falta tocar)
+
+- **La puerta entreabierta dos veces (187 y 219):** «La puerta quedó entornada» / «No cerró la puerta del todo». El plan pedía marco de entrada y salida; el eco es intencionado y legible. Si en una pasada futura se quiere variar, basta cambiar uno de los dos gestos (no compensa ahora).
+- **Aparición de «Aoi» al inicio de párrafo en la escena 5 (301, 303, 317, 319, 325, entre otras publicadas):** la ampliación suma tres aperturas «Aoi + verbo» a una escena que ya tenía varias; solo se nota en lectura seguida (ver hallazgo 2 para la única que además rompe una cadena).
+- **Ecos entre capítulos, no defectos:** «los dedos clavados en la correa del bolso» (441) convive con «Aoi apretó las correas entre los dedos» (cap. 6, l. 131); «la barbilla en alto» (441) con «la barbilla alta» (cap. 9, l. 197); «teléfono boca abajo» (325) con el motivo del teléfono boca abajo en el cap. 4 (47, 57, 423). Son gestos naturales y con motivo propio; no hay que reescribirlos, solo no repetirlos en futuras ampliaciones.
+- **Ren «boca abajo» y el vaso:** ninguna atribución de acción se cruza; «Aoi dejó el vaso que estaba secando.» (l. 405) sigue en su sitio.
+- **«Nadie se levantó.» (95)** recuerda a «Nadie se rió del todo.» (37) dentro de la misma escena. Funciona como cierre de mesa; si se quisiera evitar el paralelismo, «Ninguno se movió de su silla.» (opcional, no necesario).
+
+---
+
+## 9. Verificado sin hallazgo
+
+- Cifra 2.111 y banda 2.050–2.150; techo interno 2.250; rango 2.000–2.500.
+- 8 escenas / 7 `***` (sin altas ni bajas); encabezado y `---`; `Continuará…` sin negrita.
+- 15 líneas añadidas, todas narración; 0 réplicas nuevas; 0 bloques de diálogo nuevos (por tanto 0 duplicados de 3+ líneas atribuibles a la ampliación).
+- Comillas rectas; sin tipográficas; rayas correctas; sin chat; sistema en bloque y negrita; `1,1 %` con coma y espacio.
+- Techos: `Como si…` 2; `demasiado+adj` 0; `por primera vez` 0; `…en el pecho` 0; `—Lo sé.`/`—¿Por qué?`/`—No lo sé.` 0; 5 formas de `seguir` (las 5 preexistentes); 0 fórmulas vetadas nuevas.
+- Intocables de §4 y §7.2 preservados literalmente; anclajes A–G correctos; decisiones aprobadas (C1/C3, E1, D3, F1) presentes; opcionales B3/C2/F3 omitidos por superar 2.050.
+- POV y foco por escena respetados en los añadidos; sujetos explícitos; sin pronombres ambiguos; sin réplicas para Takumi, Miyako o Yui.
+- Voces: Ren reservado y no decisor; Aoi frontal, mandona, cariñosa, no sumisa y sin nombrar la confesión; Miyako centro emocional y sin adivinar; Takumi breve y sin réplica añadida; Yui 13, gamer, sarcástica (65 la muestra tapando la ansiedad).
+- Canon: sin nombres nuevos (ni Chinatsu ni Sumire), sin horas, cifras, lugares ni hechos nuevos; Día 4–5 (jueves-viernes); oferta abierta; luz de tres segundos (no pulsos); alerta con mensaje exacto y tres nodos; 1,1 % solo en el teléfono de Ren y sin que él lo vea; tabla I.R. sin parpadeo y con «sin clasificación».
+- `06`/`09` y ficha 05: función y siembras vigentes; objetivos 6 de 7.
+
+---
+
+## 10. Recomendación al Orquestador
+
+**Aprobar el borrador tal cual** (previo paso de `Utilidades/auditar-duplicados.ps1`, que a la vista del texto debe dar 0). Los seis hallazgos son de pulido y no afectan a hechos, canon, voces ni estructura; si el autor quiere aplicarlos, solo los hallazgos 1, 2 y 6 cambian algo (mover una línea, recortar dos fragmentos de 4–5 palabras), y el capítulo quedaría entre 2.102 y 2.111 palabras, dentro de la banda y por encima de 2.050. Cualquier recorte adicional por debajo de 2.050 obligaría a compensar con los opcionales B3/C2/F3, ya previstos en el plan.
+
+No se ha modificado el borrador ni ningún otro archivo fuera de este `desarrollo.md`.

@@ -127,10 +127,13 @@ a.m., cámaras activadas, reflejos anticipados).
 y camina con Ren por el barrio; le pide que no desaparezca sonriendo y él se lo
 promete. Esa noche, Takumi le dice a Ren que la decisión no está tomada y, con
 la ventana entreabierta, una luz geométrica se sostiene tres segundos sobre la
-Luna: Takumi ordena "Cierra la ventana." y Ren la cierra. Al día siguiente, Aoi
+Luna: Takumi ordena "Cierra la ventana." y Ren la cierra; Takumi entra en
+penumbra y sale sin comentar la luz. Al día siguiente, Aoi
 prepara su confesión en una lista de pasos, pero las interrupciones de la casa
 (el té de Miyako, el celular con los resultados de la abuela y el grito de Yui,
-con su "Que no nos vayamos") la frenan. De noche, lavando platos, Aoi solo
+con su "Que no nos vayamos") la frenan; Aoi deja la mejor parte de su bento en
+el de Ren sin decir nada, y la televisión suena bajita antes de la alerta. De
+noche, lavando platos, Aoi solo
 alcanza a decir "No quiero que te vayas": una alerta global de interferencias
 simultáneas en redes satelitales corta la frase en mitad y Yui anuncia tres
 nodos internacionales caídos. En la puerta, Aoi bromea con que su "gran
@@ -155,8 +158,10 @@ aparente queda detrás de la Luna; aclara que es una inferencia por coordenadas,
 no una foto. El campo de la clasificación de Ren en la tabla I.R. parpadea (su
 fila sigue "sin clasificación"). El director suspende el resto de actividades
 del sábado; Takumi ordena a Yui "La próxima semana no vayas al colegio." y
-repite "No vuelvas al colegio." A medianoche, tres pulsos recorren la Luna y el
-teléfono de Ren marca **SINCRONIZACIÓN: 1,4 %**, que él no ve.
+repite "No vuelvas al colegio."; Yui activa de nuevo el sonido de su tablet y
+nadie lo comenta. A medianoche, las dos ventanas enfrentadas se miran sobre el
+pasillo estrecho y la Luna ocupa su sitio de siempre; tres pulsos recorren la
+Luna y el teléfono de Ren marca **SINCRONIZACIÓN: 1,4 %**, que él no ve.
 
 **Siembra:** la cuenta regresiva y “no quiero que llegue a cero”.
 
@@ -166,9 +171,16 @@ teléfono de Ren marca **SINCRONIZACIÓN: 1,4 %**, que él no ve.
 Ren y Aoi.
 
 **Resumen:** Miyako declara un domingo de “normalidad obligatoria”. La familia
-desayuna, juega y va al parque; nadie menciona la tabla I.R. ni el video en toda
-la mañana. Ren le dice a Aoi que no quiere irse. El festival de verano reconoce
+desayuna, juega y va al parque; en la sala, Yui reparte los controles uno por
+uno; nadie menciona la tabla I.R. ni el video en toda
+la mañana. Ren le dice a Aoi que no quiere irse. En el kiosco, Takumi le
+devuelve la bicicleta al niño y suelta su única réplica del día: "—Ya no suena
+mal"; caminan de vuelta todos juntos, cenan ramen en la sala viendo una comedia
+y Ren se guarda esa escena en el mismo sitio donde ya tiene la banca del parque.
+El festival de verano reconoce
 la crisis (menos puestos que otros años, el barrio fingiendo una noche normal);
+Aoi se da aire con un abanico y Ren, sin decirlo y sin que ella lo comente, se
+cambia de lado para caminar entre ella y la multitud;
 Yui queda con compañeras del colegio y Miyako y Takumi se quedan en casa. En el
 puente, antes de los fuegos artificiales, Aoi le pide una salida de verdad a
 solas antes de que termine el verano y Ren lo promete; Aoi le exige que no
@@ -188,13 +200,17 @@ llegada de las naves.
 
 **Resumen:** El lunes a la 1:03 a.m., el teléfono de Ren muestra
 “SINCRONIZACIÓN EN OBSERVACIÓN.” (sin cifra) y se apaga. Por la noche fallan
-las comunicaciones por zonas (perros, pájaros, cortes de señal) y a las
+las comunicaciones por zonas (perros, pájaros, cortes de señal); a las
+10:40 p.m., Aoi entreabrió los labios y se detuvo en el pasillo y bajó el
+teléfono primero; a las
 11:17 p.m. todas las pantallas muestran “MANTENGAN LA CALMA. INSTRUCCIONES EN
 CURSO.”; a la 1:12 a.m. del martes, un zumbido grave viene del cielo. El
 martes, el colegio cancela las clases y la televisión habla de trazas de
 objetos no identificados acercándose a la atmósfera; Ren dice a su familia que
-no quiere mudarse y la empresa congela el traslado, no lo cancela. Aoi se
-queda en casa Aizaki porque su madre sigue en el hospital con su abuela. A las
+no quiere mudarse (Takumi solo responde "—Te escuché.", sin condición ni
+fecha) y la empresa congela el traslado, no lo cancela. Aoi se
+queda en casa Aizaki porque su madre sigue en el hospital con su abuela, y se
+sienta en la silla de al lado de Ren. A las
 4:22 p.m., una transmisión desde la costa muestra una sombra colosal: “No
 estamos solos”. Al anochecer, un estruendo sin nada a la vista deja la certeza
 de que algo ya está aquí. Aoi le pide a Ren que no finja que nada cambió; él

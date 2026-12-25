@@ -1231,6 +1231,65 @@ llegó el fragmento a Ren (prohibido revelarlo), qué fue del Primero tras
 poner su voluntad en el sello, la lista de civilizaciones borradas y el
 detalle de la guerra antigua, y los nombres de los herederos anteriores.
 
+### Ampliación de los capítulos 5–8 aprobada por el autor — 24/12/2026
+
+El autor aprobó la ampliación editorial del **Lote 1 (Arco 1, caps. 5–8)**,
+planificada en lote el 23/12/2026: llevar cada capítulo al rango vigente de
+capítulo normal (2.000–2.500) dentro de la banda 2.100 ±50, sin escenas
+nuevas, sin `***` nuevos, sin personajes con nombre nuevos ni hechos, cifras,
+horas o lugares nuevos, y **sin cambio de canon, trama, cronología, secretos
+ni personajes**. Planes vinculantes y notas de la ronda:
+`Revision IA/Lote 1 - Arco 1 (caps 5-8)/nota-coordinacion.md` y
+`acuerdos-lote-1.md`; por capítulo, `Revision IA/Arco 1 - Cap NN/plan.md`,
+`borrador.md`, `desarrollo.md` y `continuidad.md`.
+
+| Cap | Título | Palabras (antes → ahora) |
+|---|---|---|
+| 5 | Lo Que Nunca Pudimos Decir | 1.858 → **2.095** |
+| 6 | Señales Sobre la Luna | 1.438 → **2.100** |
+| 7 | El Día Más Normal del Mundo | 1.728 → **2.096** |
+| 8 | Algo Se Está Acercando | 1.750 → **2.112** |
+
+Arco 1: 18.786 → **20.415**; total de los arcos 1–3: 41.346 → **42.975**;
+total de los arcos 1–4 (novela): 58.252 → **59.881**. QA: exit 0 (32
+capítulos), 0 bloques duplicados, 0 problemas de formato. Continuidad final
+de la ronda sin hallazgos.
+
+**Decisiones del autor (todas las recomendadas):**
+
+- **Cap. 5:** beats opcionales B3, C2 y F3 omitidos (2.095 > 2.050); sí a la
+  entrada y salida de Takumi en la escena de la luz (entra en penumbra y sale
+  sin comentar la luz, sin réplica nueva); sí al detalle del bento compartido
+  (Aoi deja la mejor parte en el bento de Ren sin decir nada); sí a los dos
+  bentos en la encimera y a la TV bajita en la sala antes de la alerta.
+- **Cap. 6:** sí al recuerdo de la abuela en su silla junto a la ventana (con
+  una manta sobre las piernas); sí a la textura de medianoche de las dos
+  ventanas enfrentadas y la Luna (sin explicar ni la Luna ni los pulsos); sí
+  a que Yui active de nuevo el sonido de su tablet; sí al cierre del patio
+  con el "—Vamos." cotidiano de Aoi.
+- **Cap. 7:** sí a la puesta en escena de la sala y el reparto de controles
+  (Yui, con seriedad de instructor de vuelo); sí a la vuelta del kiosco con
+  la única réplica nueva de Takumi: "—Ya no suena mal —dijo Takumi, y se
+  volvió."; sí al abanico de Aoi y al cambio de lado de Ren (el gesto no se
+  verbaliza y Aoi no lo comenta ni lo agradece); sí a la línea del domingo
+  que Ren se guarda (la escena del ramen junto con la banca del parque).
+- **Cap. 8:** "Aoi bajó el teléfono primero." (antes "bajó la mano primero";
+  l. 123 del publicado, distinta de la l. 113 "Aoi entreabrió los labios, se
+  detuvo."); reparto de la ganancia según el plan (A 72 · B 42 · C 54 ·
+  D 44 · E 54 · F 38 · G 48); sí al silencio de Takumi tras "—Te escuché."
+  (sin réplica nueva, sin condición ni fecha); sí al asiento de Aoi en la
+  silla de al lado de Ren en la mesa (sin decir que se queda a dormir: eso es
+  del cap. 9).
+- **Otras correcciones aprobadas en la ronda:** cap. 5, l. 315 → "Aoi levantó
+  la taza, sopló el té y no bebió." (sujeto explícito); cap. 6, l. 219 →
+  "Nadie volvió a beber."; cap. 8, unificación de "control remoto". El
+  line-editor pulió además 4 líneas publicadas del cap. 5 por eco (137, 145,
+  337, 353), sin cambio de hecho.
+
+Ninguno de los cuatro capítulos cambia canon ni conocimiento de personajes;
+`desarrollo.md`/`continuidad.md` lo confirman. Sincronizados: fichas 05–08,
+`05`, `06` y `09`.
+
 ### Cerradas en revisiones anteriores
 
 - Ryo Tanaka sobrevive a la guerra, gravemente herido y con la mano izquierda perdida.

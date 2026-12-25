@@ -44,7 +44,11 @@ Iba por la cuarta cuando cerró el cuaderno.
 
 Takumi llegó antes de lo habitual, cerró ventanas y revisó cerraduras sin decir demasiado.
 
+Cruzó la casa y probó otra vez la cerradura de la entrada, aunque ya la había cerrado. Lo hizo sin prisa, metódico.
+
 Miyako organizó una caja junto a la puerta: linternas, baterías, documentos, agua, botiquín.
+
+La alineó contra el marco, probó una linterna en la palma y la apagó. De la cocina llegó el olor de algo puesto al fuego.
 
 Yui proyectaba mapas de fallas en la tablet.
 
@@ -82,6 +86,8 @@ Ren casi sonrió.
 
 El alivio le duró poco.
 
+Por un instante la casa olió a noche cualquiera: la olla, la voz de Yui, el televisor. Ren miró la caja y la sonrisa se le fue.
+
 —¿Siguen las noticias? —preguntó Takumi.
 
 Yui negó con la cabeza.
@@ -100,7 +106,11 @@ En la casa de al lado, Aoi hizo lo mismo.
 
 No gritaron. No bromearon.
 
+Aoi llevaba el teléfono en una mano, sin guardarlo. El de Ren, en el bolsillo.
+
 Solo levantaron la mano uno al otro, como una firma silenciosa de "sigo aquí".
+
+Aoi entreabrió los labios, se detuvo. Hablar habría sonado a grito.
 
 La calle estaba vacía. Ni siquiera los postes interrumpían el silencio.
 
@@ -110,9 +120,11 @@ Ren asintió y le mostró el suyo: la misma pantalla sin señal.
 
 La distancia de un pasillo y una ventana parecía absurda cuando no podían hablar.
 
-Aoi bajó la mano primero.
+Aoi bajó el teléfono primero.
 
 Ren esperó un segundo más antes de hacer lo mismo.
+
+Ren no entró enseguida. El cemento le enfriaba los pies; la casa de al lado lo retenía.
 
 ***
 
@@ -184,6 +196,8 @@ Todos los canales mostraban lo mismo: trazas de objetos no identificados acercá
 
 Takumi tomaba notas en papel. Miyako preparaba café sin probarlo. Yui cruzaba datos de foros técnicos internacionales. Ren miraba de reojo el chat con Aoi cada treinta segundos.
 
+Tazas llenas en la mesa; el café de Miyako se enfriaba junto a la tablet de Yui.
+
 Ren apartó la mirada del teléfono.
 
 —Papá, no quiero mudarme.
@@ -191,6 +205,8 @@ Ren apartó la mirada del teléfono.
 Takumi lo miró un instante.
 
 —Te escuché.
+
+Takumi dejó el bolígrafo sobre el papel. Ren esperó una condición, una fecha, algo; no llegó. El televisor llenó el silencio.
 
 La oferta seguía pendiente, pero su respuesta ya no.
 
@@ -214,6 +230,8 @@ Ren no supo qué sentir. La noticia le quitaba una preocupación, no la incertid
 
 Soltó el aire que no sabía que retenía.
 
+Ren miró la ventana. El cielo no había cambiado, y eso pesaba más que la llamada.
+
 ***
 
 **Aoi:** _Mamá se fue otra vez al hospital con mi abuela. Dice que no me preocupe, así que obviamente me preocupo._
@@ -222,7 +240,11 @@ Soltó el aire que no sabía que retenía.
 
 Aoi tardó en responder. La pantalla quedó quieta un rato largo.
 
+Ren apoyó el teléfono en la rodilla y, un momento después, lo levantó.
+
 **Aoi:** _Todavía no. Si voy, mi casa se siente más vacía. Eso sería admitirlo._
+
+Ren releyó el mensaje y no encontró respuesta que no sonara a distancia.
 
 Después, el teléfono le vibró otra vez en la mano.
 
@@ -235,6 +257,8 @@ Ren tecleó y borró dos veces antes de enviar:
 Fue una frase pequeña.
 
 Pero entre ellos pesó como una confesión.
+
+Al otro lado del pasillo, la ventana de Aoi tenía la luz encendida, sin un movimiento.
 
 ***
 
@@ -251,6 +275,8 @@ Pero no tocaba.
 Ren abrió antes de que Miyako llegara.
 
 Aoi estaba en el umbral, con el cabello revuelto, una mochila colgada de un hombro y la respiración todavía agitada.
+
+En la mano libre llevaba el teléfono. Miró la cocina y el comedor antes de entrar.
 
 —Mi mamá se quedó con mi abuela en el hospital para unos exámenes. Estoy sola en casa —dijo de corrido—. No quería molestar, pero…
 
@@ -273,6 +299,8 @@ Aoi aceptó la manta y sonrió apenas.
 —Gracias.
 
 Ren se hizo a un lado para dejarla pasar.
+
+Aoi pasó, dejó la mochila en el suelo junto a la mesa y se sentó en la silla de al lado de Ren.
 
 —No molestas.
 
@@ -306,6 +334,8 @@ Aoi miró la manta. Luego a él.
 
 Aoi rio entre dientes.
 
+La risa se le apagó pronto. Fijó la vista en el televisor, sin moverse.
+
 ***
 
 El día pasó pegado a la televisión.
@@ -336,9 +366,13 @@ Solo acercó su mano a la mesa, cerca de la de ella.
 
 Aoi la miró, entendió y dejó sus dedos rozando los de él.
 
+Ninguno apretó más. En la televisión, los expertos no se callaban.
+
 A las 4:22 p.m., una transmisión desde la costa captó una sombra colosal cruzando nubes sin ruido.
 
 La señal se cortó.
+
+La pantalla quedó negra. Aoi cerró la mano sobre la de Ren y no la soltó; Takumi aferró el control remoto.
 
 Volvió veinte segundos después con el reportero llorando.
 
@@ -362,11 +396,15 @@ Aoi bajó la cabeza.
 
 Ren buscó una tarea: preguntarle a Yui si podía localizar el origen de la transmisión, revisar la puerta, trazar una salida. Ninguna servía para la sombra que cruzaba las nubes.
 
+Se levantó y probó la puerta de entrada. El pomo giró en el marco con la misma resistencia de siempre.
+
 ***
 
 Al anochecer, el cielo tenía un tono metálico, como si una lámina invisible cubriera la ciudad.
 
 Ren y Aoi salieron al patio.
+
+En las casas de alrededor había luces y ni una sola voz. El barrio, sin gente.
 
 —Si esto se cae —dijo Aoi—, no hagas estupideces heroicas.
 
@@ -379,6 +417,8 @@ Aoi lo miró con tristeza y enojo al mismo tiempo.
 —Estoy mejorando.
 
 —No en eso.
+
+Ren abrió la boca para alargar la broma y la cerró. Arriba, el cielo estaba quieto.
 
 Un estruendo sordo atravesó el aire.
 
@@ -409,6 +449,8 @@ Ren pensó en su promesa, en el verano, en la mudanza congelada, en el video del
 Aoi no le respondió.
 
 Pero esta vez, pareció creerle un poco.
+
+Su hombro quedó cerca del brazo de Ren y ninguno se apartó.
 
 En el bolsillo de Ren, el teléfono volvió a vibrar.
 

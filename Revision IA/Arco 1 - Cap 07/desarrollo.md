@@ -1,207 +1,204 @@
-# Desarrollo editorial — Capítulo 07: "El Día Más Normal del Mundo"
+# Desarrollo editorial — Capítulo 07 (borrador candidato de ampliación): "El Día Más Normal del Mundo"
 
-**Revisado (Modo B, texto definitivo):** `ARCO 1 - EL CIELO ANTES DE ROMPERSE/Capitulo 07 - El Día Más Normal del Mundo.md` (395 líneas; 1.418 palabras según `09` y ficha 07; 9 escenas; 8 separadores `***`; encabezado de 3 líneas + `---`; cierre `Continuará…`).
-**Carpeta de trabajo:** `Revision IA/Arco 1 - Cap 07`
-**Plan / prompt:** no hay `plan.md` ni prompt del capítulo en la carpeta. El contraste se hace contra `06` (entrada 7), la ficha `Registro de Continuidad/07`, `05` (Arco 1), `01`, `07`, `08` (§6, §8, §9.2) y los capítulos definitivos 5, 6 y 8.
-**Escenas (por líneas):** 1) desayuno (9–55) · 2) juego cooperativo (59–107) · 3) parque (111–169) · 4) cena (173–179) · 5) llegada al festival (183–219) · 6) puestos y llaveros (223–263) · 7) máscaras y el niño (267–297) · 8) puente y promesa (301–337) · 9) fuegos artificiales y luz (341–395).
+- **Revisado:** `Revision IA/Arco 1 - Cap 07/borrador.md` (449 líneas; 2.114 palabras; 5 escenas; 4 `***` en l. 113, 187, 201 y 335; encabezado de 3 líneas + `---`; cierre `Continuará…` en l. 449).
+- **Publicado de referencia (intacto):** `ARCO 1 - EL CIELO ANTES DE ROMPERSE/Capitulo 07 - El Día Más Normal del Mundo.md` (411 líneas; 1.728 palabras; `09`, fila 7; `08` §8, "Corrección del capítulo 7 aprobada por el autor — 23/12/2026").
+- **Plan vinculante:** `Revision IA/Arco 1 - Cap 07/plan.md` (tramos A–E, 12 inserciones, §4 intocables, §7 criterios de aceptación).
+- **Acuerdos del autor:** `Revision IA/Lote 1 - Arco 1 (caps 5-8)/acuerdos-lote-1.md` (cap. 7: A1 sala y controles; B3 vuelta al kiosco con la frase de Takumi; D2 abanico y fila sin verbalizar; C2 el domingo que se guarda).
+- **Fuentes:** `01`, `02`, `03`, `05` (Arco 1), `06` (entrada 7 y vecinas 5–6, 8), `07` (§LONGITUD, §ESTRUCTURA, §FORMATO, §DENSIDAD DE ESTILO), `08` (§1, §5, §6 "Capítulo 7", §8 D07 y corrección del cap. 7, §9.2), `09` (fila 7 y vecinas), ficha `Registro de Continuidad/07`, capítulos definitivos 5, 6, 7 y 8, y las notas ya cerradas `desarrollo-pre-lote1.md` y `continuidad-pre-lote1.md` (no se reabren).
 
 ---
 
 ## 1. Veredicto general
 
-**Sin bloqueantes.** El capítulo cumple su función de `06`: es la última calma antes del cambio y cierra con la promesa Ren–Aoi consolidada y el llavero en su sitio de canon (Aoi, el gato; Ren, la estrella). La voz de los cinco personajes se sostiene, los 5 objetivos claros de `07` están cumplidos y no se adelanta ninguna revelación. Hay **2 graves y 3 medios** que sí piden decisión: una repetición literal de dos frases consecutivas justo antes del mejor beat del capítulo, un cierre que diluye el gancho en broma y despedida, y una noche de festival partida en cinco escenas con cuatro `***` dentro de la misma salida, sin reconocer la crisis reciente. Las dos menores son opcionales. No hay relleno que recortar por extensión ni falta desarrollo que justifique alargar por alargar.
+**Sin bloqueantes y sin graves.** El borrador candidato cumple la función de `06` ("dar la última calma antes del cambio y consolidar la promesa entre Ren y Aoi"), respeta el canon congelado (llaveros D07, sin 1,7 %, Día 7 domingo) y mantiene la voz y el tono del definitivo: el domingo sigue siendo normal y cálido, sin convertirse en fiesta chistosa. Las 12 inserciones de A–E están colocadas en su ancla, ninguna añade escena, `***`, personaje con nombre, hora, cifra ni lugar nuevo, los intocables están intactos y los cuatro acuerdos del autor se aplicaron (incluida la única réplica nueva de Takumi, literal). Longitud confirmada: **2.114 palabras**, dentro de la banda 2.050–2.150 (y del rango vigente 2.000–2.500). Techos de `07` en sus valores del publicado y formato limpio.
+
+Hay **1 hallazgo MEDIO y 5 MENORES**, todos de pulido local sobre líneas nuevas (dos ecos literales con líneas intactas vecinas, tres frases nuevas con un referente espacial o material algo opaco, y una inserción unos diez sustantivos más larga que su reparto orientativo). Nada toca canon, plan, tensión ni gancho; el capítulo sería publicable tal como está, y las correcciones sugeridas son de una línea cada una.
 
 ---
 
-## 2. Cumplimiento de la función, del plan y de los objetivos
+## 2. Cumplimiento del plan y de los acuerdos
 
-### 2.1. Función en `06` / ficha 07 — cumplida
+### 2.1. Tramos A–E: las 12 inserciones están
 
-Todos los beats del resumen de `06` (l. 157–162) están presentes y dramatizados:
+| Tramo | Líneas del borrador | Ancla (verificada) | Palabras añadidas (reparto del plan) | Objetivo que paga |
+|---|---|---:|---:|---|
+| A1 sala y controles | 59–61 | tras 57, antes de 63 | 53 (48–57) | 4, 2, 6 |
+| A2 cierre de la mañana | 109 | tras 107, antes de 111 | 32 (25–33) | 4, 2, 6 |
+| B1 junto al lago | 129–131 | tras 127, antes de 133 | 35 (32–41) | 2, 4, 7 parcial |
+| B2 sombra de la banca | 155 | tras 153, antes de 157 | 25 (20–27) | 4, 2 |
+| B3 vuelta al kiosco | 181–185 | tras 179, antes de `***` 187 | 60 (49–60) | 4, 2, 6 |
+| C1 gag de la comedia | 193 | tras 191, antes de 195 | 23 (18–23) | 4, 2, 6 |
+| C2 el domingo que se guarda | 197 | tras 195, antes de 199 | 24 (10–14) | 2, 4, 6 |
+| D1 llegada de Ren | 211–213 | tras 209, antes de 215 | 33 (25–34) | 2, 4, 6 |
+| D2 abanico y cambio de lado | 255–257 | tras 253, antes de 259 | 40 (34–45) | 2, 4, 6 |
+| D3 gato furioso | 269 | tras 267, antes de 271 | 16 (15–22) | 2, 4, 6 |
+| E1 mochila y estrella | 341–343 | tras 339, antes de 345 | 31 (31–42) | 4, 2, 5 |
+| E2 el aire de Aoi | 375 | tras 373 ("—Bien."), antes de 377 | 14 (14–21) | 4, 2, 7 parcial |
+| **Total** | | | **386** (plan: 372 central; 321–419) | |
 
-- "Miyako declara un domingo de "normalidad obligatoria"" — l. 9–13 ("—Si el mundo insiste en ponerse raro, nosotros insistimos en desayunar bien.").
-- "La familia desayuna, juega y va al parque" — l. 15–55, 59–107, 111–169.
-- "Ren le dice a Aoi que no quiere irse" — l. 157 ("—No quiero irme —dijo Ren, casi en voz baja."), con respuesta en l. 169 ("—Entonces recuérdalo bien, idiota.").
-- "Por la noche van al festival de verano; entre fuegos artificiales, Aoi le pide una salida a solas antes de que termine el verano. Ren lo promete" — l. 183, 301–321 ("—Antes de que termine el verano, quiero una salida de verdad.", "—Te lo prometo.").
-- "Aoi conserva el llavero de gato y Ren la estrella" — l. 237–245, 367, 381.
-- "Una luz geométrica aparece sobre el cielo y desaparece entre el humo" — l. 341–361.
-- **Siembra** ("el llavero de estrella, la promesa y la luz que no es un fuego artificial"): l. 381–383 ("—No la pierdas."), l. 317–321, l. 349 ("Una luz fría, inmóvil, muy por encima de los fuegos. Geométrica. Antinatural."). Las tres están.
+- Las 19 líneas nuevas (12 bloques, algunos de dos o tres párrafos) explican exactamente las 38 líneas de más (411 → 449): no hay bordes añadidos fuera de plan.
+- **Nada de lo añadido sale del domingo.** Sin horas, cifras, porcentajes, marcadores, nombres, lugares ni costumbres nuevas; "la entrada del festival", "el pasillo" y "la fila" son genéricos y el plan autorizaba "la entrada del festival" (D1).
+- **Medio y día:** "a las ocho de la mañana" (9), "Por la tarde" (115), "El domingo por la noche" (203), "cinco minutos antes" (209): las cuatro marcas del publicado siguen intactas y no hay ninguna nueva.
 
-### 2.2. Qué cambia al final del capítulo
+### 2.2. Intocables (§4 y §7.2): conservados literalmente
 
-- **Trama:** el día normal se cierra con una anomalía sin explicar (la luz) y con una promesa pendiente de cumplir antes de que acabe el verano; la mudanza sigue en pie ("—¿Aunque te mudes?" / "—Aunque me mude.", l. 323–325).
-- **Personajes:** Ren pasa de "No sé qué quiero" (cap. 5) a decir en voz alta "No quiero irme" y "no quiero perder esto" (l. 157, 163); Aoi deja de esquivar y pone condición ("—No. Hazlo.", l. 375); Takumi y Miyako sostienen el hogar sin perder su registro.
-- **Relaciones:** Ren–Aoi dan un paso contenido (promesa + "no vuelvas a mentirme para tranquilizarme", l. 369); la familia Aizaki funciona como ancla.
-- **Misterio:** la luz nueva (distinta de la del cap. 5 y compatible con los pulsos del cap. 6) queda abierta; "—No siempre." (l. 295) deja un flanco sobre el pasado de Ren.
+Comprobados bloque a bloque contra el definitivo: encabezado (1–7); apertura y desayuno (9–55); "Nadie mencionó la tabla I.R. en toda la mañana. Ni el video." (111); llegada al parque, "Vida común." y "En el cielo no se veía ningún avión. / Y quizá por eso dolía." (115–121); duelo de openings (133–151); banca y "—No quiero irme." / "—Entonces recuérdalo bien, idiota." (153–179); cena y "Porque esa noche era el festival." (189–199, con 199 como última línea de la escena); llegada, yukata, "—Te ves bien.", "Ren se detuvo un segundo. / Solo uno. / Suficiente para que Aoi lo notara." (203–249); tiro al blanco (259–265); llaveros "—Se parece a ti." / "—Perfecto. Entonces tú te quedas la estrella…" (267–279); takoyaki (281–291); máscaras (293–299); niño y "—Siempre haces eso." / "—Llegar antes de que algo se rompa." / "—No siempre." (303–319); "—No la pierdas." / "—No pensaba hacerlo." y broma del borrador (321–331); promesa completa (337–373); "—¿La viste de verdad?" / "—Sí." / "—Entonces no vuelvas a mentirme para tranquilizarme." / "—Lo intento." / "—No. Hazlo.", eco del jueves y "Esta no se apagó." (381–419); resaca con "—¿Sigue ahí?" / "—No la veo." / "No era lo mismo que no estuviera.", gato en el bolso sin cerrar y coda (421–447); `Continuará…` (449).
 
-### 2.3. Objetivos de `07`: **5 de 7** (+1 parcial)
+No se ha tocado ninguna de las frases suprimidas en la corrección aprobada (ni "El niño se fue corriendo después de agradecer.", ni "Risas fáciles. / Tensión difícil.", ni "Ren miró el cielo ya vacío…", ni "menos de un segundo"). Los 5 bloques de 3+ líneas del capítulo (openings, llaveros, takoyaki, máscara, promesa) quedan como estaban.
 
-| Objetivo | Cómo se cumple |
-|---|---|
-| Avanzar la historia | Promesa de Aoi sellada (l. 317–321); luz geométrica vista el Día 7 (l. 349); avance mínimo y suficiente del arco. |
-| Desarrollar personaje | Ren: "No quiero irme" (l. 157) y su instinto de supervivencia doméstico (l. 55); Aoi: frontal, ahora pide en vez de esquivar (l. 317, 369, 375); Yui y Miyako con voz propia (l. 19, 81). |
-| Mostrar regla nueva del mundo | No aplica: el arco sigue en registro pasivo; la luz es señal, no regla. No hace falta. |
-| Fortalecer relaciones | Ren–Aoi (banca, puente); familia (desayuno, juego, parque, cena); Aoi–Miyako ("—Claro, hija.", l. 51). |
-| Generar misterio | La luz sin explicar (l. 349–361), "—No siempre." (l. 295), la llamada de Aoi que no insistió (l. 297). |
-| Preparar conflicto futuro | "—No. Hazlo." (l. 375) es la condición que el cap. 8 pondrá a prueba ("no finjas que no cambió"); la mudanza sigue abierta; la luz enlaza con el cap. 8. |
-| Resolver parcialmente uno anterior | Parcial y sin cerrar, como manda `08` §6: la duda de la confesión del cap. 5 se mantiene ("Ren quiso preguntarle qué quería decirle realmente", l. 335); la promesa del cap. 5 ("no desaparezcas sonriendo") se endurece aquí en "no vuelvas a mentirme para tranquilizarme" (l. 369). |
+### 2.3. Acuerdos del autor (lote 1, cap. 7): los cuatro aplicados
 
-### 2.4. "Lo que NO debe revelarse todavía"
+1. **A1 (sala y reparto de controles):** ✓ l. 59–61. Miyako ocupada en el sofá (prepara l. 81), Takumi sentado (prepara l. 89), Yui repartiendo controles (prepara l. 63), Aoi en el suelo contra el sofá, Ren con el control en la mano (prepara l. 89–103). Sin réplicas nuevas en A1.
+2. **B3 (vuelta al kiosco y a la familia):** ✓ l. 181–185, con la frase aprobada **literal**: "—Ya no suena mal —dijo Takumi, y se volvió." (l. 183), eco exacto de "sonaba mal" (l. 123), una sola réplica de Takumi, sin discurso. Yui con reproche de gamer sin cifras; Miyako repartiendo las brochetas ya compradas (l. 123); "Ninguno preguntó qué habían hablado en la banca" (ninguno verbaliza la escena íntima).
+3. **D2 (abanico y cambio de lado):** ✓ l. 255–257. El abanico queda presentado antes de l. 299 ("Aoi le golpeó el brazo con el abanico"), uso práctico ("se daba aire") y no coqueto; Ren cambia de lado **sin verbalizarlo** y Aoi no lo comenta ni lo agradece en ningún punto posterior; la semilla de "Llegar antes de que algo se rompa." (l. 313) gana cuerpo sin explicarse.
+4. **C2 (el domingo que se guarda):** ✓ l. 197. Una sola línea, sin diálogo, sin anunciar futuro ni mudanza, sin explicar la memoria; recoge el "Quiero acordarme de este día" de Aoi (l. 159) y deja 199 ("Porque esa noche era el festival.") como última línea. (Reparos de forma en el hallazgo 2.)
 
-Respetado. Sin porcentajes (el 1,7 % no aparece; coherente con `08` §6 y ficha 07), sin nombrar Arena, Resonancia, evaluación ni símbolo, y sin explicar qué es la luz. El contenido de la confesión de Aoi sigue oculto: solo se dice que Ren quiso preguntar y no lo hizo (l. 335–337). Correcto.
+### 2.4. Función de `06`/`09` y "lo que NO debe revelarse todavía"
 
----
+- **Función:** se mantiene intacta. Sigue siendo la última calma y la consolidación de la promesa; los añadidos no la desvían hacia misterio ni hacia comedia de situación: los beats de la luz (381–447) y la promesa (337–373) conservan el mismo peso y la misma posición final. El festival sigue reconociendo la crisis (l. 205–207) y el barrio sigue "fingiendo una noche normal".
+- **Secretos:** no se adelanta nada. Sin 1,7 % ni porcentaje alguno; sin "sincronización"; sin Luna explicada, Arena, Observadores, Resonancia explicada, símbolo, Lyra, Mika, Haru, Daichi, Ryo; sin ampliar la abuela/hospital (solo el roce intacto de l. 127), la mudanza, el accidente ni la infancia; la confesión de Aoi sigue sin resolverse (l. 377–379); la luz sigue sin explicarse.
+- **`09` (fila 7) y `06`:** el borrador no añade nada que obligue a cambiar ni el resumen ni la siembra de `06`/`09`/ficha 07. Tras la aprobación, el Archivista solo tendrá que actualizar el conteo (1.728 → 2.114) y la extensión de la ficha 07.
+- **Objetivos (`07`, mínimo 3 de 7):** siguen cumplidos **5 completos y 1 parcial** — 1 (promesa y luz), 2 (Ren, Aoi, Miyako, Yui, Takumi), 4 (Ren–Aoi, familia, Miyako–Aoi), 5 (la luz sin explicar, "—No siempre."), 6 (la condición "—No. Hazlo.", la mudanza abierta) y 7 parcial (la confesión pendiente). El 3 no aplica (registro pasivo, como ya fijó el veredicto previo). Los añadidos refuerzan sobre todo 2 y 4, y de paso 1, 6 y 7; ninguno introduce pista nueva.
 
-## 3. Ritmo
+### 2.5. Qué cambia al final respecto del publicado
 
-- **Extensión:** 1.418 palabras frente al rango normal 1.500–2.200 de `07`. No es defecto: `07` (l. 143) dice que un capítulo corto está bien si contiene un episodio completo, y la propia guía recuerda (l. 176–179) que los caps. 1–32 mantienen promedio de 1.600. El episodio está completo (domingo de la mañana a la noche) y no hay párrafos de relleno. **No alargar por cuota.**
-- **Reparto por escenas:** 9 escenas / 1.418 palabras ≈ 158 palabras de media. Desayuno (≈250), juego (≈300) y parque (≈350) respiran; la cena (l. 173–179) es una bisagra de cuatro párrafos que funciona. La noche del festival, en cambio, son 5 escenas (l. 183–379, ≈800 palabras) con 4 `***` (ver hallazgo 3).
-- **Dónde se arrastra:** en ningún bloque largo. El tramo menos eficiente es el centro de los puestos (l. 229–263), donde la misma mecánica de duelo verbal se repite tres veces y la tensión se enuncia en una etiqueta (ver hallazgo 5).
-- **Dónde se apresura:** la salida del puente y el cierre (l. 381–393) pasan de la alerta de Aoi a la broma en pocas líneas; y el tránsito de la cena al festival se resuelve en "Porque esa noche era el festival." (l. 179), lo que es aceptable como bisagra. El pico (l. 341–379) no se apresura.
-- **¿Se cuenta dos veces el mismo episodio?** No. El festival es material nuevo, la luz del cap. 7 es distinta de la del cap. 5 (aquí oculta por el humo y vista desde el festival), y la promesa nueva arranca del cap. 5 sin resolver la confesión. No hay bloque de diálogo de 3+ líneas que calque los caps. 5, 6 u 8 (comprobación manual).
-
----
-
-## 4. Tensión y emoción
-
-- **El núcleo emocional funciona.** La banca del parque es lo mejor del capítulo: "—No quiero irme" (l. 157) llega ganado porque antes se vio a Ren inmóvil, midiendo el ruido del parque (l. 147); "—Entonces recuérdalo bien, idiota." (l. 169) cierra sin cursilería. En el puente, "—Te lo prometo." / "—¿Aunque te mudes?" / "—Aunque me mude." / "—¿Aunque no te mudes?" / "—También." (l. 321–329) es un trato entre dos, no una declaración.
-- **El pico de tensión está bien puesto.** La luz (l. 349) y el intercambio "—Lo intento." / "—No. Hazlo." (l. 373–375) son la cima; "casi como una grieta fugaz" (l. 377) es una buena imagen de cierre de motivo.
-- **El humor alivia y corta según dónde.** El desayuno y el juego son alivio limpio ("—Apoyo la resistencia civil con miel.", l. 19; "—Depende de que eres malo.", l. 71). En los puestos, los tres duelos seguidos bajan la presión justo antes de la promesa (hallazgo 5). El cierre vuelve al chiste después de la luz y desactiva el resto de tensión (hallazgo 2).
-- **Romance:** avanza un paso y no se resuelve; Aoi no se vuelve sumisa (pone condiciones y se defiende), Ren no presume ni cambia de carácter. El beat de Miyako ("dulzura peligrosa" / "—Claro, hija.", l. 49–51) es complicidad familiar, no resolución.
-- **Acción:** no la hay y no hace falta; el capítulo es slice-of-life con presión emocional y anomalía.
+Nada de trama ni de información: es la misma cadena de hechos (promesa → luz → "—No. Hazlo." → "—No la veo."). Cambia la **puesta en escena** de lo que ya existía: Takumi y Miyako dejan de aparecer "de la nada" en la sala; la vuelta del parque tiene familia; el abanico tiene origen; el gesto de Ren de l. 257 y la línea de l. 197 dan cuerpo a motivos ya sembrados (el "llegar antes", el "acordarme de este día"); el cierre de la estrella en la baranda (l. 341) paga el llavero D07 justo antes de la promesa. Las relaciones no cambian de estado: solo ganan un gesto doméstico más, que es lo que el plan pedía.
 
 ---
 
-## 5. Estructura y escenas
+## 3. Longitud y relleno
 
-- **Apertura:** imagen y voz, no explicación (l. 9–11, delantal y espátula). El arranque repite "por la mañana" (ver hallazgo 6, menor).
-- **Desarrollo con diálogo y acción:** las nueve escenas tienen diálogo o gesto; el desayuno, el juego, el parque, la promesa y la luz son escenas completas. Hay momento humano/cotidiano sobrado (comida, juego, paseo, ramen, puestos).
-- **`***`:** formato correcto (solo `***` dentro del capítulo, `---` solo bajo el encabezado). El uso, en cambio, está sobrecargado en el festival: cortes en l. 221, 265, 299 y 339 dentro de la misma salida continua (ver hallazgo 3).
-- **Gancho final:** el gancho existe (la luz, "—No. Hazlo.", "No la pierdas"), pero los últimos párrafos lo cambian por la broma del borrador de literatura y la salida del festival (l. 387–393) (ver hallazgo 2).
-- **No es final de arco:** cierre `Continuará…` correcto.
-
----
-
-## 6. Misterio y arco
-
-- **Avanza el arco por la vía del misterio exterior** (la luz se suma a la luz del cap. 5 y a los pulsos del cap. 6) **y por la vía emocional** (promesa y condición de Aoi). Ninguna respuesta se resuelve: no se dice qué es la luz, no se ven nombres ni sistema.
-- **Siembras de `08` §6 / ficha 07 pagadas:** llavero de gato/estrella (l. 237–245, 367, 381; compatible con §8 D07: Aoi el gato, Ren la estrella; el "Ren quiso darle el gato" de l. 239 no contradice la corrección del cap. 27 porque Aoi se lo arrebata), la promesa de salida (l. 317–321; pagará en Arco 9/10 según §6) y la luz que no es fuego artificial (l. 349–361).
-- **Primer activo de `08` §6 cap. 6:** "—Siempre haces eso." / "—Llegar antes de que algo se rompa." / "—No siempre." (l. 287–295) enlaza con la habilidad oculta de Ren y con la siembra del accidente (cap. 1) sin explicitar nada. Buen uso.
-- **Respeto del calendario:** "El domingo por la mañana" / "El domingo por la noche" coincide con `08` §9.2 (Día 7, domingo: el día normal y el festival; todavía sin 1,7 %).
+- **Cifra:** declarada **2.114**. Comprobación por bloques sobre el recuento oficial del publicado (1.728, `09` y `08` §8): 1.728 + 386 = **2.114** exacto. (No he podido ejecutar `Utilidades/contar-palabras.ps1` en esta revisión, sin shell; el cálculo por bloques coincide con la cifra declarada, así que la doy por confirmada.)
+- **Banda:** 2.114 cae dentro de **2.050–2.150** (objetivo 2.100 ±50), dentro del rango vigente **2.000–2.500** para capítulo normal (`07` §LONGITUD; `08` §8) y por debajo del techo interno de 2.250. Correcto.
+- **Reparto:** el total está en el rango del plan (321–419; central 372) pero unos +14 por encima del central, concentrados en **C2** (24 palabras frente a 10–14). Se compensa con E1 (31, en el mínimo de 31–42) y E2 (14, en el mínimo de 14–21). No hay que recortar por extensión.
+- **¿Cada añadido hace algo visible?** Sí: A1 fija posiciones y evita apariciones desde la nada; A2 cierra la mañana antes del contraste de l. 111; B1 enlaza el teléfono con el duelo de openings y muestra a Ren distrayendo sin nombrar lo que pesa; B2 da cuerpo al gesto de Aoi antes del "inmóvil" de l. 157; B3 reintegra a la familia y remata el gag de la bicicleta con una frase de Takumi; C1 alarga la risa antes del corte; C2 es el eco del "Quiero acordarme"; D1 añade un paso al reencuentro; D2 presenta el abanico y siembra el "llegar antes"; D3 hace visible el motivo del gato antes de "—Se parece a ti."; E1 paga el llavero en la baranda y da un silencio compartido antes de la petición; E2 da peso al "—Bien." y prepara el impulso de preguntar de l. 377. Ninguno resume, ninguno repite un beat de los caps. 6 u 8 (ni laboratorio, ni pulsos, ni aviso de la 1:03, ni fallos, ni chat, ni televisión de la crisis, ni sonda; la "herencia a una cabra" de C1 es comedia dentro del televisor, no la televisión informativa de los caps. 6 y 8, y Takumi no está mirando noticias en C1).
+- **Único riesgo de relleno:** el último tercio de C2 ("los vasos distintos, las caras alrededor") repite un sintagma literal de l. 195 y alarga una línea que tenía que ser breve (hallazgo 2). Suprimir el eco y dejar la línea en ~14 palabras mantiene el beat y devuelve el capítulo a ~2.106, todavía en banda.
 
 ---
 
-## 7. Formato y densidad (detección rápida)
+## 4. Ritmo, tensión y estructura
 
-- **Encabezado (l. 1–7):** `# RESONANCIA: El Último Asiento Frente a la Arena` / `## ARCO 1 - EL CIELO ANTES DE ROMPERSE` / `## Capítulo 07 - El Día Más Normal del Mundo` + `---`. Guion corto, dos dígitos, línea `---` presente. Correcto.
-- **Separadores:** 8 `***` en l. 57, 109, 171, 181, 221, 265, 299, 339; `---` solo en l. 7. Formalmente correcto; el exceso se comenta en el hallazgo 3.
-- **Cierre:** `Continuará…` en línea propia, sin negrita (l. 395). Correcto.
-- **Comillas:** solo rectas, en l. 135 (`"Niebla Carmesí"`), 137 (`"Órbita de Sal"`), 317 (`"luego"`) y 355 (`"nada"`). 0 tipográficas.
-- **Diálogo:** raya pegada, atribución en la misma línea, sin comillas alrededor del diálogo; sin diálogo partido en párrafos separados. No hay chat ni bloque de sistema en este capítulo. Correcto.
-- **Números:** no hay porcentajes ni decimales en el capítulo (correcto: el 1,7 % no debe aparecer en el 7).
-- **Techos de densidad (`07`):** `Como si…` 1 (l. 79) ≤ 2,5; `Demasiado + adjetivo` 0; `por primera vez` 0; `…en el pecho` 0; `—Lo sé.` / `—¿Por qué?` / `—No lo sé.` 0 exactos (l. 151 "—¿Por qué suena a despedida?" no es la fórmula tocada); bloques de diálogo de 3+ líneas repetidos: 0 (comprobación manual contra caps. 5, 6 y 8). `Utilidades/auditar-duplicados.ps1` no se ha ejecutado en esta revisión.
-- **Nota:** la repetición de l. 279/281 no es bloque de 3+ líneas y el script no la detectaría; por eso va reportada como hallazgo 1.
+- **El domingo sigue siendo normal y cálido.** Mañana (desayuno → juego → corte), tarde (parque → banca → vuelta a la familia), cena, festival (llegada → puestos → máscaras → niño → llaveros/borrador) y puente (promesa → fuegos → luz → resaca). El reparto de humor no ha cambiado: A1 y A2 no añaden réplicas (solo gestos y una frase de Takumi en B3, aprobada por el autor), así que el presupuesto de chistes de la mañana no ha crecido; C1 suma un gag silencioso (la imitación de Yui) sin segunda ronda de duelos; D2 no crea duelo verbal. No se ha convertido en fiesta chistosa.
+- **El puente conserva su peso.** E1 es un beat callado de tres frases antes de que Aoi hable; no adelanta el cielo (la única mirada al cielo antes de los fuegos sigue siendo la de l. 345, intacta), no repite "los fragmentos de vidrio de colores" (l. 339) y no toca la cadena de la promesa (337–373). E2 da un gesto de alivio de Aoi sin darle réplica y sin tocar el "Ren quiso preguntarle…" (l. 377). De 381 a 449 no se ha añadido nada: la luz, "—No. Hazlo." y la resaca conservan su lugar y su gancho.
+- **Apertura y cierre:** intactos. La apertura sigue abriendo con imagen y autoridad (l. 9–13) y el cierre sigue con "—¿Sigue ahí?" / "—No la veo." / "No era lo mismo que no estuviera." y la coda de l. 447, sin aflojarse.
+- **Transiciones:** los 4 `***` siguen en los mismos cortes amplios (mañana/parque, parque/cena, cena/festival, festival/puente), que son exactamente los cambios de lugar y tiempo del día; las 12 inserciones caen dentro de escenas ya existentes y no piden separador. El `***` de l. 335 separa festival y puente, no un beat suelto. Correcto según `07` §ESTRUCTURA ("marca con `***` los cambios amplios de lugar, tiempo o conciencia").
+- **¿Se cuenta dos veces algo?** No. No hay repetición de contenido ni de estructura con los caps. 6 u 8, ni un segundo episodio dentro del propio capítulo. B1 y B2 son el mismo paseo, con función distinta (distracción amable / confianza callada) y separados por el duelo de openings intacto. La única repetición de contenido es de detalle dentro del propio añadido: A1 describe a Takumi con café y dieciséis líneas después l. 89 lo vuelve a describir igual (hallazgo 1); C2 copia "vasos distintos" de l. 195 (hallazgo 2). Son ecos locales, no episodios.
+- **Dónde se arrastra / se apresura:** no hay escena nueva que se arrastre ni tramo clave despachado. El capítulo mantiene su curva: sube en la banca (l. 159–179), baja a propósito en la cena (l. 189–199, bisagra de párrafos cortos), respira en los puestos y sube en el puente.
 
 ---
 
-## 8. Hallazgos (máximo 7; ordenados por gravedad)
+## 5. Voces y POV
 
-**Bloqueantes: 0. Graves: 2. Medios: 3. Menores: 2.**
-
-### 1. GRAVE — Dos frases consecutivas dicen lo mismo en el beat del niño
-
-**Ubicación:** l. 279–281.
-
-> "Un niño pequeño tropezó cerca de ellos y Ren lo sostuvo antes de que cayera al suelo. El niño le dio las gracias y siguió corriendo." (l. 279)
-> "El niño se fue corriendo después de agradecer." (l. 281)
-
-**Qué falla:** la misma acción (el niño agradece y se va corriendo) se narra dos veces seguidas, con el mismo sujeto y sin matiz nuevo. Se lee como residuo de dos versiones de la frase. Rompe el ritmo justo antes del mejor beat del capítulo ("—Siempre haces eso." / "—Llegar antes de que algo se rompa.", l. 287–291) y hace dudar al lector del cuidado del texto.
-
-**Sugerencia:** conservar l. 279 y eliminar l. 281, o —si se quiere una pausa antes de la réplica de Aoi— sustituir l. 281 por un gesto distinto y breve (el niño mirando atrás, o Aoi mirando a Ren en vez de al niño). No tocar la caída, el gesto de Ren ni "Siempre haces eso."
-
-### 2. GRAVE — El cierre devuelve la broma y diluye el gancho
-
-**Ubicación:** l. 381–395, tras el pico de l. 341–379.
-
-> "Cuando bajaron del puente, Aoi guardó el llavero de gato en su bolso y señaló la estrella colgada de la mochila de Ren." (l. 381) … "—Eso dijiste de mi borrador de literatura en tercero." … "Volvieron a reír. Los faroles del festival fueron quedando atrás mientras caminaban hacia la salida." (l. 393) / "Continuará…" (l. 395)
-
-**Qué falla:** el pico real del capítulo (la luz, "—Lo intento." / "—No. Hazlo.") queda a mitad del cierre, y los últimos párrafos bajan a la broma del borrador de literatura y a la salida del festival. El lector cierra el capítulo con buen ánimo, no con la inquietud que abre el cap. 8. Contra `07` §Estructura 6 ("Los últimos párrafos deben hacer que el lector quiera abrir inmediatamente el siguiente capítulo") y `01` ("cierres de capítulo con gancho"). No es bloqueante porque el gancho existe y la siembra del `06` ("la luz que no es un fuego artificial") está presente.
-
-**Sugerencia:** preservar la confirmación de llaveros ("—No la pierdas.", l. 383), que es ancla de canon y semilla del cap. 31, pero reubicarla **antes** del puente (por ejemplo, al salir de los puestos o al subir al puente) y cerrar con la resaca de la luz: el último fuego deshaciéndose en humo, Aoi apretando el gato, Ren mirando el cielo ya vacío mientras bajan. Si no se quiere reordenar, añadir tras la risa un beat breve en que el buen ánimo se raje (la sonrisa de Aoi apagándose cuando mira hacia arriba). Sin explicar qué es la luz.
-
-### 3. MEDIO — La noche del festival está partida en cinco escenas por cuatro `***`
-
-**Ubicación:** cortes en l. 221, 265, 299 y 339; escenas 5–9 (l. 183–379) dentro de una misma salida continua. Balance: 9 escenas y 8 `***` en 1.418 palabras (un corte cada ≈155 palabras).
-
-**Qué falla:** `07` y `01` piden `***` para cambios amplios de lugar, tiempo o conciencia. Aquí l. 265 (de los puestos a las máscaras), l. 299 (de las máscaras al puente) y l. 339 (del puente a los fuegos artificiales) separan beats consecutivos de la misma caminata, sin salto de lugar ni de tiempo; solo l. 221 (llegada → recorrido por los puestos) admite defensa. El efecto es que la noche se lee como cinco estampas y la tensión arranca de cero tras cada corte, justo en el tramo que debe acumular hasta la luz y la promesa. Precedente: en el cap. 5 un `***` dentro de la caminata se marcó grave; aquí es menor porque cada estampa tiene su beat.
-
-**Sugerencia:** consolidar. Por ejemplo: unir 221–297 en una sola escena de puestos/máscaras (con líneas en blanco, sin `***`), mantener el corte del puente o unir también puente y fuegos artificiales, y dejar el `***` antes del cielo (l. 339) como único quiebre de la noche. Objetivo aproximado: 5–6 `***` en el capítulo. No mover ni borrar los beats.
-
-### 4. MEDIO — El festival no reconoce la crisis reciente
-
-**Ubicación:** l. 183 ("faroles rojos, humo de parrillas y una canción vieja…"), l. 301 ("La multitud quedó atrás"), l. 343 ("La gente aplaudió"), después de la ALERTA GLOBAL del viernes (cap. 5) y de los pulsos lunares y la suspensión del colegio del sábado (cap. 6).
-
-**Qué falla:** el festival del domingo se ve lleno y corriente, sin una sola línea que lo haga verosímil tras lo del viernes y el sábado. No contradice canon (nada prohíbe que se celebre), pero el lector puede preguntarse por qué hay verbena y multitud con el mundo así, y se pierde la ocasión de que la "última calma" de `06` se sienta **elegida** y frágil. Ahora mismo la calma del festival existe porque el texto no mira la crisis.
-
-**Sugerencia:** añadir una o dos líneas concretas, sin explicar nada: al llegar (l. 183–189), que Ren note que hay menos puestos o menos gente que otros años, o que la música suena más alta de lo necesario; en el puente o en los fuegos, una mirada de Aoi al cielo antes de hablar. Que se vea que el barrio decidió fingir una noche normal. No tocar el origen de la luz.
-
-### 5. MEDIO — Los puestos encadenan la misma mecánica de réplica y la tensión se etiqueta
-
-**Ubicación:** l. 229–237 (tiro al blanco), l. 247–249 ("—Eso fue cursi." / "—Fue agresión poética."), l. 251–259 (takoyaki: "—Demándame." / "—Ya redacté el caso."), l. 271–277 (máscara: "—Violencia injustificada." / "—Justificadísima."), l. 261–263 ("Risas fáciles. / Tensión difícil.") y l. 237 ("Ganaron un llavero de estrella y uno de gato furioso.").
-
-**Qué falla:** (a) tres intercambios seguidos (más el de la máscara) tienen la misma forma —Aoi afirma, Ren contesta en seco, Aoi cierra con una regla inventada—; es gracioso, pero baja la presión antes de la promesa y convierte el centro en la zona más prescindible. (b) "Risas fáciles. / Tensión difícil." (l. 261–263) **nombra** el subtexto en lugar de dramatizarlo; en los puestos no hay un gesto concreto que sostenga esa "tensión difícil". (c) "Ganaron un llavero…" (l. 237) llega justo después de "Perdieron en tiro al blanco." (l. 229) sin decir en qué puesto ni cómo, y esos llaveros son el ancla de canon del capítulo: conviene que su origen no se elida.
-
-**Sugerencia:** dejar como máximo dos duelos verbales (tiro al blanco y takoyaki, o takoyaki y máscara) y cambiar el que sobre por un beat callado que cargue la tensión sin nombrarla (la risa de Aoi llegando tarde, sus dedos cerrándose sobre el gato cuando pasa una familia). Explicitar en una cláusula de dónde salen los llaveros y sustituir "Risas fáciles. / Tensión difícil." por una imagen o retirarla. Sin añadir explicación.
-
-### 6. MENOR — Dos costuras de tiempo en la apertura y en el cierre de la escena del juego
-
-**Ubicación:** l. 9–11 ("El domingo por la mañana… / Lo anunció a las ocho de la mañana…") y l. 107 ("Nadie mencionó la tabla I.R. en todo el día. Ni el video. Ni las noticias.").
-
-**Qué falla:** (a) la apertura enuncia dos veces la misma hora ("por la mañana" / "a las ocho de la mañana"). (b) l. 107 habla de "todo el día" desde dentro de la escena de la mañana, cuando la tarde y la noche todavía no se han narrado (l. 111 "Por la tarde", l. 183 "El domingo por la noche"): el resumen se adelanta al día.
-
-**Sugerencia:** fusionar las dos frases de apertura en una sola con la imagen (delantal, espátula) y retrasar o reformular l. 107 ("Nadie lo mencionó en la mesa. Ni en el juego. Ni en el parque."), o bien dejarlo como prolepsis decidida y quitar las reanclas "Por la tarde" / "El domingo por la noche". Opcional.
-
-### 7. MENOR — "Cinco personajes del juego" con tres jugadores en escena
-
-**Ubicación:** l. 81.
-
-> "—Cinco personajes del juego contra el destino, pero uno no sabe distinguir izquierda de derecha."
-
-**Qué falla:** en pantalla juegan Ren, Yui y Aoi; Takumi observa con café y Miyako narra desde el sofá. Si Miyako cuenta personajes del juego, el lector no lo sabe; si cuenta jugadores, el número no cuadra. Es un chiste de paso, pero el número hace tropezar.
-
-**Sugerencia:** cambiar a un número neutro o exacto ("Tres héroes contra el destino…", o "los cinco personajes del juego"), o quitar la cifra. Opcional.
+- **Ren:** reservado y seco, sin presumir. Se sostiene en lo nuevo: "Se descubrió caminando más rápido de lo que quería admitir." (l. 213, interior; no lo dice), "sin decirlo" (l. 257, el gesto lo habla por él), "Ren buscó un tema que no pesara y lo encontró en su lista de siempre…" (l. 131, cuida a Aoi sin nombrar el mensaje), y en C2 "se guardó la escena" (l. 197, lo siente y no lo dice). No se le da ningún discurso ni rasgo arrogante.
+- **Aoi:** frontal, cariñosa, perceptiva, no sumisa. En lo nuevo solo gana gestos observables ("dejó caer los hombros", l. 155; "se daba aire con un abanico", l. 255; "soltó el aire…", l. 375) y ninguna línea la vuelve servil ni la hace comentar o agradecer el gesto de Ren (l. 257 y ss.). Su "Siempre haces eso." (l. 311) sigue siendo la que lee.
+- **Miyako:** centro emocional, sin despiste y sin adivinar nada de la tabla ni del teléfono; en A1 solo se ocupa de su rincón del sofá (l. 59), y en B3 reparte las brochetas (l. 181). Su diálogo de la mañana (13, 19, 45, 51, 83–87) está intacto.
+- **Takumi:** brevísimo y con peso. Recibe **una sola** réplica nueva, la aprobada, y es seca y literal (l. 183); en A1 no habla (l. 59); el chiste de la tostadora (l. 105) sigue siendo el único otro de la mañana; en la cena no se le añade nada.
+- **Yui:** 13 años, gamer, sarcástica, competente. En B3 el reproche es de gamer y sin cifras (l. 181); en C1 imita con la boca llena (l. 193); en A2 exige la revancha con el dedo en alto (l. 109), sin marcas ni puntuaciones inventadas. No se le ha hecho adulta.
+- **Mika:** no aparece y no toca; correcto (su material es de otros capítulos).
+- **POV:** omnisciente cinematográfico con foco en Ren. Todas las líneas nuevas se sostienen desde la cámara o desde la observación de Ren: no hay pensamiento de Aoi, Miyako, Yui ni Takumi narrado desde fuera; no hay cambio de conciencia dentro de una frase; no hay dos referentes femeninos en una misma línea que dejen pronombre ambiguo (A1 enumera a cada uno con su nombre o su rasgo). E2 ("había estado conteniendo", l. 375) es físico y observable, no interioridad ajena.
 
 ---
 
-## 9. Lo que ya funciona y debe preservarse
+## 6. Formato y densidad (verificación rápida)
 
-- **Apertura:** l. 9–13 ("—Si el mundo insiste en ponerse raro, nosotros insistimos en desayunar bien."); la mesa de pancakes torcidos y "una cantidad sospechosa de miel" (l. 15); "—Apoyo la resistencia civil con miel." (l. 19); "—La normalidad también requiere logística." / "—Entonces siéntate recto." (l. 23–27).
-- **Aoi en casa:** "Auditoría de refrigerador." / "—Las amenazas no esperan horario." (l. 31–37); "—Yo solo soy vecina." / "—Claro, hija." / "Aoi se puso roja." / "Ren fingió no verlo, porque a veces su instinto de supervivencia sí funcionaba." (l. 47–55).
-- **Juego cooperativo:** "—¡Esa es tu derecha!" / "—Depende de la perspectiva." / "—Depende de que eres malo." (l. 67–71); "—Traición —dijo Yui, herida." / "—Fue sabotaje emocional —respondió Aoi." (l. 75–77); "—Los hábitos no descansan." (l. 95); "Nadie mencionó la tabla I.R. en todo el día. Ni el video. Ni las noticias." (l. 107, con la reserva de ubicación del hallazgo 6).
-- **Parque:** "En el cielo no se veía ningún avión. / Y quizá por eso dolía." (l. 115–117); Takumi arreglando la cadena de la bicicleta "porque 'sonaba mal'" (l. 119); la discusión de openings (l. 125–143); "—Quiero acordarme de este día." / "—¿Por qué suena a despedida?" / "—Porque todo últimamente suena a despedida." (l. 149–153); "—No quiero irme." … "—Entonces recuérdalo bien, idiota." (l. 157–169).
-- **Puente:** "—Antes de que termine el verano, quiero una salida de verdad. Solo nosotros. Sin escaparte, sin llamadas, sin "luego"." (l. 317); "—¿Aunque te mudes?" / "—Aunque me mude." / "—¿Aunque no te mudes?" / "—También." (l. 323–329); "Ren quiso preguntarle qué quería decirle realmente. Lo tuvo en la punta de la lengua." (l. 335).
-- **Luz y condición:** "Una luz fría, inmóvil, muy por encima de los fuegos. Geométrica. Antinatural." (l. 349); "Ren quiso decir "nada". / No lo dijo." (l. 355–357); "Aoi apretó el llavero de gato entre los dedos." (l. 367); "—Entonces no vuelvas a mentirme para tranquilizarme." / "—Lo intento." / "—No. Hazlo." (l. 369–375); "casi como una grieta fugaz" (l. 377).
-- **Canon del llavero:** "—Se parece a ti." … "—Entonces tú te quedas la estrella, para ver si aprendes a brillar un poco." (l. 241–245); "Aoi guardó el llavero de gato en su bolso y señaló la estrella colgada de la mochila de Ren." (l. 381).
-- **Takumi y Miyako:** "Aoi ocupaba el sofá, mientras Miyako fingía no mirarlos y Takumi seguía las noticias de reojo." (l. 177); "—Si la tostadora tuviera mala postura, sí." (l. 101–103; ver §10).
+- **Encabezado (l. 1–7):** `# RESONANCIA: El Último Asiento Frente a la Arena` / `## ARCO 1 - EL CIELO ANTES DE ROMPERSE` / `## Capítulo 07 - El Día Más Normal del Mundo` + `---`. Guion corto, dos dígitos, título exacto. ✓
+- **Separadores:** 4 `***` (113, 187, 201, 335); sin `***` nuevo; sin `---` dentro del cuerpo. ✓
+- **Comillas:** solo rectas; ninguna tipográfica (barrido de `“ ”` = 0). Aparecen en l. 9, 123, 143, 145, 357 y 399, todas del publicado. ✓
+- **Diálogo:** rayas pegadas, atribución en la misma línea; la única réplica nueva (l. 183) cumple el patrón. No hay réplicas partidas en dos párrafos. Sin chat, sin bloque de sistema, sin cita de bloque. → ✓ (El "Luego murmuró:" de l. 307 con su raya en la línea siguiente es del publicado, intacto; no es aporte de la ampliación.)
+- **Números:** sin porcentajes ni decimales; todo en letra ("cinco minutos", l. 209). No se crean números nuevos. ✓
+- **Cierre:** `Continuará…` en línea propia, sin negrita (449). ✓
+- **Techos (`07` §DENSIDAD DE ESTILO), recuento sobre el borrador:**
+
+| Patrón | Borrador | Techo / regla | Veredicto |
+|---|---:|---|---|
+| `Como si…` | 2 (81, 435) | ≤ 2,5; 0 nuevos | ✓ igual que el publicado |
+| `Demasiado + adjetivo` | 1 (435, "Demasiado limpio.") | ≤ 1,2; 0 nuevos | ✓ igual |
+| `por primera vez` | 0 | 0 nuevos | ✓ |
+| `…en el pecho` | 0 | prohibido añadir | ✓ |
+| `—Lo sé.` / `—¿Por qué?` / `—No lo sé.` en raya | 0 | 0 nuevos | ✓ (l. 161 "—¿Por qué suena a despedida?" no es la fórmula) |
+| `seguir`/`sigue`/`seguía`/`siguió` | 7 (157, 195, 303, 305, 405, 427, 447) | 0 formas nuevas | ✓ las 7 son del publicado |
+| `un segundo` / `segundos` | 6 (103, 153, 219, 235, 279, 391) | 0 nuevos | ✓ igual |
+| `silencio` | 1 (253) | 0 nuevos | ✓ |
+| `Nadie…` | 2 (11, 111) | 0 nuevos | ✓ (B3 usa "Ninguno preguntó", l. 185) |
+| `no dijo nada` / `sin decir nada` | 2 (127, 305) | 0 nuevos | ✓ ("sin decirlo" de l. 257 no entra en la fórmula) |
+| Bloques de diálogo de 3+ líneas repetidos | 0 | 0 | ✓ comprobación manual: lo nuevo no llega a 3 líneas y los 5 bloques del capítulo están intactos |
+
+- `Utilidades/auditar-duplicados.ps1` **no se ha ejecutado** en esta ronda (sin shell); las comprobaciones anteriores son manuales y los recuentos coinciden con los techos declarados en el plan (§5).
 
 ---
 
-## 10. Otros puntos revisados sin hallazgo
+## 7. Hallazgos (máximo 7; ordenados por gravedad)
 
-- **Takumi bromista (l. 101–103):** "—Si la tostadora tuviera mala postura, sí." es seco, corto y único; funciona en el único día en que al padre se le permite un chiste y no rompe "Habla poco" (`07`). Solo vigilar que no se repita en capítulos de tensión.
-- **"sin tocar" (l. 29) y "Yo solo soy vecina" (l. 47):** coherente con el canon de Aoi (entra sin tocar, usa la ventana) y con el trato de Miyako.
-- **"Aoi le golpeó el brazo con el abanico" (l. 273):** el abanico no se ha presentado antes, pero se entiende como parte del yukata (l. 189). Sin problema.
-- **"—Demándame." / "—Ya redacté el caso." (l. 257–259):** eco del chiste de la demanda del cap. 5 ("Voy a demandar a tu hermana." / "Haz fila."); funciona como gracia corriente entre ellos, no es bloque duplicado.
-- **Aoi no llega a ver la luz (l. 351–365):** "Aoi siguió su mirada, pero el siguiente estallido llenó el cielo de humo y color" y "—¿La viste de verdad?" deja claro que ella depende de la palabra de Ren; compatible con la ficha 07 ("Ren le cuenta a Aoi que la vio") y con que el cap. 8 no lo contradiga.
-- **Ren y el 1,7 %:** ausencia total del porcentaje; correcto según `08` §6 y §9.2.
-- **Densidad:** con 1 `Como si…` y 0 fórmulas de respuesta vacía, el capítulo está entre los más limpios del arco.
-- **Aoi y la abuela:** el único roce es "Aoi revisó el teléfono una vez. Ningún mensaje. Lo guardó sin decir nada." (l. 123); suficiente para un día de calma, sin contradecir el hilo del cap. 6/8.
+**Bloqueantes: 0. Graves: 0. Medios: 1. Menores: 5.**
+
+### 1. MEDIO — A1 repite la pose de Takumi ("sentado con café") que l. 89 ya describe
+
+**Ubicación:** l. 59 ("Miyako ocupó su rincón del sofá con una taza, y Takumi se sentó derecho con el café, callado."), l. 61 ("Ren ya sostenía su control en la mano.") frente a l. 89 (intacta: "Takumi, sentado con una taza de café, observó a Ren durante una partida.").
+
+**Qué falla:** A1 consigue su propósito (que a l. 81 y l. 89 Miyako y Takumi no aparezcan de la nada), pero deja la misma pose descrita dos veces en treinta líneas: "con una taza" (Miyako, l. 59) y "con el café" (Takumi, l. 59) chocan con "con una taza de café" (l. 89); "se sentó" y "sentado" repiten el verbo. El resultado es que l. 89, que en el publicado presentaba a Takumi, ahora puede leerse como una re-presentación. Es una costura de puesta en escena (no de canon ni de trama) y la línea intacta no debe tocarse: el arreglo va en A1. Detalle menor dentro del mismo bloque: "Yui repartió los controles uno por uno" (l. 61) y justo después "Ren ya sostenía su control en la mano" (l. 61) roza la contradicción (si los repartió, el "ya" sobra).
+
+**Sugerencia:** en l. 59, quitar el café de Takumi ("Takumi se sentó derecho, callado.") para que la taza de café aparezca por primera vez en l. 89, y en l. 61, quitar "ya" o sustituir la frase por un gesto distinto ("Ren se acomodó el control en la mano" o "Ren tenía el suyo delante, sin mirar la pantalla."). Se conserva todo lo demás de A1 y no se pierde ninguna posición en escena.
+
+### 2. MENOR — C2 repite literalmente "vasos distintos" de la línea anterior y se alarga sobre el reparto orientativo
+
+**Ubicación:** l. 197 ("Ren miró la sala, los vasos distintos, las caras alrededor, y se guardó la escena en el mismo sitio que la banca del parque.") frente a l. 195 (intacta: "La mesa estaba llena de vasos distintos.").
+
+**Qué falla:** el sintagma "vasos distintos" aparece en dos párrafos consecutivos y alarga (24 palabras) la línea que el plan quería breve (10–14): enumerar la sala tal como la acaba de enumerar el narrador dos líneas antes le quita filo al beat, que debe ser un gesto callado de Ren. Además, "en el mismo sitio que la banca del parque" es una comparación suelta; se entiende, pero pide un "donde". Se puede leer como anáfora deliberada (lo que el narrador mostró, Ren lo mira), y por eso es menor: no estorba al beat ni al "Porque esa noche era el festival." de l. 199.
+
+**Sugerencia:** dejar la línea en una sola frase sin enumerar: p. ej. "Ren miró la sala y se guardó la escena en el mismo sitio donde ya había guardado la banca del parque." (~18 palabras) o, si se quiere mantener el detalle de los vasos, no repetir el sintagma exacto ("los vasos, las caras alrededor"). Bajaría el total a ~2.106–2.110, todavía en banda 2.050–2.150.
+
+### 3. MENOR — A2 repite "llenar la sala" justo después de l. 107
+
+**Ubicación:** l. 109 ("Yui exigió la revancha con el dedo en alto, culpando otra vez a la derecha de Ren. La sala volvió a llenarse de ruido. El sol subió por la pared del fondo.") frente a l. 107 (intacta: "La risa llenó la sala. Ren bajó la mirada al control, sonriendo todavía.").
+
+**Qué falla:** "La risa llenó la sala" (l. 107) y "La sala volvió a llenarse de ruido" (l. 109) dicen lo mismo con la misma raíz en dos párrafos consecutivos. El "volvió a" puede leerse como eco deliberado, pero el efecto es de repetición y resta fuerza al remate de l. 107. Nada más del bloque molesta (revancha sin cifras, dedo en alto, sol subiendo: todo correcto).
+
+**Sugerencia:** quitar la frase "La sala volvió a llenarse de ruido." o cambiarla por un sonido concreto ("El grito de Yui tapó el prólogo del siguiente nivel." o simplemente dejar "Yui exigió la revancha… El sol subió por la pared del fondo."). No tocar l. 107 ni l. 111.
+
+### 4. MENOR — D1: dos "entre" y una búsqueda que no encaja del todo con "Aoi ya lo esperaba"
+
+**Ubicación:** l. 211 ("En la entrada del festival, Ren pasó entre la gente con las manos en los bolsillos, buscando entre los puestos una cara conocida.") frente a l. 215 ("Aoi ya lo esperaba.").
+
+**Qué falla:** (a) "entre la gente" y "entre los puestos" en la misma oración; (b) si Aoi ya lo espera en la entrada, "buscando entre los puestos" (dentro, entre las paradas) desenfoca dónde está ella: el lector la coloca entre los puestos y luego la encuentra esperando. Es una fricción de bloqueo mínima, no de canon. "Se descubrió caminando más rápido de lo que quería admitir." (l. 213) sí funciona: es interior de Ren y está en su voz.
+
+**Sugerencia:** quitar el segundo "entre los puestos": "…con las manos en los bolsillos, buscando una cara conocida entre la gente." (o "…buscando una cara conocida."). Mantiene el beat de llegada y encaja con l. 215.
+
+### 5. MENOR — D2: "hacia el pasillo" y "por el borde de la fila" presentan dos referentes espaciales que no estaban en escena
+
+**Ubicación:** l. 257 ("La gente venía de frente en oleadas; Ren se cambió de lado, hacia el pasillo, sin decirlo, y caminó junto a ella por el borde de la fila.").
+
+**Qué falla:** ni "el pasillo" ni "la fila" se han nombrado antes (el festival tiene "puestos", l. 249, y "faroles", l. 205): "el pasillo" puede ser el de los puestos o el de la gente, y "la fila" puede ser una cola o la hilera de puestos. La frase, con dos complementos de lugar y un punto y coma, pide al lector que reconstruya el callejón. El gesto —Ren se pone del lado de la gente sin decirlo— sí se entiende y cumple lo que aprobó el autor. "sin decirlo" también rima con "sin decir nada" (l. 127) y "no dijo nada" (l. 305), pero no rompe el recuento (son fórmulas distintas).
+
+**Sugerencia:** simplificar el bloqueo a un solo movimiento: "La gente venía de frente en oleadas; Ren se cambió de lado, sin decirlo, y caminó entre ella y la multitud." Si se quiere conservar "el pasillo", presentarlo como "el pasillo entre los puestos" y eliminar "por el borde de la fila". Se conserva la semilla del "llegar antes de que algo se rompa" (l. 313) sin ganar ni perder palabras.
+
+### 6. MENOR — E1: "golpeó el cuero" deja sin decir de qué
+
+**Ubicación:** l. 341 ("Ren se bajó la mochila de un hombro y la dejó entre los pies. El cierre con la estrella golpeó el cuero y tintineó.").
+
+**Qué falla:** el lector entiende que la estrella va colgada del cierre de la mochila (l. 279) y que el cierre golpea contra la mochila, pero "el cuero" queda como un objeto presentado sin antecedente; en el puente no hay cuero a la vista. El beat es bueno y es un pago de D07 (la estrella a la vista antes de la promesa); solo necesita el posesivo o el sustantivo. "Los dos miraron el agua un rato." (l. 343) funciona y da el silencio que el plan pedía sin usar "silencio"; además prepara el "volvió a mirar el agua" de l. 375.
+
+**Sugerencia:** "El cierre con la estrella golpeó el cuero de la mochila y tintineó." o, mejor, "La estrella golpeó el cierre y tintineó contra el cuero." (una de las dos, no ambas). No tocar l. 339 ni l. 345.
 
 ---
 
-## 11. Notas de proceso
+## 8. Verificado sin hallazgo (para no reabrirlo)
 
-- No se ha modificado el capítulo ni ningún archivo fuera de este `desarrollo.md`.
-- En la carpeta `Revision IA/Arco 1 - Cap 07` no había `plan.md` ni prompt del capítulo; la comprobación se hizo contra `06`, `05`, `01`, `07`, `08` (§6, §8, §9.2), la ficha 07 y los capítulos 5, 6 y 8.
-- `Utilidades/auditar-duplicados.ps1` no se ha ejecutado en esta revisión (sin shell); la comprobación de bloques de 3+ líneas es manual contra los caps. 5, 6 y 8.
-- Los hallazgos 1, 3, 4, 5, 6 y 7 no cambian hechos, trama ni canon; el hallazgo 2 propone reordenar dos beats del mismo capítulo sin alterar llaveros, promesa ni la luz.
+- **E2 ("Aoi soltó el aire que había estado conteniendo y volvió a mirar el agua.", l. 375):** añade un gesto, no una réplica; da peso al "—Bien." (l. 373); no adelanta la confesión ni toca "Ren quiso preguntarle…" (l. 377); el "volvió a mirar el agua" queda ahora anclado por l. 343. Correcto.
+- **B1 (l. 129–131):** no repite teléfono ni abuela; "el ruido del kiosco" no choca con "el ruido del parque" (l. 157, intacta); "su lista de siempre" se entiende como repertorio de temas de Ren (no se inventa objeto ni costumbre) y enlaza limpio con l. 133.
+- **B2 (l. 155):** no repite "cabeza en su hombro" (l. 153) ni "inmóvil" (l. 157) ni "un segundo"; no usa "cerró los ojos" (reservado a l. 371); sin diálogo; no adelanta "Quiero acordarme de este día" (l. 159).
+- **B3 (l. 181–185):** la frase de Takumi es la aprobada, literal y única; el niño sigue sin nombre; no hay premios ni récords de las máquinas arcade; "Ninguno preguntó…" no usa "Nadie…" ni "silencio"; el `***` de l. 187 cae después, como manda el plan.
+- **C1 (l. 193):** el gag de la comedia no nombra cifras ni plato, no usa "se ahogó de risa" ni "lágrima" ni "sin disimulo" (l. 191), no toca l. 195 y no introduce noticias ni crisis en el televisor.
+- **D3 (l. 269):** "El gato enseñaba los colmillos, con los bigotes torcidos y la boca abierta en un gruñido." hace visible el "gato furioso" (l. 267) antes de "—Se parece a ti." (l. 273); no altera quién gana qué (l. 267 dice "ganaron") ni añade otro premio; sin diálogo ni "de más".
+- **A2 (l. 109):** sin marcadores ni puntuaciones; sin "Nadie…"; sin ecos de la tabla I.R. ni del video; no hay teléfonos en escena.
+- **Cierre y resaca:** 381–447 idénticos al publicado, incluida la coda de una sola frase (l. 447); no se ha repuesto nada de lo recortado en la corrección.
+- **Canon congelado D07:** gato de Aoi (l. 275–277, 411, 427, 445), estrella de Ren en el cierre de la mochila (l. 279, 321, 341); el gato termina en el bolso de Aoi sin cerrar del todo (l. 445); "en el puesto de al lado, el de los aros" (l. 267) intacto.
+- **Lo que NO aparece:** Arena, Resonancia explicada, Observadores, Administrador, Vacío, Corazón, símbolo, Compatibilidad, Fases, anillo/piso/proximidad/nivel, Lyra, Mika, Haru, Daichi, Ryo, Chinatsu, Sumire, 1,7 %, "%", "sincronización", naves, «SINCRONIZACIÓN EN OBSERVACIÓN.», "EVALUACIÓN APROBADA". Barrido sobre el borrador: 0 coincidencias fuera del título del arco y del capítulo.
+
+---
+
+## 9. Notas de proceso
+
+- No se ha modificado `borrador.md`, el capítulo publicado, la biblia, el registro ni ningún otro archivo: solo se ha escrito este `desarrollo.md`.
+- No se ha ejecutado `Utilidades/auditar-duplicados.ps1` ni `Utilidades/contar-palabras.ps1` (sin shell en esta ronda). El recuento se ha reconstruido por bloques desde el oficial de 1.728 y coincide con la cifra declarada (2.114); la ausencia de bloques de 3+ líneas repetidos se ha comprobado a mano contra los caps. 1, 2, 5, 6 y 8 y contra el propio cap. 7.
+- No se reabre nada de las rondas cerradas: ni el duplicado del niño, ni "Risas fáciles. / Tensión difícil.", ni el orden del cierre, ni "Tres héroes del juego…", ni la fusión de la apertura, ni el 1,7 % fuera del cap. 7. Todos esos puntos siguen resueltos en el borrador.
+- Los 6 hallazgos son de forma o de bloqueo en líneas nuevas; ninguno propone cambiar trama, canon, voces ni el reparto de información. Si el Orquestador no aplica ninguno, el borrador cumple igualmente los 8 criterios de aceptación de §7 del plan, con la única salvedad de que `auditar-duplicados.ps1` queda pendiente de ejecución.

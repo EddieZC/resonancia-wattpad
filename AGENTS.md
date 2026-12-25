@@ -141,15 +141,15 @@ reabrir sin registrar el motivo.
   palabras y pulido de frases repetidas hasta 2.076: madrugada tras la pantalla blanca, beat del casi-decírselo a
   Miyako, presión en el recreo y el pasillo, la tabla en otros pupitres,
   Miyako y Takumi ya en escena en la tarde, reconocimiento de las 3:07 en el
-  foro sin conclusiones, réplica de Yui unida y «—¿Papá? —dijo Yui.»); cap. 5: 1.858
-  (revisión completa aprobada el 22/12/2026; ver ficha 05 y `08` §8: Aoi no
+  foro sin conclusiones, réplica de Yui unida y «—¿Papá? —dijo Yui.»); cap. 5: 2.095
+  (revisión completa aprobada el 22/12/2026 y ampliación aprobada el 24/12/2026; ver ficha 05 y `08` §8: Aoi no
   nombra la confesión en voz alta y dice «mi gran discurso»; luz geométrica del
   jueves con «—Cierra la ventana.» de Takumi; tarde del viernes dramatizada y
   beat de Yui ante la mudanza; alerta global por TV, celular y tablet sin calcar
   la del cap. 8; hilo de la abuela como puente al cap. 6; «La fila de Ren seguía
   sin clasificación»; Aoi entra por la ventana sin tocar; Aoi seca el vaso; 8
-  escenas con 7 `***` y «Como si…» ≤ 2); cap. 6: 1.438 (revisión aprobada el
-  22/12/2026; ver ficha 06, `08` §8 y `Revision IA/Arco 1 - Cap 06/`: beat de
+  escenas con 7 `***` y «Como si…» ≤ 2); cap. 6: 2.100 (revisión aprobada el
+  22/12/2026 y ampliación aprobada el 24/12/2026; ver ficha 06, `08` §8 y `Revision IA/Arco 1 - Cap 06/`: beat de
   reacción en la escena 3 — Miyako pregunta, Takumi «—Que no lo vemos», beat de
   miedo de Yui, mano de Miyako en su espalda—; dato de Yui cruzado con «los
   cuarenta y siete que conté el miércoles» e «inferencia por coordenadas, no
@@ -158,14 +158,14 @@ reabrir sin registrar el motivo.
   explicitado; cierre del 1,4 % con nueva puesta en escena —pantalla sobre la
   conversación, brillo en la cara—; eco de la promesa del cap. 5 en el chat;
   «El lunes me preocupaba por un examen», «A medianoche del sábado»; fuera el
-  párrafo-resumen de apertura y las fórmulas «No lo sé»); cap. 7: 1.728
-  (revisión de corrección aprobada el 23/12/2026; ver ficha 07, `08` §8 y
+  párrafo-resumen de apertura y las fórmulas «No lo sé»); cap. 7: 2.096
+  (revisión de corrección aprobada el 23/12/2026 y ampliación aprobada el 24/12/2026; ver ficha 07, `08` §8 y
   `Revision IA/Arco 1 - Cap 07/`: eliminada la frase duplicada del niño; cierre
   reordenado —llaveros y broma del borrador antes del puente— y final en la
   resaca de la luz; 5 escenas con 4 `***`; el festival reconoce la crisis y ubica
   a la familia; llaveros en el puesto de los aros; eco de la luz del jueves;
   solo Ren ve la luz; «Tres héroes del juego»; apertura fusionada); cap. 8:
-  1.750 (revisión de corrección aprobada el 23/12/2026; ver ficha 08, `08` §8 y
+  2.112 (revisión de corrección aprobada el 23/12/2026 y ampliación aprobada el 24/12/2026; ver ficha 08, `08` §8 y
   `Revision IA/Arco 1 - Cap 08/`: «10:40 a.m.» → «10:40 p.m.» y ancla «El
   martes, antes de que amaneciera»; apertura sin explicación ni resumen, con el
   aviso «SINCRONIZACIÓN EN OBSERVACIÓN.» conservado como pista —pago
@@ -235,10 +235,10 @@ reabrir sin registrar el motivo.
   Lyra queda presentada como observadora. Revisión final del Arco 3: corregidos
   el "sin hablar" del cap. 23, el 91 % del 22, la conversación duplicada del
   21, el typo "species" del 19 y la transición Mika/Aoi del 20.
-- **Escritos con prosa real:** Arco 1 (9 capítulos, 1–9: 18.786 palabras), Arco 2 (7 capítulos,
+- **Escritos con prosa real:** Arco 1 (9 capítulos, 1–9: 20.415 palabras), Arco 2 (7 capítulos,
   10–16: 10.074 palabras), Arco 3 (8 capítulos, 17–24) y Arco 4 (8 capítulos, 25–32: 1.962,
   1.990, 1.962, 1.898, 2.115, 1.958, 2.353 y 2.668 palabras). Total de los
-  arcos 1–4: 58.252 palabras. Los arcos 5–10
+  arcos 1–4: 59.881 palabras. Los arcos 5–10
   tienen prompts listos, pendientes de prosa: Arco 5 (33–40), Arco 6 (41–48),
   Arco 7 (49–56), Arco 8 (57–65), Arco 9 (66–81) y Arco 10 (82–88), cada uno
   en su carpeta `_prompts/`. La estructura completa queda en **88 capítulos**.

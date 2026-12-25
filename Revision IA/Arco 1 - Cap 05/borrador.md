@@ -62,9 +62,11 @@ Miyako soltó una risa pequeña, casi sin aire.
 
 —Es información vital.
 
-Yui dejó el control de la consola a un lado.
+Tras la broma, un momento en silencio. A Yui se le borró la sonrisa; miró la partida pausada.
 
-—Tu video ya tiene doscientas mil visitas —dijo Yui.
+Dejó el control de la consola a un lado.
+
+—Tu video ya tiene doscientas mil visitas.
 
 Ren se tensó.
 
@@ -90,6 +92,8 @@ Takumi lo notó.
 
 —Sí.
 
+Takumi volvió a poner las manos sobre la carpeta, sin abrirla. Nadie se levantó. En el suelo, la caja de cartón vacía esperaba.
+
 La honestidad de su padre dolió más que una mentira.
 
 ***
@@ -107,6 +111,8 @@ Ren no alcanzó a tocar el timbre. Ella ya estaba sentada en el escalón de su c
 Ren cerró la boca.
 
 Caminaron sin rumbo por el barrio. Pasaron frente a la tienda donde compraban dulces cuando eran niños, frente a la cancha de primaria y frente al poste donde Aoi pegó una vez un cartel de "Se busca dignidad de Ren", con letra torcida y la cara de Ren dibujada con rotulador, después de que él perdiera un reto absurdo.
+
+Aoi caminaba medio paso por delante, con el celular apagado todavía en la mano. Lo giró entre los dedos y lo guardó sin encenderlo.
 
 El barrio parecía igual.
 
@@ -128,7 +134,7 @@ Aoi pateó una piedrita hasta que cayó en una alcantarilla.
 
 —Que cuando algo bueno para alguien duele para otro, uno no sabe si tiene derecho a ponerse triste.
 
-Ren la miró. Aoi seguía mirando al suelo.
+Ren la miró. Aoi no levantaba los ojos del suelo.
 
 —Tienes derecho —dijo él.
 
@@ -136,9 +142,11 @@ Ella soltó una risa sin humor.
 
 —Mira quién habla de derechos emocionales. El rey de "no fue nada".
 
-Se sentaron frente a la cancha de primaria.
+Se sentaron junto a la cancha de primaria.
 
 Ren recordaba las rodillas raspadas, los partidos perdidos y a Aoi gritándole instrucciones desde la línea lateral.
+
+Si su familia se iba, la tienda, la cancha y el poste no se moverían. Solo dejarían de ser suyos.
 
 —Si te vas… avísame de verdad —dijo ella.
 
@@ -176,6 +184,8 @@ Ren estaba sentado en el suelo, espalda contra la cama, sin hacer nada.
 
 Takumi entró y se apoyó junto al escritorio.
 
+No encendió la luz. La puerta quedó entornada y la claridad del pasillo cayó sobre el suelo.
+
 —Si no quieres mudarte, dilo.
 
 Ren frunció el ceño.
@@ -206,6 +216,8 @@ Takumi no se movió del escritorio.
 
 Ren se levantó y la cerró. El clic del pestillo sonó más fuerte de lo necesario.
 
+Takumi se apartó del escritorio y salió sin comentar la luz ni volver a mirar la ventana. No cerró la puerta del todo.
+
 La habitación volvió a ser una habitación. Sobre la mesa del comedor seguían las carpetas. La posibilidad de irse también.
 
 ***
@@ -217,6 +229,8 @@ Paso uno: llevar comida para tener excusa.
 Paso dos: esperar un momento a solas.
 
 Paso tres: hablar antes de acobardarse.
+
+Aoi repitió los tres pasos en voz baja, con el puño cerrado.
 
 La mañana empezó mal. En el hospital habían adelantado las pruebas de su abuela, y su madre salió temprano con una carpeta bajo el brazo.
 
@@ -232,6 +246,8 @@ Aoi miró hacia otro lado.
 
 —No prometo imposibles.
 
+Aoi vio los hombros de su madre, vencidos bajo el bolso. No dijo más.
+
 Su madre sonrió, cansada, y le acarició el cabello antes de irse.
 
 Aoi se quedó quieta hasta que el portón se cerró.
@@ -239,6 +255,8 @@ Aoi se quedó quieta hasta que el portón se cerró.
 Entonces sacó el teléfono. La tabla I.R. seguía ahí, con su lista interminable de nombres y datos. La fila de Ren seguía sin clasificación.
 
 Cerró la aplicación.
+
+Sobre la encimera de la cocina aguardaban los dos bentos, ya envueltos.
 
 ***
 
@@ -280,6 +298,8 @@ Aoi soltó una risa. Los hombros se le aflojaron un poco.
 
 Cenaron los bentos en un extremo libre de la mesa. En la sala, Yui encendió la consola. La música del juego llegó al comedor. En la cocina, Miyako tarareaba.
 
+Aoi cogió la mejor parte de su bento y la dejó en el de Ren sin decir nada, antes de que él pudiera protestar.
+
 Aoi bajó la voz.
 
 —Ren. Lo de ayer, en la cancha…
@@ -292,6 +312,8 @@ El tarareo de la cocina se detuvo. Miyako salió con dos tazas y las dejó sobre
 
 —Gracias, tía.
 
+Aoi levantó la taza, sopló el té y no bebió.
+
 Miyako se quedó un segundo de más, enderezando un montón de hojas que ya estaba derecho. Luego volvió a la cocina.
 
 Aoi miró hacia la cocina hasta que Miyako desapareció. Cuando volvió a abrir la boca, su celular vibró sobre el cuaderno.
@@ -299,6 +321,8 @@ Aoi miró hacia la cocina hasta que Miyako desapareció. Cuando volvió a abrir 
 —¿Tu abuela? —preguntó Ren.
 
 —Es mi mamá. Dice que los resultados salen esta tarde. —Apagó la pantalla—. Da igual. Luego.
+
+Aoi dejó el teléfono boca abajo y soltó el aire despacio.
 
 Se inclinó sobre el cuaderno de Ren.
 
@@ -310,7 +334,7 @@ Se inclinó sobre el cuaderno de Ren.
 
 —Que si lo escribo mal, la ecuación se apiada de mí.
 
-Aoi abrió la boca para contestar. Ren se agachó a recoger un lápiz que ella había dejado caer y, al incorporarse, quedaron frente a frente.
+Aoi iba a contestar. Ren se agachó a recoger un lápiz que ella había dejado caer y, al incorporarse, quedaron frente a frente.
 
 *Ahora.*
 
@@ -326,7 +350,7 @@ Aoi cerró los ojos.
 
 —Haz fila —respondió Ren.
 
-Yui se apoyó en el arco de la sala con el control en la mano.
+Yui se apoyó en el arco con el control en la mano.
 
 —¿Alguien ha dicho demandas? —preguntó—. Porque he mirado los dos países y ni demandando me libro. Canadá y Corea empiezan las clases en meses distintos. Si nos vamos en verano, en uno de los dos voy a llegar a mitad de curso. —Se encogió de hombros—. Y sin internet decente.
 
@@ -341,6 +365,8 @@ Aoi miró a Ren. Ren ya estaba subrayando otra cosa.
 Después de cenar, por fin quedaron solos lavando platos.
 
 Agua tibia. Luz baja. Silencio raro.
+
+La televisión de la sala sonaba bajita, casi un murmullo.
 
 Aoi secaba el mismo vaso sin apartar la vista del fregadero.
 
@@ -398,6 +424,8 @@ Takumi subió el volumen de la televisión. Miyako apareció en la puerta de la 
 
 La frase de Aoi se rompió en medio.
 
+En el fregadero, el agua corría y nadie la cerró.
+
 Ren la miró, todavía esperando el resto.
 
 Aoi bajó la vista.
@@ -409,6 +437,8 @@ El resto no salió.
 Más tarde, en la puerta, Aoi intentó recuperar su tono burlón.
 
 —Bueno, mi gran discurso fue derrotado por infraestructura global.
+
+Lo dijo con la barbilla en alto, los dedos clavados en la correa del bolso.
 
 Ren parpadeó.
 

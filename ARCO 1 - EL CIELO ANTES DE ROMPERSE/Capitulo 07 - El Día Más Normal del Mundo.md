@@ -56,6 +56,10 @@ Ren fingió no verlo, porque a veces su instinto de supervivencia sí funcionaba
 
 Terminaron en la sala jugando cooperativo.
 
+Miyako ocupó su rincón del sofá con una taza. Takumi ya estaba en su silla, recto y callado.
+
+Yui repartió los controles uno por uno, con la seriedad de un instructor de vuelo. Ren lo recibió y lo sostuvo con una mano. Aoi se acomodó en el suelo, de espaldas al sofá.
+
 Yui gritaba órdenes como comandante de escuadrón.
 
 —¡Ren, cubre la izquierda!
@@ -102,6 +106,8 @@ Takumi lo pensó un segundo.
 
 La risa llenó la sala. Ren bajó la mirada al control, sonriendo todavía.
 
+Yui exigió la revancha con el dedo en alto, culpando otra vez a la derecha de Ren. Su grito tapó la música. El sol subió por la pared del fondo.
+
 Nadie mencionó la tabla I.R. en toda la mañana. Ni el video.
 
 ***
@@ -119,6 +125,10 @@ Yui se adelantó hacia las máquinas arcade bajo el techo del kiosco. Miyako com
 Ren y Aoi caminaron alrededor del lago.
 
 Aoi revisó el teléfono una vez. Ningún mensaje. Lo guardó sin decir nada.
+
+El ruido del kiosco quedó detrás de ellos. Aoi dejó la vista en el agua.
+
+Ren buscó un tema que no pesara y lo encontró en su lista de siempre: los openings de anime.
 
 —¿Cuál es el mejor opening de anime de la década? —preguntó Ren.
 
@@ -141,6 +151,8 @@ Aoi puso los ojos en blanco.
 Rieron hasta quedarse sin argumento.
 
 En una banca bajo un árbol, Aoi apoyó la cabeza en su hombro unos segundos.
+
+La sombra les cubría las rodillas y el pasto olía a calor. Aoi dejó caer los hombros y se arrimó más contra él.
 
 Ren se quedó inmóvil mientras el ruido del parque seguía a su alrededor.
 
@@ -166,13 +178,23 @@ Luego volvió a apoyar la cabeza en su hombro.
 
 —Entonces recuérdalo bien, idiota.
 
+Yui los recibió con un reproche de gamer: se habían perdido su mejor partida. Miyako fue pasando las brochetas que ya había comprado. Takumi le devolvió la bicicleta al niño.
+
+—Ya no suena mal —dijo Takumi, y se volvió.
+
+Caminaron de vuelta todos juntos, con el sol bajo y el barrio zumbando alrededor. Ninguno de los demás preguntó de qué habían hablado en la banca.
+
 ***
 
 Al volver, cenaron ramen instantáneo en la sala viendo una comedia absurda.
 
 Miyako rió fuerte. Yui casi se ahogó de risa. Takumi sonrió sin disimulo. Aoi se limpió una lágrima de tanto reír.
 
+En la televisión, un hombre le reclamaba una herencia a una cabra. Yui imitó la frase con la boca llena y otro acento.
+
 La mesa estaba llena de vasos distintos. Yui le robaba toppings a Ren; Aoi ocupaba el sofá, mientras Miyako fingía no mirarlos y Takumi seguía las noticias de reojo.
+
+Ren miró la sala y se guardó la escena en el mismo sitio donde ya tenía la banca del parque.
 
 Porque esa noche era el festival.
 
@@ -185,6 +207,10 @@ Había menos puestos que otros años. La música sonaba más alta de lo necesari
 Yui había quedado con compañeras del colegio; Miyako y Takumi se habían quedado en casa.
 
 Ren llegó cinco minutos antes.
+
+En la entrada, pasó entre el gentío con las manos en los bolsillos, buscando una cara conocida.
+
+Se descubrió caminando más rápido de lo que quería admitir.
 
 Aoi ya lo esperaba.
 
@@ -226,6 +252,10 @@ Eso era lo raro.
 
 Antes corrían de un lado a otro sin pensar. Ahora cada pausa pesaba un poco más. Cada silencio parecía esconder algo que ninguno decía.
 
+Aoi se daba aire con un abanico que llevaba en la manga.
+
+La gente venía de frente en oleadas; Ren se cambió de lado, sin decirlo, y caminó entre ella y la multitud.
+
 Perdieron en tiro al blanco.
 
 —Ese puesto está arreglado —dijo Aoi.
@@ -235,6 +265,8 @@ Perdieron en tiro al blanco.
 —Arreglado emocionalmente.
 
 En el puesto de al lado, el de los aros, ganaron un llavero de estrella y uno de gato furioso.
+
+El gato enseñaba los colmillos, con los bigotes torcidos y la boca abierta en un gruñido.
 
 Ren quiso darle el gato a Aoi.
 
@@ -306,6 +338,10 @@ Subieron al puente del río antes de que empezaran los fuegos artificiales.
 
 La multitud del festival quedó atrás, salvo unos cuantos que también habían ido a ver el espectáculo. El agua llevaba reflejos de luz como fragmentos de vidrio de colores.
 
+Ren se bajó la mochila de un hombro y la dejó entre los pies. La estrella golpeó el cierre y tintineó contra el cuero.
+
+Los dos miraron el agua un rato.
+
 Aoi apoyó las manos en la baranda. Miró el cielo antes de hablar.
 
 —Ren.
@@ -335,6 +371,8 @@ Ren tardó en responder. Aoi mantuvo la vista en la baranda.
 Aoi cerró los ojos un instante y asintió.
 
 —Bien.
+
+Aoi soltó el aire que había estado conteniendo y volvió a mirar el agua.
 
 Ren quiso preguntarle qué quería decirle realmente. Lo tuvo en la punta de la lengua.
 

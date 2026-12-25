@@ -14,17 +14,23 @@ Nadie había dormido bien.
 
 Ren y Aoi entraron juntos, empujados por la multitud.
 
+Nadie cedió el paso. Aoi se agarró a la manga de Ren y no la soltó.
+
 —Si esto es otro video falso, voy a patear a alguien —murmuró Aoi.
 
 —Buena estrategia diplomática.
 
 —Estoy evolucionando.
 
+El volumen de la transmisión no bajaba. Los profesores no se molestaron en pedir que guardaran los teléfonos. El altavoz llenaba el laboratorio de pared a pared. Aoi tenía los dedos apretados en la correa del bolso, sin quitar los ojos de la imagen.
+
 En la pantalla, una astrofísica con voz cansada señalaba un gráfico de pulsos. Tenía la expresión de alguien que llevaba horas intentando explicar algo que tampoco quería creer.
 
 —Confirmamos patrones repetitivos en vecindad lunar —dijo—. No corresponden a fenómenos naturales conocidos.
 
 La sala quedó muda.
+
+Alguien rio por lo bajo y se calló de golpe. Una silla crujió en algún sitio. Nadie tosió.
 
 Aoi bajó la voz.
 
@@ -37,6 +43,8 @@ Ren no apartó la mirada.
 El profesor de ciencias, bolígrafo rojo en mano, abrió la boca para corregirle un dato a la astrofísica. Después la cerró.
 
 Eso asustó más que la transmisión.
+
+Desde la pantalla, la astrofísica contestaba a una pregunta que en el laboratorio no se oyó. El murmullo volvió a medias. Nadie se movió.
 
 Haru estaba dos filas más adelante, con la libreta apretada entre las manos y los ojos fijos en la pantalla.
 
@@ -56,6 +64,14 @@ Haru hojeó la libreta hasta una página llena de números y la cerró otra vez.
 
 —Mi hipótesis es que alguien está contando.
 
+Aoi ya no hacía chistes. Miró la pantalla, la libreta de Haru y a Ren, y esperó. Ren no contestó; entonces ella se volvió hacia Haru.
+
+—¿Tú te lo crees? —preguntó.
+
+Haru se apretó la libreta cerrada contra el cuerpo.
+
+—Solo es una idea —dijo.
+
 Ren bajó la vista a su teléfono. La pestaña de la tabla I.R. seguía abierta desde la noche anterior. Su nombre aparecía al final, con el campo de la clasificación vacío. Mientras lo miraba, el borde de ese campo parpadeó. Se apagó. Volvió a encenderse.
 
 ***
@@ -65,6 +81,8 @@ El director canceló el resto de las actividades por "razones de seguridad y cal
 La medida no calmó a nadie.
 
 En el patio, grupos enteros debatían teorías.
+
+Estaba más lleno que en un recreo y nadie corría. No había ninguna clase a la que volver. Hablaban unos encima de otros, y las palabras se cruzaban de un extremo a otro.
 
 —Es una farsa.
 
@@ -79,6 +97,8 @@ En el patio, grupos enteros debatían teorías.
 Ren y Aoi se sentaron en la grada más alta, lejos del ruido.
 
 Abajo, alguien reproducía el video del callejón en un teléfono. Ren fingió no verlo.
+
+Ella también lo vio. No hizo la broma de otras veces. No dijo nada y apartó la vista.
 
 Aoi abrazó su mochila contra las piernas.
 
@@ -134,9 +154,13 @@ Ren no supo qué responder.
 
 Aoi tamborileó con los dedos sobre la rodilla, sin ritmo.
 
+Ren recordó a la abuela de Aoi en su silla, junto a la ventana, con una manta sobre las piernas. No encontraba ninguna frase que no sonara a mentira.
+
 —¿Crees que sea el fin? —preguntó.
 
 Ren miró el patio, los estudiantes, las mochilas por el suelo, el mundo que funcionaba por inercia.
+
+En la cancha, alguien pateaba una pelota contra la pared, una y otra vez. En la grada, un alumno comía un bocadillo sin prisa. Un profesor recogía cuadernos que hoy no iba a usar.
 
 —Espero que no.
 
@@ -158,15 +182,25 @@ Aoi lo miró. Por un segundo, el miedo pareció más pequeño.
 
 —Sí —dijo—. Yo lo digo.
 
+Aoi se levantó y se sacudió la falda. Por un momento pareció que iba a añadir algo más.
+
+—Vamos —dijo.
+
+Ren se levantó después.
+
 ***
 
 En casa, Takumi llegó tarde y con la camisa arrugada, algo rarísimo en él.
+
+La puerta se cerró más fuerte de lo normal, y el ruido duró más de lo que debía. Takumi apareció en la luz de la cocina con la corbata aflojada y el cuello abierto, el maletín todavía en la mano, los ojos cansados. Se quedó de pie en el umbral antes de entrar del todo.
 
 Miyako lo notó antes que nadie.
 
 —¿Reuniones?
 
 —De contingencia —dijo Takumi, dejando el maletín junto a la puerta—. Copias físicas, protocolos fuera de red, respaldo de documentos.
+
+Del maletín asomaba la esquina de una carpeta con una etiqueta escrita a mano. Ren pasó la vista de la carpeta a su padre y guardó la pregunta.
 
 Yui levantó la cabeza desde la tablet, que tenía sobre la mesa.
 
@@ -178,11 +212,17 @@ Takumi asintió.
 
 Ren bajó la mirada a su taza.
 
+La tablet de Yui mostraba una gráfica llena de picos y anotaciones. Ren miró la pantalla un momento.
+
 Miyako sirvió té para todos, pero apenas probó el suyo.
+
+El té humeaba. Miyako le acercó una taza a Yui, junto al codo. Nadie volvió a beber.
 
 —Quiero que esta noche nadie duerma con el teléfono en silencio —dijo.
 
 Era la clase de frase maternal que no admitía debate.
+
+Yui deslizó un dedo por la pantalla de la tablet y activó el sonido. Un tintineo breve recorrió la cocina y nadie lo comentó.
 
 Yui miró a Ren.
 
@@ -200,6 +240,8 @@ Se quedó mirando la ventana, con la taza inmóvil en la mano.
 
 —Papá —dijo Ren.
 
+Takumi tardó un instante en despegarse de la ventana. Media cara le quedó en la luz.
+
 —¿Sí?
 
 —¿Tú crees que sea algo malo?
@@ -214,9 +256,13 @@ Takumi dejó la taza sobre la mesa, sin hacer ruido.
 
 Ren sintió que la cocina se volvía más pequeña.
 
+Sobre la mesa, el té ya se enfriaba.
+
 Yui giró la tablet hacia ellos.
 
 —Encontré algo —dijo.
+
+Lo dijo despacio, sin ninguna de sus bromas de siempre. Se puso más recta en la silla.
 
 Takumi la miró.
 
@@ -238,6 +284,8 @@ Miyako tenía las manos abiertas sobre el mantel. Las dejó ahí, hundidas contr
 
 —Que no lo vemos —dijo Takumi.
 
+La vista de Yui fue de la tablet a su padre y luego a la ventana. Volvió a inclinarse sobre la pantalla.
+
 Ren miró a su padre. Takumi no le devolvió la mirada: tenía los ojos en la ventana de la cocina, donde el cielo gris empezaba a volverse morado.
 
 —Y hay otra cosa —dijo Yui, más baja—. La tabla I.R. cambió.
@@ -247,6 +295,8 @@ Ren se tensó.
 —¿Cómo?
 
 —Tu clasificación sigue sin asignarse. —Yui miró la pantalla—. Pero el campo ahora parpadea.
+
+Yui levantó la vista y buscó a su hermano. Ren aguantó la mirada y la bajó.
 
 Ren ya lo había visto en el laboratorio, en la pestaña que no había cerrado. No dijo nada.
 
@@ -282,9 +332,13 @@ Miyako no dijo nada. Se levantó y apoyó la mano en la espalda de Yui. No la qu
 
 A medianoche del sábado, Ren recibió un mensaje de Aoi.
 
+La casa estaba en calma y a oscuras. Ren tenía los ojos abiertos. El teléfono, boca arriba junto a la almohada, se iluminó con el mensaje.
+
 **Aoi:** _Mira la Luna._
 
 Él se acercó a la ventana. En la casa de al lado, Aoi ya estaba ahí, con las manos sobre el marco y el rostro iluminado por su pantalla.
+
+Las dos ventanas se miraban por encima del pasillo lateral, estrecho y sin luz. No pasaba nadie por la calle. Sobre los tejados, la Luna ocupaba su sitio de siempre. Ninguno de los dos saludó.
 
 La Luna parecía tranquila.
 
@@ -299,6 +353,8 @@ Dos.
 Tres.
 
 El silencio entre ambas casas pareció hacerse más grande.
+
+En la ventana de enfrente, Aoi iba del cielo al teléfono y del teléfono al cielo. Ren mantenía la mano en el marco.
 
 Aoi escribió:
 
@@ -322,6 +378,8 @@ Ren apoyó la frente en el vidrio frío.
 
 **Ren:** _No pienso hacerlo._
 
+En la otra ventana, Aoi bajó el teléfono y miró hacia arriba. Ren hizo lo mismo, el teléfono aún en la mano.
+
 Entonces los pulsos volvieron.
 
 Uno. Dos. Tres.
@@ -334,6 +392,8 @@ Uno. Dos. Tres.
 
 Ren contó los intervalos. Idénticos. Sin desviación.
 
+Al otro lado, Aoi tenía el teléfono en alto y no había vuelto a escribir.
+
 **Aoi:** _No es un mensaje. Es una cuenta._
 
 **Ren:** _¿Una cuenta de qué?_
@@ -341,6 +401,8 @@ Ren contó los intervalos. Idénticos. Sin desviación.
 Pasaron unos segundos.
 
 **Aoi:** _Ni idea. Pero no quiero que llegue a cero._
+
+Ren escribió una respuesta y la borró. Empezó otra y la borró. Levantó la vista hacia la Luna y se le quedó puesta en el borde blanco del cielo. La mano, abierta, a la espera.
 
 Ren tenía el teléfono en la mano cuando la pantalla cambió, sin sonido: sobre la conversación con Aoi apareció una línea. El brillo le subió por los dedos y le iluminó media cara.
 
